@@ -10,6 +10,6 @@
   - session for link-entity name
   - session for link-entity from attribute
   - session for link-entity to attribute  
-[![Linked-Entity Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-entitynamevalue.gif)]https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-entitynamevalue.gif?raw=true)
+[![Linked-Entity Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-entitynamevalue.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-entitynamevalue.gif?raw=true)
   - session for entity name attribute value
 [![Entity Name Value](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-entitynamevalue.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-entitynamevalue.gif?raw=true)
