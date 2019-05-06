@@ -1,0 +1,2 @@
+### FetchExecutor
+[![Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-attribute.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense-fetch-attribute.gif?raw=true)
