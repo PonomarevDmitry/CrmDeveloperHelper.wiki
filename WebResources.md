@@ -24,10 +24,11 @@
   - open webresource in web
 [![Open in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_in_web.gif?raw=true)  
   - open dependent components in web
-[![Open dependent in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_dependent_in_web..gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_dependent_in_web.gif?raw=true)  
+[![Open dependent in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_dependent_in_web.gif?raw=true)  
   - open dependent components in window
 [![Open dependent in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_open_dependent_in_window.gif?raw=true)  
   - open solutions containing webresource
 [![Open solutions with WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_solution_containing.gif?raw=true)
+
 
 
