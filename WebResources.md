@@ -30,5 +30,8 @@
   - open solutions containing webresource
 [![Open solutions with WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_solution_containing.gif?raw=true)
 
-
+  - add webresource in solution
+[![Open solutions with WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_add_into_solution.gif?raw=true)
+  - add webresource in last selected solution
+[![Open solutions with WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_code_add_into_solution_last.gif?raw=true)
 
