@@ -13,6 +13,15 @@
   - comparing plugin assembly and local file
 [![Comparing Plugin Assembly and Local File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_compare.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_compare.gif?raw=true)
 
+  - open plugin assembly explorer
+[![Open Plugin Assembly Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_pluginassembly_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_pluginassembly_explorer.gif?raw=true)
+
+  - open plugin type explorer
+[![Open Plugin Type Explorer Plugin Assembly and Local File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_plugintype_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_plugintype_explorer.gif?raw=true)
+
+  - open plugin tree
+[![Open Plugin Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_plugintree.gif?raw=true)
+
   - add plugin assembly in solution
 [![Add Plugin Assembly in solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_add_into_solution?raw=true)
 
