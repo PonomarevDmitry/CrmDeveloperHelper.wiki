@@ -16,7 +16,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
 - **[[WebResources]]**
 - **[[Reports]]**
-- **[[Plugins]]**
+- **[[Plugin Assemblies]]**
 - **Extracting Entity information for CRM**
   - [[Entity Metadata]]
   - [[Forms]]
