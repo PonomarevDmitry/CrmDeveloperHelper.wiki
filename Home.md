@@ -17,6 +17,8 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[WebResources]]**
 - **[[Reports]]**
 - **[[Plugin Assemblies]]**
+- **[[Plugin Assembly Explorer]]**
+- **[[Plugin Type Explorer]]**
 - **Extracting Entity information for CRM**
   - [[Entity Metadata]]
   - [[Forms]]
