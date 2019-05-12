@@ -26,6 +26,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Views]]**
 - **[[Charts]]**
 - **[[Workflows]]**
+- **[[Reports]]**
 - **[[Report Explorer]]**
 - **[[Global OptionSets]]**
 - **[[Comparing CRM Organizations]]**
