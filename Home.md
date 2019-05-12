@@ -16,19 +16,16 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
 - **[[WebResources]]**
 - **[[WebResource Explorer]]**
-- **[[Reports]]**
 - **[[Plugin Assembly and VS Project]]**
 - **[[Plugin Assembly Explorer]]**
 - **[[Plugin Type Explorer]]**
 - **[[Plugin Tree]]**
 - **[[Entity Metadata Explorer]]**
-- **Extracting Entity information for CRM**
-  - [[Entity Metadata]]
-  - [[Forms]]
-  - [[Views]]
-  - [[Charts]]
-  - [[Ribbons]]
-  - [[Workflows]]
-  - [[Global OptionSets]]
-  - [[Plugin Information]]
+- **[[Ribbons]]**
+- **[[Forms]]**
+- **[[Views]]**
+- **[[Charts]]**
+- **[[Workflows]]**
+- **[[Report Explorer]]**
+- **[[Global OptionSets]]**
 - **[[Comparing CRM Organizations]]**
