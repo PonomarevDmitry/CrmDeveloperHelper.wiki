@@ -19,8 +19,8 @@
 
 
 
-  - Open [[PluginTree]]
-[![Open PluginTree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer_open_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer_open_plugintree.gif?raw=true)
+  - Open [[Plugin Tree]]
+[![Open Plugin Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer_open_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer_open_plugintree.gif?raw=true)
 
   - Open [[Plugin Type Explorer]]
 [![Open Plugin Type Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer_open_plugintype_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer_open_plugintype_explorer.gif?raw=true)
