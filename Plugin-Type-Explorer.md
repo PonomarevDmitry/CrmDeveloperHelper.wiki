@@ -7,7 +7,7 @@
 
 
   - Download PluginType Description by Double Click
-[![Download PluginType Description by Double Click](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintype_description_doubleclick.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintype_description_doubleclick.gif?raw=true)
+[![Download PluginType Description by Double Click](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintype_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintype_description.gif?raw=true)
 
   - Download PluginType Description from Context Menu
 [![Download PluginType Description from Context Menu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintype_description_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintype_description_contextmenu.gif?raw=true)
