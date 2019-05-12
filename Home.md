@@ -20,6 +20,8 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Plugin Assembly and VS Project]]**
 - **[[Plugin Assembly Explorer]]**
 - **[[Plugin Type Explorer]]**
+- **[[Plugin Tree]]**
+- **[[Entity Metadata Explorer]]**
 - **Extracting Entity information for CRM**
   - [[Entity Metadata]]
   - [[Forms]]
