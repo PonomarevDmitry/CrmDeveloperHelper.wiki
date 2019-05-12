@@ -31,8 +31,8 @@
 
 
 
-  - Open [[PluginTree]]
-[![Open PluginTree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintree.gif?raw=true)
+  - Open [[Plugin Tree]]
+[![Open Plugin Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer_plugintree.gif?raw=true)
 
 
 
