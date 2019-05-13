@@ -16,17 +16,38 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
 - **[[WebResources]]**
 - **[[WebResource Explorer]]**
-- **[[Plugin Assembly and VS Project]]**
-- **[[Plugin Assembly Explorer]]**
-- **[[Plugin Type Explorer]]**
-- **[[Plugin Tree]]**
-- **[[Entity Metadata Explorer]]**
-- **[[Ribbons]]**
-- **[[Forms]]**
-- **[[Views]]**
-- **[[Charts]]**
-- **[[Workflows]]**
-- **[[Reports]]**
-- **[[Report Explorer]]**
-- **[[Global OptionSets]]**
-- **[[Comparing CRM Organizations]]**
+- **Plugins**
+  - **[[Plugin Assembly and VS Project]]**
+  - **[[Plugin Assembly Explorer]]**
+  - **[[Plugin Type Explorer]]**
+  - **[[Plugin Tree]]**
+  - **[[Message Tree]]**
+  - **[[Message Request Tree]]**
+- **Entity Information**
+  - **[[Entity Metadata Explorer]]**
+  - **[[Entity Attribute Explorer]]**
+  - **[[Entity Relationship One-To-Many Explorer]]**
+  - **[[Entity Relationship Many-To-Many Explorer]]**
+  - **[[Entity Key Explorer]]**
+  - **[[Entity SecurityRoles Explorer]]**
+- **[[Global OptionSets Explorer]]**
+- **[[SecurityRoles Explorer]]**
+- **[[User Explorer]]**
+- **[[Team Explorer]]**
+- **[[SystemForms Explorer]]**
+- **[[Views Explorer]]**
+- **[[Charts Explorer]]**
+- **[[Workflows Explorer]]**
+- **[[ApplicationRibbon Explorer]]**
+- **[[Organization Comparer]]**
+  - **[[Organization Comparer EntityMetadatas]]**
+  - **[[Organization Comparer GlobalOptionSets]]**
+  - **[[Organization Comparer SystemForms]]**
+  - **[[Organization Comparer Views]]**
+  - **[[Organization Comparer Charts]]**
+  - **[[Organization Comparer Workflows]]**
+  - **[[Organization Comparer ApplicationRibbons]]**
+  - **[[Organization Comparer PluginAssemblies]]**
+  - **[[Organization Comparer Reports]]**
+  - **[[Organization Comparer SiteMaps]]**
+  - **[[Organization Comparer WebResources]]**
