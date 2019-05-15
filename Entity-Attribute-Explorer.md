@@ -7,7 +7,7 @@
 [![Changing AttributeMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_changing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_changing.gif?raw=true)
 
   - Selecting Attributes
-[![Changing AttributeMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_selecting.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_selecting.gif?raw=true)
+[![Changing AttributeMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_sel.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_sel.gif?raw=true)
 
 
 
@@ -40,7 +40,7 @@
 [![Changing EntityMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_changing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_changing.gif?raw=true)
 
   - Selecting Entities
-[![Selecting Entities](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_selecting.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_selecting.gif?raw=true)
+[![Selecting Entities](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_sel.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_sel.gif?raw=true)
 
   - Open Entity Customization in Web
 [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_in_web.gif?raw=true)
