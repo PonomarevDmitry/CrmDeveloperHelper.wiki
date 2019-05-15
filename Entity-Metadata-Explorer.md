@@ -78,7 +78,7 @@
   - Open [[Entity Relationship One-To-Many Explorer]]
   - Open [[Entity Relationship Many-To-Many Explorer]]
   - Open [[Entity Key Explorer]]
-  - Open [[Entity SecurityRoles Explorer]]
+  - Open [[Entity Privileges Explorer]]
   - Open [[SecurityRoles Explorer]]
   - Open [[Global OptionSets Explorer]]
   - Open [[SystemForms Explorer]]
