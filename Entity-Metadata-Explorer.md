@@ -74,6 +74,7 @@
 
 
 
+  - Open [[Entity Metadata Explorer]]
   - Open [[Entity Attribute Explorer]]
   - Open [[Entity Relationship One-To-Many Explorer]]
   - Open [[Entity Relationship Many-To-Many Explorer]]
