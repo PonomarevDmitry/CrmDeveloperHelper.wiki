@@ -29,7 +29,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Entity Relationship One-To-Many Explorer]]**
   - **[[Entity Relationship Many-To-Many Explorer]]**
   - **[[Entity Key Explorer]]**
-  - **[[Entity SecurityRoles Explorer]]**
+  - **[[Entity Privileges Explorer]]**
 - **[[Global OptionSets Explorer]]**
 - **[[SecurityRoles Explorer]]**
 - **[[User Explorer]]**
