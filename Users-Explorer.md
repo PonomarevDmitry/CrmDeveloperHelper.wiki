@@ -9,10 +9,10 @@
   - Assign Role to Users
 [![Assign Role to Users](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_assign_role_to_users.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_assign_role_to_users.gif?raw=true)
 
-  - Remove Role from User by ContextMenu
+  - Remove Roles from User by ContextMenu
 [![Remove Role from User by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_roles_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_roles_contextmenu.gif?raw=true)
 
-  - Remove Role from User by Button
+  - Remove Roles from User by Button
 [![Remove Role from User by Button](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_team_button.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_team_button.gif?raw=true)
 
 
@@ -22,10 +22,10 @@
   - Add Users to Team
 [![Add Users to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_add_to_team_users.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_add_to_team_users.gif?raw=true)
 
-  - Remove User from Team by ContextMenu
+  - Remove User from Teams by ContextMenu
 [![Remove User from Team by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_team_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_team_contextmenu.gif?raw=true)
 
-  - Remove User from Team by Button
+  - Remove User from Teams by Button
 [![Remove User from Team by Button](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_team_button.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_remove_team_button.gif?raw=true)
 
 
