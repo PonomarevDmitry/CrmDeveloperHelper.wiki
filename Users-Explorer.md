@@ -84,7 +84,7 @@
   - Open User List in Web
 [![Open User List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_list_in_web.gif?raw=true)
 
-  - Open [[Users Explorer]]
+  - Open Users Explorer
 [![Open Users Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_securityroles_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_users_explorer.gif?raw=true)
 
   - Create User Entity Description
