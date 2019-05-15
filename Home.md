@@ -32,8 +32,8 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Entity Privileges Explorer]]**
 - **[[Global OptionSets Explorer]]**
 - **[[SecurityRoles Explorer]]**
-- **[[User Explorer]]**
-- **[[Team Explorer]]**
+- **[[Users Explorer]]**
+- **[[Teams Explorer]]**
 - **[[SystemForms Explorer]]**
 - **[[Views Explorer]]**
 - **[[Charts Explorer]]**
