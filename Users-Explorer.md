@@ -92,8 +92,8 @@
   - Create Team Entity Description
 [![Create Team Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/team_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/team_create_entity_description.gif?raw=true)
 
-  - Copy User Information to Clipboard
-[![Copy User Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/team_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/team_clipboard.gif?raw=true)
+  - Copy Team Information to Clipboard
+[![Copy Team Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/team_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/team_clipboard.gif?raw=true)
 
 
 
