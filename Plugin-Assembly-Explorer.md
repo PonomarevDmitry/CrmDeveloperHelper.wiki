@@ -2,7 +2,7 @@
 [![Open PluginAssembly Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/pluginassembly_explorer/common.gif?raw=true)
 
   - Open PluginAssembly Explorer from VisualStudio Project
-[![Open PluginAssembly Explorer from VisualStudio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_pluginassembly_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project_pluginassembly_pluginassembly_explorer.gif?raw=true)
+[![Open PluginAssembly Explorer from VisualStudio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_pluginassembly_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_pluginassembly_explorer.gif?raw=true)
 
 
 
