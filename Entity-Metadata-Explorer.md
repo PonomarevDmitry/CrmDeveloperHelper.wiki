@@ -26,16 +26,16 @@
   - File Generation Options
 [![File Generation Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/options.gif?raw=true)
 
-  - Create C# File with EntityMetadata by Double Click [TestMain.account.Generated.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/TestMain.account.Generated.cs)
+  - Create C# File with EntityMetadata by Double Click [TestMain.account.Generated.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/TestMain.account.Generated.cs)
 [![Create C# File with EntityMetadata by Double Click](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/schema_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/schema_file.gif?raw=true)
 
-  - Create C# File with EntityMetadata by ContextMenu [TestMain.account.Generated.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/TestMain.account.Generated.cs)
+  - Create C# File with EntityMetadata by ContextMenu [TestMain.account.Generated.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/TestMain.account.Generated.cs)
 [![Create C# File with EntityMetadata by by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/schema_file_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/schema_file_contextmenu.gif?raw=true)
 
-  - Create C# ProxyClass [TestMain.account.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/TestMain.account.cs)
+  - Create C# ProxyClass [TestMain.account.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/TestMain.account.cs)
 [![Register EntityMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/proxy_class.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/proxy_class.gif?raw=true)
 
-  - Create JavaScript File with EntityMetadata [TestMain.account.entitymetadata.generated.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/TestMain.account.entitymetadata.generated.js)
+  - Create JavaScript File with EntityMetadata [TestMain.account.entitymetadata.generated.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/TestMain.account.entitymetadata.generated.js)
 [![Delete EntityMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/javascript.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/javascript.gif?raw=true)
 
 
