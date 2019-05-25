@@ -76,7 +76,7 @@
   - Open [[Plugin Tree]]
   - Open [[Message Tree]]
   - Open [[Message Request Tree]]
-  - [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/video/other_explorers.mp4?raw=true)
+    - [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/video/other_explorers.mp4?raw=true)
 [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/other_explorers.gif?raw=true)
 
 
@@ -89,6 +89,6 @@
   - Open [[Organization Comparer Charts]]
   - Open [[Organization Comparer Workflows]]
   - Open [[Organization Comparer ApplicationRibbons]]
-  - [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/video/organization_comparer.mp4?raw=true)
+    - [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/video/organization_comparer.mp4?raw=true)
 [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/onetomanyrelationshipmetadata_explorer/organization_comparer.gif?raw=true)
 
