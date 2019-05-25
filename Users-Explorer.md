@@ -42,7 +42,7 @@
   - Compare User Privileges
     - with Role Privileges
     - with User Privileges
-	- with Team Privileges
+    - with Team Privileges
 
   - Copy User Information to Clipboard [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/video/user_clipboard.mp4?raw=true)
 [![Copy User Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/users_explorer/user_clipboard.gif?raw=true)
