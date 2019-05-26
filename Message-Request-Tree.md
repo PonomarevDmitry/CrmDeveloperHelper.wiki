@@ -38,7 +38,40 @@
     - [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/sdkmessagerequest_create_proxy_class2.mp4?raw=true)
 [![Create Message Request Proxy Class](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class2.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class2.gif?raw=true)
 
+  - Message Request Pair
+    - Add Message Request Pair in Solution
+    - Add Message Request Pair in last selected Solution
+    - Open Solutions with Message Request Pair
+    - Open Message Request Pair Dependencies in Web
+    - Open Message Request Pair Dependencies in Window
 
+  - Message Request
+    - Add Message Request in Solution
+    - Add Message Request in last selected Solution
+    - Open Solutions with Message Request
+    - Open Message Request Dependencies in Web
+    - Open Message Request Dependencies in Window
+
+  - Message Request Field
+    - Add Message Request Field in Solution
+    - Add Message Request Field in last selected Solution
+    - Open Solutions with Message Request Field
+    - Open Message Request Field Dependencies in Web
+    - Open Message Request Field Dependencies in Window
+
+  - Message Response
+    - Add Message Response in Solution
+    - Add Message Response in last selected Solution
+    - Open Solutions with Message Response
+    - Open Message Response Dependencies in Web
+    - Open Message Response Dependencies in Window
+
+  - Message Response Field
+    - Add Message Response Field in Solution
+    - Add Message Response Field in last selected Solution
+    - Open Solutions with Message Response Field
+    - Open Message Response Field Dependencies in Web
+    - Open Message Response Field Dependencies in Window
 
 
 
