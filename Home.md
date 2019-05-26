@@ -38,6 +38,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Views Explorer]]**
 - **[[Charts Explorer]]**
 - **[[Workflows Explorer]]**
+- **[[Organization Explorer]]**
 - **[[ApplicationRibbon Explorer]]**
 - **[[SiteMap Explorer]]**
 - **[[Organization Comparer]]**
