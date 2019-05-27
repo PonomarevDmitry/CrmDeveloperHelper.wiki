@@ -14,8 +14,9 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - [[for SiteMap]]
 - **[[Fetch Executor]]**
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
-- **[[WebResources]]**
-- **[[WebResource Explorer]]**
+- **WebResources**
+  - **[[WebResources]]**
+  - **[[WebResource Explorer]]**
 - **Plugins**
   - **[[Plugin Assembly and VS Project]]**
   - **[[Plugin Assembly Explorer]]**
