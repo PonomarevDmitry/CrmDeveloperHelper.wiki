@@ -12,11 +12,19 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - [[for Fetch]] (fetchxml, layoutxml)
   - [[for Ribbon]] (ribbonxml, ribbondiffxml)
   - [[for SiteMap]]
+
 - **[[Fetch Executor]]**
+
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
+
+- **Reports**
+  - **[[Reports in Visual Studio]]**
+  - **[[Reports Explorer]]**
+
 - **WebResources**
   - **[[WebResources in Visual Studio]]**
   - **[[WebResource Explorer]]**
+
 - **Plugins**
   - **[[Plugin Assembly and VS Project]]**
   - **[[Plugin Assembly Explorer]]**
@@ -24,6 +32,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Plugin Tree]]**
   - **[[Message Tree]]**
   - **[[Message Request Tree]]**
+
 - **Entity Information**
   - **[[Entity Metadata Explorer]]**
   - **[[Entity Attribute Explorer]]**
@@ -31,6 +40,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Entity Relationship Many-To-Many Explorer]]**
   - **[[Entity Key Explorer]]**
   - **[[Entity Privileges Explorer]]**
+
 - **[[Global OptionSets Explorer]]**
 - **[[SecurityRoles Explorer]]**
 - **[[Users Explorer]]**
@@ -42,6 +52,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Organization Explorer]]**
 - **[[ApplicationRibbon Explorer]]**
 - **[[SiteMap Explorer]]**
+
 - **[[Organization Comparer]]**
   - **[[Organization Comparer EntityMetadatas]]**
   - **[[Organization Comparer GlobalOptionSets]]**
