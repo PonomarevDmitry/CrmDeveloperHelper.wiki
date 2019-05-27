@@ -12,7 +12,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - [[for Fetch]] (fetchxml, layoutxml)
   - [[for Ribbon]] (ribbonxml, ribbondiffxml)
   - [[for SiteMap]]
-- **[[FetchExecutor]]**
+- **[[Fetch Executor]]**
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
 - **[[WebResources]]**
 - **[[WebResource Explorer]]**
