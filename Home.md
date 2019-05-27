@@ -15,7 +15,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Fetch Executor]]**
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
 - **WebResources**
-  - **[[WebResources]]**
+  - **[[WebResources in Visual Studio]]**
   - **[[WebResource Explorer]]**
 - **Plugins**
   - **[[Plugin Assembly and VS Project]]**
