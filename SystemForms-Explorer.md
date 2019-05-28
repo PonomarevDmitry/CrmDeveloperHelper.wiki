@@ -18,7 +18,7 @@
 [![form_create_entity_description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/form_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/form_create_entity_description.gif?raw=true)
 
   - Create SystemForm Description 
-  - [TestMain.account SystemForm Account - FormDescription.txt](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account SystemForm Account - FormDescription.txt)
+  - [TestMain.account SystemForm Account - FormDescription.txt](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account%20SystemForm%20Account%20-%20FormDescription.txt)
   - [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/video/form_create_form_description.mp4?raw=true)
 [![form_create_form_description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/form_create_form_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/form_create_form_description.gif?raw=true)
 
