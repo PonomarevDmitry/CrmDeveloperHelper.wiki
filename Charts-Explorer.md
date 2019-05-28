@@ -28,8 +28,8 @@
   - Change Chart in Editor [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_in_editor.mp4?raw=true)
 [![Change Chart in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_in_editor.gif?raw=true)
 
-  - Change Chart Chart Data Description [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_data_description.mp4?raw=true)
-[![Change Chart Chart Data Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_data_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_data_description.gif?raw=true)
+  - Change Chart Data Description [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_data_description.mp4?raw=true)
+[![Change Chart Data Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_data_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_data_description.gif?raw=true)
 
   - Change Chart Presentation Description [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_presentation_description.mp4?raw=true)
 [![Change Chart Presentation Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_presentation_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_presentation_description.gif?raw=true)
