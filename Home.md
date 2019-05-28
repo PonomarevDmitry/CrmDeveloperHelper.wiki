@@ -52,6 +52,8 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Organization Explorer]]**
 - **[[ApplicationRibbon Explorer]]**
 - **[[SiteMap Explorer]]**
+- **[[WebResource Explorer]]**
+- **[[Reports Explorer]]**
 - **[[Custom Controls Explorer]]**
 
 - **[[Organization Comparer]]**
