@@ -42,7 +42,7 @@
   - Copy to Clipboard View ColumnSet XML [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_columnset_xml.mp4?raw=true)
 [![Copy to Clipboard View ColumnSet XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_columnset_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_columnset_xml.gif?raw=true)
 
-    - Copy to Clipboard View Layout JSON [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_layout_json.mp4?raw=true)
+  - Copy to Clipboard View Layout JSON [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_layout_json.mp4?raw=true)
 [![Copy to Clipboard View Layout JSON](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_layout_json.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_layout_json.gif?raw=true)
 
   - Copy to Clipboard View Offline Sql Query [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_offline_sql_query.mp4?raw=true)
