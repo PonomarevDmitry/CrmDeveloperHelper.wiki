@@ -26,7 +26,7 @@
   - Export View ColumnSet XML [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_columnset_xml.mp4?raw=true)
 [![Export View ColumnSet XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_columnset_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_columnset_xml.gif?raw=true)
 
-    - Export View Layout JSON [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_layout_json.mp4?raw=true)
+  - Export View Layout JSON [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_layout_json.mp4?raw=true)
 [![Export View Layout JSON](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_layout_json.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_layout_json.gif?raw=true)
 
   - Export View Offline Sql Query [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_offline_sql_query.mp4?raw=true)
