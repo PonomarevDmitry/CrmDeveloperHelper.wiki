@@ -63,11 +63,10 @@
     </details>
 
   - Create Message Request Proxy Class 
-    - [TestMain.gbc_TestAction.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.gbc_TestAction.cs)
-	- [TestMain.RetrieveMembersBulkOperation.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.RetrieveMembersBulkOperation.cs)
-    -
     <details>
 
+      [TestMain.gbc_TestAction.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.gbc_TestAction.cs)
+	  [TestMain.RetrieveMembersBulkOperation.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.RetrieveMembersBulkOperation.cs)
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/sdkmessagerequest_create_proxy_class.mp4?raw=true)
       [![Create Message Request Proxy Class](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class.gif?raw=true)
     </details>
@@ -125,10 +124,9 @@
     </details>
 
   - Create Message Proxy Classes 
-    - [TestMain.LogSuccess.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.LogSuccess.cs)
-    -
     <details>
 
+      [TestMain.LogSuccess.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.LogSuccess.cs)
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_create_proxy_class.mp4?raw=true)
       [![Create Message Proxy Classes](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_create_proxy_class.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_create_proxy_class.gif?raw=true)
     </details>
