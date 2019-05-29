@@ -17,6 +17,24 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **[[GoToDefinition]]** for Ribbon Commands and Rules (ribbonxml, ribbondiffxml)
 
+- **C# files**
+  - **[[C# files in Visual Studio]]**
+  - **[[Adding C# files in VS Project]]**
+  - **[[Generating C# files]]**
+  - **[[Updating C# files]]**
+
+- **JavaScript files**
+  - **[[JavaScript files in Visual Studio]]**
+  - **[[Adding JavaScript files in VS Project]]**
+  - **[[Generating JavaScript files]]**
+  - **[[Updating JavaScript files]]**
+
+- **XML files**
+  - **[[Ribbon XML files in Visual Studio]]**
+  - **[[SystemForm XML files in Visual Studio]]**
+  - **[[View XML files in Visual Studio]]**
+  - **[[SiteMap XML files in Visual Studio]]**
+
 - **Reports**
   - **[[Reports in Visual Studio]]**
   - **[[Reports Explorer]]**
