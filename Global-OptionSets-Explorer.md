@@ -153,7 +153,6 @@
   - Open [[Organization Comparer Charts]]
   - Open [[Organization Comparer Workflows]]
   - Open [[Organization Comparer ApplicationRibbons]]
-  -
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/globaloptionsets_explorer/video/organization_comparer.mp4?raw=true)
