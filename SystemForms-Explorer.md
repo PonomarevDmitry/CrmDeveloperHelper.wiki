@@ -43,9 +43,9 @@
     </details>
 
   - Create SystemForm Description 
-    - [TestMain.account SystemForm Account - FormDescription.txt](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account%20SystemForm%20Account%20-%20FormDescription.txt)
-    -
     <details>
+    
+      [TestMain.account SystemForm Account - FormDescription.txt](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account%20SystemForm%20Account%20-%20FormDescription.txt)
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/video/form_create_form_description.mp4?raw=true)
 
@@ -73,19 +73,18 @@
 
 
   - Create Entity JavaScript File JsonObject based on Form 
-    - [TestMain.account_form_main_json.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account_form_main_json.js)
-    -
     <details>
 
+      [TestMain.account_form_main_json.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account_form_main_json.js)
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/video/form_create_proxy_json.mp4?raw=true)
 
       [![form_create_proxy_json](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/form_create_proxy_json.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/form_create_proxy_json.gif?raw=true)
     </details>
 
   - Create Entity JavaScript File AnonymousConstructor based on Form
-    - [TestMain.account_form_main_anonymous.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account_form_main_anonymous.js)
-    -
     <details>
+
+      [TestMain.account_form_main_anonymous.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account_form_main_anonymous.js)
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/video/form_create_proxy_anonymous.mp4?raw=true)
 
@@ -93,9 +92,9 @@
     </details>
 
   - Create Entity JavaScript File TypeConstructor based on Form
-    - [TestMain.account_form_main_constructor.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account_form_main_constructor.js)
-    -
     <details>
+
+      [TestMain.account_form_main_constructor.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/TestMain.account_form_main_constructor.js)
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/systemforms_explorer/video/form_create_proxy_constructor.mp4?raw=true)
 
