@@ -62,20 +62,20 @@
 
 
 
-  - Add WebResource in Solution
+  - Add WebResource to Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/video/add_into_solution.mp4?raw=true)
 
-      [![Add WebResource in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution.gif?raw=true)
+      [![Add WebResource to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution.gif?raw=true)
     </details>
 
-  - Add WebResource in last selected Solution
+  - Add WebResource to last selected Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/video/add_into_solution_last.mp4?raw=true)
 
-      [![Add WebResource in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution_last.gif?raw=true)
+      [![Add WebResource to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresource_explorer/add_into_solution_last.gif?raw=true)
     </details>
 
 
