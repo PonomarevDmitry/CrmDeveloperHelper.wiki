@@ -59,20 +59,21 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Entity Key Explorer]]**
   - **[[Entity Privileges Explorer]]**
 
-- **[[Global OptionSets Explorer]]**
-- **[[SecurityRoles Explorer]]**
-- **[[Users Explorer]]**
-- **[[Teams Explorer]]**
-- **[[SystemForms Explorer]]**
-- **[[Views Explorer]]**
-- **[[Charts Explorer]]**
-- **[[Workflows Explorer]]**
-- **[[Organization Explorer]]**
-- **[[ApplicationRibbon Explorer]]**
-- **[[SiteMap Explorer]]**
-- **[[WebResource Explorer]]**
-- **[[Reports Explorer]]**
-- **[[Custom Controls Explorer]]**
+- **Explorers**
+  - **[[Global OptionSets Explorer]]**
+  - **[[SecurityRoles Explorer]]**
+  - **[[Users Explorer]]**
+  - **[[Teams Explorer]]**
+  - **[[SystemForms Explorer]]**
+  - **[[Views Explorer]]**
+  - **[[Charts Explorer]]**
+  - **[[Workflows Explorer]]**
+  - **[[Organization Explorer]]**
+  - **[[ApplicationRibbon Explorer]]**
+  - **[[SiteMap Explorer]]**
+  - **[[WebResource Explorer]]**
+  - **[[Reports Explorer]]**
+  - **[[Custom Controls Explorer]]**
 
 - **[[Organization Comparer]]**
   - **[[Organization Comparer EntityMetadatas]]**
