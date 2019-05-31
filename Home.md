@@ -19,12 +19,12 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **C# files**
   - **[[C# files in Visual Studio]]**
-  - **[[Adding C# files in VS Project]]**
+  - **[[Adding C# files to VS Project]]**
   - **[[Updating C# files]]**
 
 - **JavaScript files**
   - **[[JavaScript files in Visual Studio]]**
-  - **[[Adding JavaScript files in VS Project]]**
+  - **[[Adding JavaScript files to VS Project]]**
   - **[[Updating JavaScript files]]**
 
 - **XML files**
