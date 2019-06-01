@@ -1,3 +1,5 @@
+# Adding C# files to VS Project
+
   - Add EntityMetadata Schema and Proxy files to Visual Studio Project
     <details>
 
