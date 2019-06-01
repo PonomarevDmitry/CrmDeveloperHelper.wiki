@@ -19,8 +19,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **C# files**
   - **[[C# files in Visual Studio]]**
-  - **[[Adding C# files to VS Project]]**
-  - **[[Updating C# files]]**
+  - **[[Adding C# files to VS Project and Updating C# files]]**
 
 - **JavaScript files**
   - **[[JavaScript files in Visual Studio]]**
