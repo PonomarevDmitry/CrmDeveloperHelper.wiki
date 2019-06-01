@@ -23,8 +23,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **JavaScript files**
   - **[[JavaScript files in Visual Studio]]**
-  - **[[Adding JavaScript files to VS Project]]**
-  - **[[Updating JavaScript files]]**
+  - **[[Adding JavaScript files to VS Project and Updating JavaScript files]]**
 
 - **XML files**
   - **[[Ribbon XML files in Visual Studio]]**
