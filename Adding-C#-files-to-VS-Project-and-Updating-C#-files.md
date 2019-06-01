@@ -24,7 +24,7 @@
       [![Add Global OptionSet Schema file to Visual Studio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files/add_global_optionset_schema.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files/add_global_optionset_schema.gif?raw=true)
     </details>
 
-
+# Updating C# files
 
   - Add SdkMessageRequest Proxy file to Visual Studio Project
     <details>
