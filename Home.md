@@ -9,9 +9,9 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 - **[[Connection to CRM]]**
 
 - **Intellisense in Xml Editor**
-  - [[for Fetch]] (fetchxml, layoutxml)
-  - [[for Ribbon]] (ribbonxml, ribbondiffxml)
-  - [[for SiteMap]]
+  - **[[for Fetch]]** (fetchxml, layoutxml)
+  - **[[for Ribbon]]** (ribbonxml, ribbondiffxml)
+  - **[[for SiteMap]]**
 
 - **[[Fetch Executor]]**
 
