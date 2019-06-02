@@ -45,6 +45,9 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Plugin Tree]]**
   - **[[Message Tree]]**
   - **[[Message Request Tree]]**
+  - **[[Plugin Assembly Update Window]]**
+  - **[[Plugin Processing Step Window]]**
+  - **[[Plugin Processing Step Image Window]]**
 
 - **Entity Information**
   - **[[Entity Metadata Explorer]]**
@@ -53,6 +56,9 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Entity Relationship Many-To-Many Explorer]]**
   - **[[Entity Key Explorer]]**
   - **[[Entity Privileges Explorer]]**
+  - **[[Entity Editor]]**
+  - **[[Entity Bulk Editor]]**
+  - **[[Entity Bulk Transfer]]**
 
 - **Explorers**
   - **[[Global OptionSets Explorer]]**
@@ -69,6 +75,10 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[WebResource Explorer]]**
   - **[[Reports Explorer]]**
   - **[[Custom Controls Explorer]]**
+  - **[[Solutions Explorer]]**
+  - **[[Solution Components Explorer]]**
+  - **[[Solution Component Dependencies Explorer]]**
+  - **[[ImportJobs Explorer]]**
 
 - **[[Organization Comparer]]**
   - **[[Organization Comparer EntityMetadatas]]**
