@@ -86,52 +86,52 @@
 
 
 
-  - Add PluginType Steps in Solution
+  - Add PluginType Steps to Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_plugintype_steps_into_solution.mp4?raw=true)
 
-      [![Add PluginType Steps in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution.gif?raw=true)
+      [![Add PluginType Steps to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution.gif?raw=true)
     </details>
 
-  - Add PluginType Steps in last selected Solution
+  - Add PluginType Steps to last selected Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_plugintype_steps_into_solution_last.mp4?raw=true)
 
-      [![Add PluginType Steps in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution_last.gif?raw=true)
+      [![Add PluginType Steps to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution_last.gif?raw=true)
     </details>
 
-  - Add PluginAssembly in Solution
+  - Add PluginAssembly to Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_into_solution.mp4?raw=true)
 
-      [![Add PluginAssembly in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution.gif?raw=true)
+      [![Add PluginAssembly to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution.gif?raw=true)
     </details>
 
-  - Add PluginAssembly in last selected Solution
+  - Add PluginAssembly to last selected Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_into_solution_last.mp4?raw=true)
 
-      [![Add PluginAssembly in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution_last.gif?raw=true)
+      [![Add PluginAssembly to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution_last.gif?raw=true)
     </details>
 
-  - Add PluginAssembly Steps in Solution
+  - Add PluginAssembly Steps to Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_steps_into_solution.mp4?raw=true)
 
-      [![Add PluginAssembly Steps in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution.gif?raw=true)
+      [![Add PluginAssembly Steps to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution.gif?raw=true)
     </details>
 
-  - Add PluginAssembly Steps in last selected Solution
+  - Add PluginAssembly Steps to last selected Solution
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_steps_into_solution_last.mp4?raw=true)
 
-      [![Add PluginAssembly Steps in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif?raw=true)
+      [![Add PluginAssembly Steps to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif?raw=true)
     </details>
 
 
