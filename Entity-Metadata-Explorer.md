@@ -91,8 +91,10 @@
       [![Create C# ProxyClass](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/proxy_class.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/proxy_class.gif?raw=true)
     </details>
 
-  - Create JavaScript File with EntityMetadata [TestMain.account.entitymetadata.generated.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/TestMain.account.entitymetadata.generated.js)
+  - Create JavaScript File with EntityMetadata
     <details>
+
+      [TestMain.account.entitymetadata.generated.js](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/TestMain.account.entitymetadata.generated.js)
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitymetadata_explorer/video/javascript.mp4?raw=true)
 
