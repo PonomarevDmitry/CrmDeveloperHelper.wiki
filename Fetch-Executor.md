@@ -84,12 +84,12 @@
     </details>
 
 
-  - Bulk Transfer Entities to Another Connection
+  - Transfer Entities to Another Connection by [[Entity Bulk Transfer]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_transfer_to_other_connection.mp4?raw=true)
 
-      [![Bulk Transfer Entities to Another Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_transfer_to_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_transfer_to_other_connection.gif?raw=true)
+      [![Transfer Entities to Another Connection by Entity Bulk Transfer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_transfer_to_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_transfer_to_other_connection.gif?raw=true)
     </details>
 
 
