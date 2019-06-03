@@ -79,6 +79,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Solution Components Explorer]]**
   - **[[Solution Component Dependencies Explorer]]**
   - **[[ImportJobs Explorer]]**
+  - **[[Trace Reader]]**
 
 - **[[Organization Comparer]]**
   - **[[Organization Comparer EntityMetadatas]]**
