@@ -61,22 +61,7 @@
 
 ## Open Other Explorers
 
-  - Open [[Entity Metadata Explorer]]
-  - Open [[Entity Attribute Explorer]]
-  - Open [[Entity Relationship One-To-Many Explorer]]
-  - Open [[Entity Relationship Many-To-Many Explorer]]
-  - Open [[Entity Key Explorer]]
-  - Open [[Entity Privileges Explorer]]
-  - Open [[SecurityRoles Explorer]]
-  - Open [[Global OptionSets Explorer]]
-  - Open [[SystemForms Explorer]]
-  - Open [[Views Explorer]]
-  - Open [[Charts Explorer]]
-  - Open [[Workflows Explorer]]
-  - Open [[ApplicationRibbon Explorer]]
-  - Open [[Plugin Tree]]
-  - Open [[Message Tree]]
-  - Open [[Message Request Tree]]
+  - Open [[SiteMap Explorer]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/other_explorers.mp4?raw=true)
@@ -90,13 +75,6 @@
 ## Open Organization Comparer
 
   - Open [[Organization Comparer]]
-  - Open [[Organization Comparer EntityMetadatas]]
-  - Open [[Organization Comparer GlobalOptionSets]]
-  - Open [[Organization Comparer SystemForms]]
-  - Open [[Organization Comparer View]]
-  - Open [[Organization Comparer Charts]]
-  - Open [[Organization Comparer Workflows]]
-  - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/organization_comparer.mp4?raw=true)
