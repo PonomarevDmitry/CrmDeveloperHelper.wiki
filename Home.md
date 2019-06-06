@@ -7,6 +7,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 ## Features
 
 - **[[Connection to CRM]]**
+- **[[Connection List]]**
 
 - **Intellisense in Xml Editor**
   - **[[for Fetch]]** (fetchxml, layoutxml)
