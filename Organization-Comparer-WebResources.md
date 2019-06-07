@@ -99,7 +99,7 @@
 
 ## Open Other Explorers
 
-  - Open [[WebResources Explorer]]
+  - Open [[WebResource Explorer]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/other_explorers.mp4?raw=true)
