@@ -21,7 +21,7 @@
 	- ToolTipFooterImage16by16
 	- ToolTipDisabledCommandImage16by16
 
-  in elements
+    in elements
 	- Button
 	- CheckBox
 	- ComboBox
