@@ -144,7 +144,7 @@
   - Open [[Organization Comparer EntityMetadatas]]
   - Open [[Organization Comparer GlobalOptionSets]]
   - Open [[Organization Comparer SystemForms]]
-  - Open [[Organization Comparer View]]
+  - Open [[Organization Comparer Views]]
   - Open [[Organization Comparer Charts]]
   - Open [[Organization Comparer Workflows]]
   - Open [[Organization Comparer ApplicationRibbons]]
