@@ -26,6 +26,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
   - **[[Adding JavaScript files to VS Project and Updating JavaScript files]]**
 
 - **XML files**
+  - **[[Common Operations in XML files in Visual Studio]]**
   - **[[Ribbon XML files in Visual Studio]]**
   - **[[SystemForm XML files in Visual Studio]]**
   - **[[View XML files in Visual Studio]]**
