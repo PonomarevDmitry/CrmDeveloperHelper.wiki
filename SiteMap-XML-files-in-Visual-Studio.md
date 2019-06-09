@@ -1,5 +1,13 @@
 ## SiteMap Xml in Code Window
 
+  - Open SiteMap in Web
+    <details>
+
+      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_sitemap/video/code_open_in_web.mp4?raw=true)
+
+      [![Open SiteMap in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_sitemap/code_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_sitemap/code_open_in_web.gif?raw=true)
+    </details>
+
   - Open [[SiteMap Explorer]]
     <details>
 
