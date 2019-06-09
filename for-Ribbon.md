@@ -20,6 +20,7 @@
 	- Image32by32GroupPopupDefault
 	- ToolTipFooterImage16by16
 	- ToolTipDisabledCommandImage16by16
+
   in elements
 	- Button
 	- CheckBox
