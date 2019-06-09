@@ -142,12 +142,16 @@
       [![session for attribute EntityName in element Intellisense Context](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name_intellisense_context.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name_intellisense_context.gif?raw=true)
     </details>
 
-  - session for attribute EntityName in elements EntityRule, EntityPropertyRule, FormEntityContextRule, EntityPrivilegeRule
+  - session for attribute EntityName in elements
+    - EntityRule
+	- EntityPropertyRule
+	- FormEntityContextRule
+	- EntityPrivilegeRule
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_entity_name.mp4?raw=true)
 
-      [![session for attribute EntityName in elements EntityRule, EntityPropertyRule, FormEntityContextRule, EntityPrivilegeRule](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name.gif?raw=true)
+      [![session for attribute EntityName](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name.gif?raw=true)
     </details>
 
   - session for attribute Field in element ValueRule
