@@ -15,15 +15,22 @@
       [![session for attributes Icon, OutlookShortcutIcon in elements Area, Group, SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_icons.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_icons.gif?raw=true)
     </details>
 
-  - session for attributes ResourceId, DescriptionResourceId, ToolTipResourseId in elements Area, Group, SubArea
+  - session in elements Area, Group, SubArea for attributes
+    - ResourceId
+	- DescriptionResourceId
+	- ToolTipResourseId
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_resources.mp4?raw=true)
 
-      [![session for attributes ResourceId, DescriptionResourceId, ToolTipResourseId in elements Area, Group, SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_resources.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_resources.gif?raw=true)
+      [![session in elements Area, Group, SubArea for Resources](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_resources.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_resources.gif?raw=true)
     </details>
 
-  - session for attributes GetStartedPanePath, GetStartedPanePathOutlook, GetStartedPanePathAdmin, GetStartedPanePathAdminOutlook in element SubArea
+  - session in element SubArea for attributes
+    - GetStartedPanePath
+	- GetStartedPanePathOutlook
+	- GetStartedPanePathAdmin
+	- GetStartedPanePathAdminOutlook
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_panes.mp4?raw=true)
