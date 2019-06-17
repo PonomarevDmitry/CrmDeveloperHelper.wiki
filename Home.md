@@ -8,7 +8,9 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **[[Connection to CRM]]**
 - **[[Connection List]]**
-
+- **[[Common Configuration]]**
+- **[[Checks]]**
+- **[[Find and Edit Commands]]**
 - **Intellisense in Xml Editor**
   - **[[for Fetch]]** (fetchxml, layoutxml)
   - **[[for Ribbon]]** (ribbonxml, ribbondiffxml)
