@@ -170,7 +170,7 @@
       [![Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_explorers.gif?raw=true)
     </details>
 
-  - Open [[SecurityRoles Explorer]]
+  - Open [[Entity Privileges Explorer]]
   - Open [[SecurityRoles Explorer]]
   - Open [[Users Explorer]]
   - Open [[Teams Explorer]]
