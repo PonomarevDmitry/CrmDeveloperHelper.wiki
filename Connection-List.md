@@ -157,6 +157,17 @@
       [![Plugin Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_plugin_information.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_plugin_information.gif?raw=true)
     </details>
 
+  - Open [[Entity Privileges Explorer]]
+  - Open [[SecurityRoles Explorer]]
+  - Open [[Users Explorer]]
+  - Open [[Teams Explorer]]
+    <details>
+
+      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_operations_security.mp4?raw=true)
+
+      [![Security Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_security.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_security.gif?raw=true)
+    </details>
+
   - Open [[ApplicationRibbon Explorer]]
   - Open [[Global OptionSets Explorer]]
   - Open [[SystemForms Explorer]]
@@ -168,17 +179,6 @@
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_operations_explorers.mp4?raw=true)
 
       [![Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_explorers.gif?raw=true)
-    </details>
-
-  - Open [[Entity Privileges Explorer]]
-  - Open [[SecurityRoles Explorer]]
-  - Open [[Users Explorer]]
-  - Open [[Teams Explorer]]
-    <details>
-
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_operations_security.mp4?raw=true)
-
-      [![Security Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_security.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_operations_security.gif?raw=true)
     </details>
 
   - Open [[Solutions Explorer]]
