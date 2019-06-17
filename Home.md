@@ -16,7 +16,7 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **[[Find and Edit Commands]]**
 
-- **[[Output Window Commands]]**
+- **[[Connection Output Window Commands]]**
 
 - **Intellisense in Xml Editor**
   - **[[for Fetch]]** (fetchxml, layoutxml)
