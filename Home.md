@@ -12,6 +12,8 @@ Download this extension from the [VS Marketplace](https://marketplace.visualstud
 
 - **[[Common Configuration]]**
 
+- **[[Extension Hotkeys]]**
+
 - **[[Checks]]**
 
 - **[[Find and Edit Commands]]**
