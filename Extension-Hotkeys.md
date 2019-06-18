@@ -1,6 +1,6 @@
 ## Hotkeys
 
-  - Excute Fetch by Alt+F9+F9
+  - Excute Fetch by Alt+F9+F9  [[Fetch Executor]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/execute_fetch.mp4?raw=true)
@@ -8,7 +8,7 @@
       [![Excute Fetch](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/execute_fetch.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/execute_fetch.gif?raw=true)
     </details>
 
-  - Find Entities by Id by Alt+C+F
+  - Find Entities by Id by Alt+C+F  [[Find and Edit Commands]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/find_entity_by_id.mp4?raw=true)
@@ -17,7 +17,7 @@
     </details>
 
 
-  - Edit Entities by Id by Alt+C+F
+  - Edit Entities by Id by Alt+C+F  [[Find and Edit Commands]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/edit_entity_by_id.mp4?raw=true)
@@ -26,15 +26,15 @@
     </details>
 
 
-  - Open Entity Explorer by Alt+C+E
+  - Open [[Entity Metadata Explorer]] by Alt+C+E
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/open_entitymetadata_explorer.mp4?raw=true)
 
-      [![Open Entity Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif?raw=true)
+      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif?raw=true)
     </details>
 
-  - Publish WebResource in Code Window by Alt+C+P
+  - Publish WebResource in Code Window by Alt+C+P  [[WebResources in Visual Studio]]
     <details>
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/publish_webresource.mp4?raw=true)
