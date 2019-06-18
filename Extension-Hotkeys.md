@@ -10,8 +10,10 @@
       [![Excute Fetch](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/execute_fetch.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/execute_fetch.gif?raw=true)
     </details>
 
-  - Find Entities by Id by Alt+C+F  [[Find and Edit Commands]]
+  - Find Entities by Id by Alt+C+F
     <details>
+
+      [[Find and Edit Commands]]
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/find_entity_by_id.mp4?raw=true)
 
