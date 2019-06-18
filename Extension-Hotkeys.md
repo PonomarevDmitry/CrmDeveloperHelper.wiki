@@ -1,7 +1,9 @@
 ## Hotkeys
 
-  - Excute Fetch by Alt+F9+F9  [[Fetch Executor]]
+  - Excute Fetch by Alt+F9+F9
     <details>
+
+      [[Fetch Executor]]
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/execute_fetch.mp4?raw=true)
 
@@ -17,8 +19,10 @@
     </details>
 
 
-  - Edit Entities by Id by Alt+C+F  [[Find and Edit Commands]]
+  - Edit Entities by Id by Alt+C+F
     <details>
+
+      [[Find and Edit Commands]]
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/edit_entity_by_id.mp4?raw=true)
 
@@ -34,8 +38,10 @@
       [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif?raw=true)
     </details>
 
-  - Publish WebResource in Code Window by Alt+C+P  [[WebResources in Visual Studio]]
+  - Publish WebResource in Code Window by Alt+C+P
     <details>
+
+      [[WebResources in Visual Studio]]
 
       [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/publish_webresource.mp4?raw=true)
 
