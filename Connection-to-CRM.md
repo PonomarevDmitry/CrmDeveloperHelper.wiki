@@ -1,3 +1,5 @@
+[[_readme/connection_list/common.gif]]
+
  - Open Connection List from Common
     <details>
 
