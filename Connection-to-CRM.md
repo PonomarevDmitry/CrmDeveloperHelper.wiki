@@ -7,36 +7,36 @@
     </details>
 
 
-# Connection to CRM
+## Connection to CRM
 
   - Create from Discovery Service    
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_discoveryservice.mp4?raw=true)
+      [Video](files/connection_list/connection_discoveryservice.mp4)
 
-      [![Create from Discovery Service](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_discoveryservice.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_discoveryservice.gif?raw=true)
+      [[[images/connection_list/connection_discoveryservice.gif|Create from Discovery Service]]](images/connection_list/connection_discoveryservice.gif)
     </details>
 
   - Create from a Scratch  
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_new.mp4?raw=true)
+      [Video](files/connection_list/connection_new.mp4)
 
-      [![Create from a Scratch](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_new.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_new.gif?raw=true)
+      [[[images/connection_list/connection_new.gif|Create from a Scratch]]](images/connection_list/connection_new.gif)
     </details>
 
   - Create Copy  
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_copy.mp4?raw=true)
+      [Video](files/connection_list/connection_copy.mp4)
 
-      [![Create Copy](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_copy.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_copy.gif?raw=true)
+      [[[images/connection_list/connection_copy.gif|Create Copy]]](images/connection_list/connection_copy.gif)
     </details>
 
   - Load from File 
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/connection_loadfromfile.mp4?raw=true)
+      [Video](files/connection_list/connection_loadfromfile.mp4)
 
-      [![Load from File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_loadfromfile.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/connection_loadfromfile.gif?raw=true)
+      [[[images/connection_list/connection_loadfromfile.gif|Load from File]]](images/connection_list/connection_loadfromfile.gif)
     </details>
