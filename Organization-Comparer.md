@@ -183,7 +183,7 @@
 
 
 
-# Connection Commands
+## Connection Commands
 
   - [[Checks]]
     <details>
