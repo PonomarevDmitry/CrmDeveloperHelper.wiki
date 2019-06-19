@@ -1,9 +1,9 @@
  - Open Connection List from Common
     <details>
 
-      [Video](../files/connection_list/common.mp4)
+      [Video](files/connection_list/common.mp4)
 
-      [[[images/connection_list/common.gif|Open Connection List from Common]]](../images/connection_list/common.gif)
+      [[[images/connection_list/common.gif|Open Connection List from Common]]](images/connection_list/common.gif)
     </details>
 
 
