@@ -1,11 +1,9 @@
-[[_readme/connection_list/common.gif]]
-
  - Open Connection List from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/video/common.mp4?raw=true)
+      [Video](../files/connection_list/common.mp4)
 
-      [![Open Connection List from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/connection_list/common.gif?raw=true)
+      [[[images/connection_list/common.gif|Open Connection List from Common]]](../images/connection_list/common.gif)
     </details>
 
 
