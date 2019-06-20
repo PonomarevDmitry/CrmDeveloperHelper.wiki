@@ -64,7 +64,7 @@
   - Create C# File with EntityMetadata by Double Click
     <details>
 
-	  [TestMain.account.Generated.cs](images/entitymetadata_explorer/TestMain.account.Generated.cs)
+      [TestMain.account.Generated.cs](files/entitymetadata_explorer/TestMain.account.Generated.cs)
 
       [Video](files/entitymetadata_explorer/schema_file.mp4)
 
@@ -74,7 +74,7 @@
   - Create C# File with EntityMetadata by ContextMenu
     <details>
 
-	  [TestMain.account.Generated.cs](images/entitymetadata_explorer/TestMain.account.Generated.cs)
+      [TestMain.account.Generated.cs](files/entitymetadata_explorer/TestMain.account.Generated.cs)
 
       [Video](files/entitymetadata_explorer/schema_file_contextmenu.mp4)
 
@@ -84,7 +84,7 @@
   - Create C# ProxyClass
     <details>
 
-	  [TestMain.account.cs](images/entitymetadata_explorer/TestMain.account.cs)
+      [TestMain.account.cs](files/entitymetadata_explorer/TestMain.account.cs)
 
       [Video](files/entitymetadata_explorer/proxy_class.mp4)
 
@@ -94,7 +94,7 @@
   - Create JavaScript File with EntityMetadata
     <details>
 
-      [TestMain.account.entitymetadata.generated.js](images/entitymetadata_explorer/TestMain.account.entitymetadata.generated.js)
+      [TestMain.account.entitymetadata.generated.js](files/entitymetadata_explorer/TestMain.account.entitymetadata.generated.js)
 
       [Video](files/entitymetadata_explorer/javascript.mp4)
 

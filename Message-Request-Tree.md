@@ -73,9 +73,9 @@
   - Create Message Request Proxy Class 
     <details>
 
-      [TestMain.gbc_TestAction.cs](images/messagerequest_tree/TestMain.gbc_TestAction.cs)  
+      [TestMain.gbc_TestAction.cs](files/messagerequest_tree/TestMain.gbc_TestAction.cs)  
 
-	  [TestMain.RetrieveMembersBulkOperation.cs](images/messagerequest_tree/TestMain.RetrieveMembersBulkOperation.cs)  
+      [TestMain.RetrieveMembersBulkOperation.cs](files/messagerequest_tree/TestMain.RetrieveMembersBulkOperation.cs)  
 
       [Video](files/messagerequest_tree/sdkmessagerequest_create_proxy_class.mp4)
 
@@ -136,7 +136,7 @@
   - Create Message Proxy Classes 
     <details>
 
-      [TestMain.LogSuccess.cs](images/messagerequest_tree/TestMain.LogSuccess.cs)  
+      [TestMain.LogSuccess.cs](files/messagerequest_tree/TestMain.LogSuccess.cs)  
 
       [Video](files/messagerequest_tree/message_create_proxy_class.mp4)
   

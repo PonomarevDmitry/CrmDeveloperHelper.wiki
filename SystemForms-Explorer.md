@@ -45,7 +45,7 @@
   - Create SystemForm Description 
     <details>
     
-      [TestMain.account SystemForm Account - FormDescription.txt](images/systemforms_explorer/TestMain.account%20SystemForm%20Account%20-%20FormDescription.txt)
+      [TestMain.account SystemForm Account - FormDescription.txt](files/systemforms_explorer/TestMain.account%20SystemForm%20Account%20-%20FormDescription.txt)
 
       [Video](files/systemforms_explorer/form_create_form_description.mp4)
 
@@ -75,7 +75,7 @@
   - Create Entity JavaScript File JsonObject based on Form 
     <details>
 
-      [TestMain.account_form_main_json.js](images/systemforms_explorer/TestMain.account_form_main_json.js)
+      [TestMain.account_form_main_json.js](files/systemforms_explorer/TestMain.account_form_main_json.js)
       [Video](files/systemforms_explorer/form_create_proxy_json.mp4)
 
       [[[images/systemforms_explorer/form_create_proxy_json.gif|Create Entity JavaScript File JsonObject based on Form]]](images/systemforms_explorer/form_create_proxy_json.gif)
@@ -84,7 +84,7 @@
   - Create Entity JavaScript File AnonymousConstructor based on Form
     <details>
 
-      [TestMain.account_form_main_anonymous.js](images/systemforms_explorer/TestMain.account_form_main_anonymous.js)
+      [TestMain.account_form_main_anonymous.js](files/systemforms_explorer/TestMain.account_form_main_anonymous.js)
 
       [Video](files/systemforms_explorer/form_create_proxy_anonymous.mp4)
 
@@ -94,7 +94,7 @@
   - Create Entity JavaScript File TypeConstructor based on Form
     <details>
 
-      [TestMain.account_form_main_constructor.js](images/systemforms_explorer/TestMain.account_form_main_constructor.js)
+      [TestMain.account_form_main_constructor.js](files/systemforms_explorer/TestMain.account_form_main_constructor.js)
 
       [Video](files/systemforms_explorer/form_create_proxy_constructor.mp4)
 

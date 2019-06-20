@@ -60,7 +60,7 @@
   - Create C# File with Global OptionSet by Double Click
     <details>
 
-	  [TestMain.activity_mailmergetypecode.Generated.cs](images/globaloptionsets_explorer/TestMain.activity_mailmergetypecode.Generated.cs)
+      [TestMain.activity_mailmergetypecode.Generated.cs](files/globaloptionsets_explorer/TestMain.activity_mailmergetypecode.Generated.cs)
 
       [Video](files/globaloptionsets_explorer/create_schema_csharp.mp4)
 
@@ -70,15 +70,17 @@
   - Create C# File with Global OptionSet by ContextMenu
     <details>
 
-	  [TestMain.activity_mailmergetypecode.Generated.cs](images/globaloptionsets_explorer/TestMain.activity_mailmergetypecode.Generated.cs)
+      [TestMain.activity_mailmergetypecode.Generated.cs](files/globaloptionsets_explorer/TestMain.activity_mailmergetypecode.Generated.cs)
 
       [Video](files/globaloptionsets_explorer/create_schema_csharp_contextmenu.mp4)
 
       [![Create C# File with Global OptionSet by ContextMenu](images/globaloptionsets_explorer/create_schema_csharp_contextmenu.gif)](images/globaloptionsets_explorer/create_schema_csharp_contextmenu.gif)
     </details>
 
-  - Create JavaScript File with Global OptionSet [TestMain.activity_mailmergetypecode.generated.js](images/globaloptionsets_explorer/TestMain.activity_mailmergetypecode.generated.js)
+  - Create JavaScript File with Global OptionSet
     <details>
+
+      [TestMain.activity_mailmergetypecode.generated.js](files/globaloptionsets_explorer/TestMain.activity_mailmergetypecode.generated.js)
 
       [Video](files/globaloptionsets_explorer/create_schema_javascript.mp4)
 
@@ -91,15 +93,17 @@
   - Create C# File with All Global OptionSets
     <details>
 
-	  [TestMain.GlobalOptionSets.cs](images/globaloptionsets_explorer/TestMain.GlobalOptionSets.cs)
+      [TestMain.GlobalOptionSets.cs](files/globaloptionsets_explorer/TestMain.GlobalOptionSets.cs)
 
       [Video](files/globaloptionsets_explorer/create_all_schema_csharp.mp4)
 
       [![Create C# File with All Global OptionSets](images/globaloptionsets_explorer/create_all_schema_csharp.gif)](images/globaloptionsets_explorer/create_all_schema_csharp.gif)
     </details>
 
-  - Create JavaScript File with All Global OptionSets [TestMain.globaloptionsets.js](images/globaloptionsets_explorer/TestMain.globaloptionsets.js)
+  - Create JavaScript File with All Global OptionSets
     <details>
+
+      [TestMain.globaloptionsets.js](files/globaloptionsets_explorer/TestMain.globaloptionsets.js)
 
       [Video](files/globaloptionsets_explorer/create_all_schema_javascript.mp4)
 

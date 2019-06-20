@@ -3,7 +3,7 @@
   - Add Entity Schema files to Visual Studio Project
     <details>
 
-      [account.entitymetadata.generated.js](images/javascript_files_generating/account.entitymetadata.generated.js)
+      [account.entitymetadata.generated.js](files/javascript_files_generating/account.entitymetadata.generated.js)
 
       [Video](files/javascript_files_generating/add_entity_schema.mp4)
 
@@ -13,7 +13,7 @@
   - Add Entity JsonObject JavaScript File based on Form to Visual Studio Project
     <details>
 
-      [account_form_main_json.js](images/javascript_files_generating/account_form_main_json.js)
+      [account_form_main_json.js](files/javascript_files_generating/account_form_main_json.js)
 
       [Video](files/javascript_files_generating/add_entity_form_main_json.mp4)
 
@@ -23,7 +23,7 @@
   - Add Entity AnonymousConstructor JavaScript File based on Form to Visual Studio Project
     <details>
 
-      [account_form_main_anonymous.js](images/javascript_files_generating/account_form_main_anonymous.js)
+      [account_form_main_anonymous.js](files/javascript_files_generating/account_form_main_anonymous.js)
 
       [Video](files/javascript_files_generating/add_entity_form_main_anonymous.mp4)
 
@@ -33,7 +33,7 @@
   - Add Entity TypeConstructor JavaScript File based on Form to Visual Studio Project
     <details>
 
-      [account_form_main_constructor.js](images/javascript_files_generating/account_form_main_constructor.js)
+      [account_form_main_constructor.js](files/javascript_files_generating/account_form_main_constructor.js)
 
       [Video](files/javascript_files_generating/add_entity_form_main_constructor.mp4)
 
@@ -43,13 +43,13 @@
   - Add Global OptionSet Schema file to Visual Studio Project
     <details>
 
-      [componentstate.generated.js](images/javascript_files_generating/componentstate.generated.js)
+      [componentstate.generated.js](files/javascript_files_generating/componentstate.generated.js)
       
-      [gbc_multiselect.generated.js](images/javascript_files_generating/gbc_multiselect.generated.js)
+      [gbc_multiselect.generated.js](files/javascript_files_generating/gbc_multiselect.generated.js)
       
-      [workflow_runas.generated.js](images/javascript_files_generating/workflow_runas.generated.js)
+      [workflow_runas.generated.js](files/javascript_files_generating/workflow_runas.generated.js)
       
-      [workflow_stage.generated.js](images/javascript_files_generating/workflow_stage.generated.js)
+      [workflow_stage.generated.js](files/javascript_files_generating/workflow_stage.generated.js)
 
       [Video](files/javascript_files_generating/add_global_optionset_schema.mp4)
 
@@ -59,7 +59,7 @@
   - Add All Global OptionSets Schema file to Visual Studio Project
     <details>
 
-      [globaloptionsets.js](images/javascript_files_generating/globaloptionsets.js)
+      [globaloptionsets.js](files/javascript_files_generating/globaloptionsets.js)
 
       [Video](files/javascript_files_generating/add_global_optionsets_all_schema.mp4)
 

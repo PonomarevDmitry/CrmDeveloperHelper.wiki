@@ -3,9 +3,9 @@
   - Add EntityMetadata Schema and Proxy files to Visual Studio Project
     <details>
 
-      [Account.cs](images/csharp_files_generating/Account.cs)
+      [Account.cs](files/csharp_files_generating/Account.cs)
 
-      [Account.Generated.cs](images/csharp_files_generating/Account.Generated.cs)
+      [Account.Generated.cs](files/csharp_files_generating/Account.Generated.cs)
 
       [Video](files/csharp_files_generating/add_entity_schema_and_proxy.mp4)
 
@@ -17,7 +17,7 @@
   - Add Global OptionSet Schema file to Visual Studio Project
     <details>
 
-      [gbc_multiselect.Generated.cs](images/csharp_files_generating/gbc_multiselect.Generated.cs)
+      [gbc_multiselect.Generated.cs](files/csharp_files_generating/gbc_multiselect.Generated.cs)
 
       [Video](files/csharp_files_generating/add_global_optionset_schema.mp4)
 
@@ -27,11 +27,11 @@
   - Add SdkMessageRequest Proxy file to Visual Studio Project
     <details>
 
-      [Create.cs](images/csharp_files_generating/Create.cs)
+      [Create.cs](files/csharp_files_generating/Create.cs)
 
-      [CompoundCreate.cs](images/csharp_files_generating/CompoundCreate.cs)
+      [CompoundCreate.cs](files/csharp_files_generating/CompoundCreate.cs)
 
-      [gbc_TestAction.cs](images/csharp_files_generating/gbc_TestAction.cs)
+      [gbc_TestAction.cs](files/csharp_files_generating/gbc_TestAction.cs)
 
       [Video](files/csharp_files_generating/add_sdkmessagerequest_proxy.mp4)
 
