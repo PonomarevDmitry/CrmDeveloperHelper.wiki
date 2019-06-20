@@ -21,17 +21,17 @@
   - Add Relationship to Solution
     <details>
 
-      [Video](files/onetomanyrelationshipmetadata_explorer/relationship_add_into_solution.mp4)
+      [Video](files/onetomanyrelationshipmetadata_explorer/relationship_add_to_solution.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif|Add Relationship to Solution]]](images/onetomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/relationship_add_to_solution.gif|Add Relationship to Solution]]](images/onetomanyrelationshipmetadata_explorer/relationship_add_to_solution.gif)
     </details>
 
   - Add Relationship to last selected Solution
     <details>
 
-      [Video](files/onetomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.mp4)
+      [Video](files/onetomanyrelationshipmetadata_explorer/relationship_add_to_solution_last.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif|Add Relationship to last selected Solution]]](images/onetomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/relationship_add_to_solution_last.gif|Add Relationship to last selected Solution]]](images/onetomanyrelationshipmetadata_explorer/relationship_add_to_solution_last.gif)
     </details>
 
 
@@ -84,17 +84,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/onetomanyrelationshipmetadata_explorer/entity_add_into_solution.mp4)
+      [Video](files/onetomanyrelationshipmetadata_explorer/entity_add_to_solution.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/onetomanyrelationshipmetadata_explorer/entity_add_into_solution.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/onetomanyrelationshipmetadata_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/onetomanyrelationshipmetadata_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/onetomanyrelationshipmetadata_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/onetomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/onetomanyrelationshipmetadata_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

@@ -159,17 +159,17 @@
   - Add Role to Solution
     <details>
 
-      [Video](files/users_explorer/role_add_into_solution.mp4)
+      [Video](files/users_explorer/role_add_to_solution.mp4)
 
-      [[[images/users_explorer/role_add_into_solution.gif|Add Role to Solution]]](images/users_explorer/role_add_into_solution.gif)
+      [[[images/users_explorer/role_add_to_solution.gif|Add Role to Solution]]](images/users_explorer/role_add_to_solution.gif)
     </details>
 
   - Add Role to last selected Solution
     <details>
 
-      [Video](files/users_explorer/role_add_into_solution_last.mp4)
+      [Video](files/users_explorer/role_add_to_solution_last.mp4)
 
-      [[[images/users_explorer/role_add_into_solution_last.gif|Add Role to last selected Solution]]](images/users_explorer/role_add_into_solution_last.gif)
+      [[[images/users_explorer/role_add_to_solution_last.gif|Add Role to last selected Solution]]](images/users_explorer/role_add_to_solution_last.gif)
     </details>
 
 
@@ -250,17 +250,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/users_explorer/entity_add_into_solution.mp4)
+      [Video](files/users_explorer/entity_add_to_solution.mp4)
 
-      [[[images/users_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/users_explorer/entity_add_into_solution.gif)
+      [[[images/users_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/users_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/users_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/users_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/users_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/users_explorer/entity_add_into_solution_last.gif)
+      [[[images/users_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/users_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

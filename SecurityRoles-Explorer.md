@@ -155,17 +155,17 @@
   - Add Role to Solution
     <details>
 
-      [Video](files/securityroles_explorer/role_add_into_solution.mp4)
+      [Video](files/securityroles_explorer/role_add_to_solution.mp4)
 
-      [[[images/securityroles_explorer/role_add_into_solution.gif|Add Role to Solution]]](images/securityroles_explorer/role_add_into_solution.gif)
+      [[[images/securityroles_explorer/role_add_to_solution.gif|Add Role to Solution]]](images/securityroles_explorer/role_add_to_solution.gif)
     </details>
 
   - Add Role to last selected Solution
     <details>
 
-      [Video](files/securityroles_explorer/role_add_into_solution_last.mp4)
+      [Video](files/securityroles_explorer/role_add_to_solution_last.mp4)
 
-      [[[images/securityroles_explorer/role_add_into_solution_last.gif|Add Role to last selected Solution]]](images/securityroles_explorer/role_add_into_solution_last.gif)
+      [[[images/securityroles_explorer/role_add_to_solution_last.gif|Add Role to last selected Solution]]](images/securityroles_explorer/role_add_to_solution_last.gif)
     </details>
 
 
@@ -306,17 +306,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/securityroles_explorer/entity_add_into_solution.mp4)
+      [Video](files/securityroles_explorer/entity_add_to_solution.mp4)
 
-      [[[images/securityroles_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/securityroles_explorer/entity_add_into_solution.gif)
+      [[[images/securityroles_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/securityroles_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/securityroles_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/securityroles_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/securityroles_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/securityroles_explorer/entity_add_into_solution_last.gif)
+      [[[images/securityroles_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/securityroles_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

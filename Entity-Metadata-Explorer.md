@@ -29,17 +29,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/entitymetadata_explorer/add_into_solution.mp4)
+      [Video](files/entitymetadata_explorer/add_to_solution.mp4)
 
-      [[[images/entitymetadata_explorer/add_into_solution.gif|Add Entity to Solution]]](images/entitymetadata_explorer/add_into_solution.gif)
+      [[[images/entitymetadata_explorer/add_to_solution.gif|Add Entity to Solution]]](images/entitymetadata_explorer/add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/entitymetadata_explorer/add_into_solution_last.mp4)
+      [Video](files/entitymetadata_explorer/add_to_solution_last.mp4)
 
-      [[[images/entitymetadata_explorer/add_into_solution_last.gif|Add Entity to last selected Solution]]](images/entitymetadata_explorer/add_into_solution_last.gif)
+      [[[images/entitymetadata_explorer/add_to_solution_last.gif|Add Entity to last selected Solution]]](images/entitymetadata_explorer/add_to_solution_last.gif)
     </details>
 
 

@@ -21,17 +21,17 @@
   - Add Application Ribbon to Solution
     <details>
 
-      [Video](files/applicationribbon_explorer/add_into_solution.mp4)
+      [Video](files/applicationribbon_explorer/add_to_solution.mp4)
 
-      [[[images/applicationribbon_explorer/add_into_solution.gif|Add Application Ribbon to Solution]]](images/applicationribbon_explorer/add_into_solution.gif)
+      [[[images/applicationribbon_explorer/add_to_solution.gif|Add Application Ribbon to Solution]]](images/applicationribbon_explorer/add_to_solution.gif)
     </details>
 
   - Add Application Ribbon to last selected Solution
     <details>
 
-      [Video](files/applicationribbon_explorer/add_into_solution_last.mp4)
+      [Video](files/applicationribbon_explorer/add_to_solution_last.mp4)
 
-      [[[images/applicationribbon_explorer/add_into_solution_last.gif|Add Application Ribbon to last selected Solution]]](images/applicationribbon_explorer/add_into_solution_last.gif)
+      [[[images/applicationribbon_explorer/add_to_solution_last.gif|Add Application Ribbon to last selected Solution]]](images/applicationribbon_explorer/add_to_solution_last.gif)
     </details>
 
 

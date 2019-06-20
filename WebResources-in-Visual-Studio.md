@@ -124,17 +124,17 @@
   - Add WebResource to Solution
     <details>
 
-      [Video](files/webresources/code_add_into_solution.mp4)
+      [Video](files/webresources/code_add_to_solution.mp4)
 
-      [[[images/webresources/code_add_into_solution.gif|Add Webresource to Solution]]](images/webresources/code_add_into_solution.gif)
+      [[[images/webresources/code_add_to_solution.gif|Add Webresource to Solution]]](images/webresources/code_add_to_solution.gif)
     </details>
 
   - Add WebResource to last selected Solution
     <details>
 
-      [Video](files/webresources/code_add_into_solution_last.mp4)
+      [Video](files/webresources/code_add_to_solution_last.mp4)
 
-      [[[images/webresources/code_add_into_solution_last.gif|Add Webresource to last selected Solution]]](images/webresources/code_add_into_solution_last.gif)
+      [[[images/webresources/code_add_to_solution_last.gif|Add Webresource to last selected Solution]]](images/webresources/code_add_to_solution_last.gif)
     </details>
 
 

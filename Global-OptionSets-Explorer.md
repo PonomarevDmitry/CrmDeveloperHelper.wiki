@@ -32,17 +32,17 @@
   - Add Global OptionSet to Solution
     <details>
 
-      [Video](files/globaloptionsets_explorer/add_into_solution.mp4)
+      [Video](files/globaloptionsets_explorer/add_to_solution.mp4)
 
-      [[[images/globaloptionsets_explorer/add_into_solution.gif|Add Global OptionSet to Solution]]](images/globaloptionsets_explorer/add_into_solution.gif)
+      [[[images/globaloptionsets_explorer/add_to_solution.gif|Add Global OptionSet to Solution]]](images/globaloptionsets_explorer/add_to_solution.gif)
     </details>
 
   - Add Global OptionSet to last selected Solution
     <details>
 
-      [Video](files/globaloptionsets_explorer/add_into_solution_last.mp4)
+      [Video](files/globaloptionsets_explorer/add_to_solution_last.mp4)
 
-      [[[images/globaloptionsets_explorer/add_into_solution_last.gif|Add Global OptionSet to last selected Solution]]](images/globaloptionsets_explorer/add_into_solution_last.gif)
+      [[[images/globaloptionsets_explorer/add_to_solution_last.gif|Add Global OptionSet to last selected Solution]]](images/globaloptionsets_explorer/add_to_solution_last.gif)
     </details>
 
 

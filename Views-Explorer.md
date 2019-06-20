@@ -166,17 +166,17 @@
   - Add View to Solution
     <details>
 
-      [Video](files/views_explorer/view_add_into_solution.mp4)
+      [Video](files/views_explorer/view_add_to_solution.mp4)
 
-      [[[images/views_explorer/view_add_into_solution.gif|Add View to Solution]]](images/views_explorer/view_add_into_solution.gif)
+      [[[images/views_explorer/view_add_to_solution.gif|Add View to Solution]]](images/views_explorer/view_add_to_solution.gif)
     </details>
 
   - Add View to last selected Solution
     <details>
 
-      [Video](files/views_explorer/view_add_into_solution_last.mp4)
+      [Video](files/views_explorer/view_add_to_solution_last.mp4)
 
-      [[[images/views_explorer/view_add_into_solution_last.gif|Add View to last selected Solution]]](images/views_explorer/view_add_into_solution_last.gif)
+      [[[images/views_explorer/view_add_to_solution_last.gif|Add View to last selected Solution]]](images/views_explorer/view_add_to_solution_last.gif)
     </details>
 
 
@@ -232,17 +232,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/views_explorer/entity_add_into_solution.mp4)
+      [Video](files/views_explorer/entity_add_to_solution.mp4)
 
-      [[[images/views_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/views_explorer/entity_add_into_solution.gif)
+      [[[images/views_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/views_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/views_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/views_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/views_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/views_explorer/entity_add_into_solution_last.gif)
+      [[[images/views_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/views_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

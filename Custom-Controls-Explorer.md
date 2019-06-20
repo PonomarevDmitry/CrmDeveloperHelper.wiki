@@ -51,17 +51,17 @@
   - Add Custom Control to Solution
     <details>
 
-      [Video](files/customcontrols_explorer/control_add_into_solution.mp4)
+      [Video](files/customcontrols_explorer/control_add_to_solution.mp4)
 
-      [[[images/customcontrols_explorer/control_add_into_solution.gif|Add Custom Control to Solution]]](images/customcontrols_explorer/control_add_into_solution.gif)
+      [[[images/customcontrols_explorer/control_add_to_solution.gif|Add Custom Control to Solution]]](images/customcontrols_explorer/control_add_to_solution.gif)
     </details>
 
   - Add Custom Control to last selected Solution
     <details>
 
-      [Video](files/customcontrols_explorer/control_add_into_solution_last.mp4)
+      [Video](files/customcontrols_explorer/control_add_to_solution_last.mp4)
 
-      [[[images/customcontrols_explorer/control_add_into_solution_last.gif|Add Custom Control to last selected Solution]]](images/customcontrols_explorer/control_add_into_solution_last.gif)
+      [[[images/customcontrols_explorer/control_add_to_solution_last.gif|Add Custom Control to last selected Solution]]](images/customcontrols_explorer/control_add_to_solution_last.gif)
     </details>
 
 

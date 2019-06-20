@@ -148,17 +148,17 @@
   - Add Message to Solution
     <details>
 
-      [Video](files/messagerequest_tree/message_add_into_solution.mp4)
+      [Video](files/messagerequest_tree/message_add_to_solution.mp4)
 
-      [[[images/messagerequest_tree/message_add_into_solution.gif|Add Message to Solution]]](images/messagerequest_tree/message_add_into_solution.gif)
+      [[[images/messagerequest_tree/message_add_to_solution.gif|Add Message to Solution]]](images/messagerequest_tree/message_add_to_solution.gif)
     </details>
 
   - Add Message to last selected Solution
     <details>
 
-      [Video](files/messagerequest_tree/message_add_into_solution_last.mp4)
+      [Video](files/messagerequest_tree/message_add_to_solution_last.mp4)
 
-      [[[images/messagerequest_tree/message_add_into_solution_last.gif|Add Message to last selected Solution]]](images/messagerequest_tree/message_add_into_solution_last.gif)
+      [[[images/messagerequest_tree/message_add_to_solution_last.gif|Add Message to last selected Solution]]](images/messagerequest_tree/message_add_to_solution_last.gif)
     </details>
 
 
@@ -230,17 +230,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/messagerequest_tree/entity_add_into_solution.mp4)
+      [Video](files/messagerequest_tree/entity_add_to_solution.mp4)
 
-      [[[images/messagerequest_tree/entity_add_into_solution.gif|Add Entity to Solution]]](images/messagerequest_tree/entity_add_into_solution.gif)
+      [[[images/messagerequest_tree/entity_add_to_solution.gif|Add Entity to Solution]]](images/messagerequest_tree/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/messagerequest_tree/entity_add_into_solution_last.mp4)
+      [Video](files/messagerequest_tree/entity_add_to_solution_last.mp4)
 
-      [[[images/messagerequest_tree/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/messagerequest_tree/entity_add_into_solution_last.gif)
+      [[[images/messagerequest_tree/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/messagerequest_tree/entity_add_to_solution_last.gif)
     </details>
 
 

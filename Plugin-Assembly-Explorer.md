@@ -93,33 +93,33 @@
   - Add PluginAssembly to Solution
     <details>
 
-      [Video](files/pluginassembly_explorer/add_pluginassembly_into_solution.mp4)
+      [Video](files/pluginassembly_explorer/add_pluginassembly_to_solution.mp4)
 
-      [[[images/pluginassembly_explorer/add_pluginassembly_into_solution.gif|Add PluginAssembly to Solution]]](images/pluginassembly_explorer/add_pluginassembly_into_solution.gif)
+      [[[images/pluginassembly_explorer/add_pluginassembly_to_solution.gif|Add PluginAssembly to Solution]]](images/pluginassembly_explorer/add_pluginassembly_to_solution.gif)
     </details>
 
   - Add PluginAssembly to last selected Solution
     <details>
 
-      [Video](files/pluginassembly_explorer/add_pluginassembly_into_solution_last.mp4)
+      [Video](files/pluginassembly_explorer/add_pluginassembly_to_solution_last.mp4)
 
-      [[[images/pluginassembly_explorer/add_pluginassembly_into_solution_last.gif|Add PluginAssembly to last selected Solution]]](images/pluginassembly_explorer/add_pluginassembly_into_solution_last.gif)
+      [[[images/pluginassembly_explorer/add_pluginassembly_to_solution_last.gif|Add PluginAssembly to last selected Solution]]](images/pluginassembly_explorer/add_pluginassembly_to_solution_last.gif)
     </details>
 
   - Add PluginAssembly Steps to Solution
     <details>
 
-      [Video](files/pluginassembly_explorer/add_pluginassembly_steps_into_solution.mp4)
+      [Video](files/pluginassembly_explorer/add_pluginassembly_steps_to_solution.mp4)
 
-      [[[images/pluginassembly_explorer/add_pluginassembly_steps_into_solution.gif|Add PluginAssembly Steps to Solution]]](images/pluginassembly_explorer/add_pluginassembly_steps_into_solution.gif)
+      [[[images/pluginassembly_explorer/add_pluginassembly_steps_to_solution.gif|Add PluginAssembly Steps to Solution]]](images/pluginassembly_explorer/add_pluginassembly_steps_to_solution.gif)
     </details>
 
   - Add PluginAssembly Steps to last selected Solution
     <details>
 
-      [Video](files/pluginassembly_explorer/add_pluginassembly_steps_into_solution_last.mp4)
+      [Video](files/pluginassembly_explorer/add_pluginassembly_steps_to_solution_last.mp4)
 
-      [[[images/pluginassembly_explorer/add_pluginassembly_steps_into_solution_last.gif|Add PluginAssembly Steps to last selected Solution]]](images/pluginassembly_explorer/add_pluginassembly_steps_into_solution_last.gif)
+      [[[images/pluginassembly_explorer/add_pluginassembly_steps_to_solution_last.gif|Add PluginAssembly Steps to last selected Solution]]](images/pluginassembly_explorer/add_pluginassembly_steps_to_solution_last.gif)
     </details>
 
 

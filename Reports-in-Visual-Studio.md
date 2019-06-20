@@ -169,17 +169,17 @@
   - Add Report to Solution
     <details>
 
-      [Video](files/reports/code_add_into_solution.mp4)
+      [Video](files/reports/code_add_to_solution.mp4)
 
-      [[[images/reports/code_add_into_solution.gif|Add Report to Solution]]](images/reports/code_add_into_solution.gif)
+      [[[images/reports/code_add_to_solution.gif|Add Report to Solution]]](images/reports/code_add_to_solution.gif)
     </details>
 
   - Add Report to last selected Solution
     <details>
 
-      [Video](files/reports/code_add_into_solution_last.mp4)
+      [Video](files/reports/code_add_to_solution_last.mp4)
 
-      [[[images/reports/code_add_into_solution_last.gif|Add Report to last selected Solution]]](images/reports/code_add_into_solution_last.gif)
+      [[[images/reports/code_add_to_solution_last.gif|Add Report to last selected Solution]]](images/reports/code_add_to_solution_last.gif)
     </details>
 
 
@@ -261,15 +261,15 @@
   - Add Report to Solution
     <details>
 
-      [Video](files/reports/file_add_into_solution.mp4)
+      [Video](files/reports/file_add_to_solution.mp4)
 
-      [[[images/reports/file_add_into_solution.gif|Add Report to Solution]]](images/reports/file_add_into_solution.gif)
+      [[[images/reports/file_add_to_solution.gif|Add Report to Solution]]](images/reports/file_add_to_solution.gif)
     </details>
 
   - Add Report to last selected Solution
     <details>
 
-      [Video](files/reports/file_add_into_solution_last.mp4)
+      [Video](files/reports/file_add_to_solution_last.mp4)
 
-      [[[images/reports/file_add_into_solution_last.gif|Add Report to last selected Solution]]](images/reports/file_add_into_solution_last.gif)
+      [[[images/reports/file_add_to_solution_last.gif|Add Report to last selected Solution]]](images/reports/file_add_to_solution_last.gif)
     </details>

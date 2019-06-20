@@ -158,17 +158,17 @@
   - Add SystemForm to Solution
     <details>
 
-      [Video](files/systemforms_explorer/form_add_into_solution.mp4)
+      [Video](files/systemforms_explorer/form_add_to_solution.mp4)
 
-      [[[images/systemforms_explorer/form_add_into_solution.gif|Add SystemForm to Solution]]](images/systemforms_explorer/form_add_into_solution.gif)
+      [[[images/systemforms_explorer/form_add_to_solution.gif|Add SystemForm to Solution]]](images/systemforms_explorer/form_add_to_solution.gif)
     </details>
 
   - Add SystemForm to last selected Solution
     <details>
 
-      [Video](files/systemforms_explorer/form_add_into_solution_last.mp4)
+      [Video](files/systemforms_explorer/form_add_to_solution_last.mp4)
 
-      [[[images/systemforms_explorer/form_add_into_solution_last.gif|Add SystemForm to last selected Solution]]](images/systemforms_explorer/form_add_into_solution_last.gif)
+      [[[images/systemforms_explorer/form_add_to_solution_last.gif|Add SystemForm to last selected Solution]]](images/systemforms_explorer/form_add_to_solution_last.gif)
     </details>
 
 
@@ -224,17 +224,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/systemforms_explorer/entity_add_into_solution.mp4)
+      [Video](files/systemforms_explorer/entity_add_to_solution.mp4)
 
-      [[[images/systemforms_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/systemforms_explorer/entity_add_into_solution.gif)
+      [[[images/systemforms_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/systemforms_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/systemforms_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/systemforms_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/systemforms_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/systemforms_explorer/entity_add_into_solution_last.gif)
+      [[[images/systemforms_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/systemforms_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

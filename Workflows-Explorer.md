@@ -141,17 +141,17 @@
   - Add Workflow to Solution
     <details>
 
-      [Video](files/workflows_explorer/workflow_add_into_solution.mp4)
+      [Video](files/workflows_explorer/workflow_add_to_solution.mp4)
 
-      [[[images/workflows_explorer/workflow_add_into_solution.gif|Add Workflow to Solution]]](images/workflows_explorer/workflow_add_into_solution.gif)
+      [[[images/workflows_explorer/workflow_add_to_solution.gif|Add Workflow to Solution]]](images/workflows_explorer/workflow_add_to_solution.gif)
     </details>
 
   - Add Workflow to last selected Solution
     <details>
 
-      [Video](files/workflows_explorer/workflow_add_into_solution_last.mp4)
+      [Video](files/workflows_explorer/workflow_add_to_solution_last.mp4)
 
-      [[[images/workflows_explorer/workflow_add_into_solution_last.gif|Add Workflow to last selected Solution]]](images/workflows_explorer/workflow_add_into_solution_last.gif)
+      [[[images/workflows_explorer/workflow_add_to_solution_last.gif|Add Workflow to last selected Solution]]](images/workflows_explorer/workflow_add_to_solution_last.gif)
     </details>
 
 
@@ -207,17 +207,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/workflows_explorer/entity_add_into_solution.mp4)
+      [Video](files/workflows_explorer/entity_add_to_solution.mp4)
 
-      [[[images/workflows_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/workflows_explorer/entity_add_into_solution.gif)
+      [[[images/workflows_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/workflows_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/workflows_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/workflows_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/workflows_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/workflows_explorer/entity_add_into_solution_last.gif)
+      [[[images/workflows_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/workflows_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

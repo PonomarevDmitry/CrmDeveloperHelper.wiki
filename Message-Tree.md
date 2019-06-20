@@ -47,17 +47,17 @@
   - Add Message to Solution
     <details>
 
-      [Video](files/message_tree/message_add_into_solution.mp4)
+      [Video](files/message_tree/message_add_to_solution.mp4)
 
-      [[[images/message_tree/message_add_into_solution.gif|Add Message to Solution]]](images/message_tree/message_add_into_solution.gif)
+      [[[images/message_tree/message_add_to_solution.gif|Add Message to Solution]]](images/message_tree/message_add_to_solution.gif)
     </details>
 
   - Add Message to last selected Solution
     <details>
 
-      [Video](files/message_tree/message_add_into_solution_last.mp4)
+      [Video](files/message_tree/message_add_to_solution_last.mp4)
 
-      [[[images/message_tree/message_add_into_solution_last.gif|Add Message to last selected Solution]]](images/message_tree/message_add_into_solution_last.gif)
+      [[[images/message_tree/message_add_to_solution_last.gif|Add Message to last selected Solution]]](images/message_tree/message_add_to_solution_last.gif)
     </details>
 
 
@@ -130,34 +130,34 @@
   - Add Single Message Filter to Solution in View by Entity
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_entity_single.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_entity_single.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_entity_single.gif|Add Single Message Filter to Solution in View by Entity]]](images/message_tree/messagefilter_add_into_solution_view_by_entity_single.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_entity_single.gif|Add Single Message Filter to Solution in View by Entity]]](images/message_tree/messagefilter_add_to_solution_view_by_entity_single.gif)
     </details>
 
   - Add Single Message Filter to last selected Solution in View by Entity
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_entity_single_last.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_entity_single_last.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_entity_single_last.gif|Add Single Message Filter to last selected Solution in View by Entity]]](images/message_tree/messagefilter_add_into_solution_view_by_entity_single_last.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_entity_single_last.gif|Add Single Message Filter to last selected Solution in View by Entity]]](images/message_tree/messagefilter_add_to_solution_view_by_entity_single_last.gif)
     </details>
 
 
   - Add All Message Filters to Solution in View by Entity
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_entity_all.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_entity_all.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_entity_all.gif|Add All Message Filters to Solution in View by Entity]]](images/message_tree/messagefilter_add_into_solution_view_by_entity_all.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_entity_all.gif|Add All Message Filters to Solution in View by Entity]]](images/message_tree/messagefilter_add_to_solution_view_by_entity_all.gif)
     </details>
 
   - Add All Message Filters to last selected Solution in View by Entity
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_entity_all_last.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_entity_all_last.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_entity_all_last.gif|Add All Message Filters to last selected Solution in View by Entity]]](images/message_tree/messagefilter_add_into_solution_view_by_entity_all_last.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_entity_all_last.gif|Add All Message Filters to last selected Solution in View by Entity]]](images/message_tree/messagefilter_add_to_solution_view_by_entity_all_last.gif)
     </details>
 
 
@@ -165,34 +165,34 @@
   - Add Single Message Filter to Solution in View by Message
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_message_single.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_message_single.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_message_single.gif|Add Single Message Filter to Solution in View by Message]]](images/message_tree/messagefilter_add_into_solution_view_by_message_single.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_message_single.gif|Add Single Message Filter to Solution in View by Message]]](images/message_tree/messagefilter_add_to_solution_view_by_message_single.gif)
     </details>
 
   - Add Single Message Filter to last selected Solution in View by Message
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_message_single_last.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_message_single_last.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_message_single_last.gif|Add Single Message Filter to last selected Solution in View by Message]]](images/message_tree/messagefilter_add_into_solution_view_by_message_single_last.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_message_single_last.gif|Add Single Message Filter to last selected Solution in View by Message]]](images/message_tree/messagefilter_add_to_solution_view_by_message_single_last.gif)
     </details>
 
 
   - Add All Message Filters to Solution in View by Message
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_message_all.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_message_all.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_message_all.gif|Add All Message Filters to Solution in View by Message]]](images/message_tree/messagefilter_add_into_solution_view_by_message_all.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_message_all.gif|Add All Message Filters to Solution in View by Message]]](images/message_tree/messagefilter_add_to_solution_view_by_message_all.gif)
     </details>
 
   - Add All Message Filters to last selected Solution in View by Message
     <details>
 
-      [Video](files/message_tree/messagefilter_add_into_solution_view_by_message_all_last.mp4)
+      [Video](files/message_tree/messagefilter_add_to_solution_view_by_message_all_last.mp4)
 
-      [[[images/message_tree/messagefilter_add_into_solution_view_by_message_all_last.gif|Add All Message Filters to last selected Solution in View by Message]]](images/message_tree/messagefilter_add_into_solution_view_by_message_all_last.gif)
+      [[[images/message_tree/messagefilter_add_to_solution_view_by_message_all_last.gif|Add All Message Filters to last selected Solution in View by Message]]](images/message_tree/messagefilter_add_to_solution_view_by_message_all_last.gif)
     </details>
 
 
@@ -287,17 +287,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/message_tree/entity_add_into_solution.mp4)
+      [Video](files/message_tree/entity_add_to_solution.mp4)
 
-      [[[images/message_tree/entity_add_into_solution.gif|Add Entity to Solution]]](images/message_tree/entity_add_into_solution.gif)
+      [[[images/message_tree/entity_add_to_solution.gif|Add Entity to Solution]]](images/message_tree/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/message_tree/entity_add_into_solution_last.mp4)
+      [Video](files/message_tree/entity_add_to_solution_last.mp4)
 
-      [[[images/message_tree/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/message_tree/entity_add_into_solution_last.gif)
+      [[[images/message_tree/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/message_tree/entity_add_to_solution_last.gif)
     </details>
 
 

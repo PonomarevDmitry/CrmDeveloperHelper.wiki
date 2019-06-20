@@ -39,17 +39,17 @@
   - Add Attribute to Solution
     <details>
 
-      [Video](files/attributemetadata_explorer/attribute_add_into_solution.mp4)
+      [Video](files/attributemetadata_explorer/attribute_add_to_solution.mp4)
 
-      [[[images/attributemetadata_explorer/attribute_add_into_solution.gif|Add Attribute to Solution]]](images/attributemetadata_explorer/attribute_add_into_solution.gif)
+      [[[images/attributemetadata_explorer/attribute_add_to_solution.gif|Add Attribute to Solution]]](images/attributemetadata_explorer/attribute_add_to_solution.gif)
     </details>
 
   - Add Attribute to last selected Solution
     <details>
 
-      [Video](files/attributemetadata_explorer/attribute_add_into_solution_last.mp4)
+      [Video](files/attributemetadata_explorer/attribute_add_to_solution_last.mp4)
 
-      [[[images/attributemetadata_explorer/attribute_add_into_solution_last.gif|Add Attribute to last selected Solution]]](images/attributemetadata_explorer/attribute_add_into_solution_last.gif)
+      [[[images/attributemetadata_explorer/attribute_add_to_solution_last.gif|Add Attribute to last selected Solution]]](images/attributemetadata_explorer/attribute_add_to_solution_last.gif)
     </details>
 
 
@@ -118,17 +118,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/attributemetadata_explorer/entity_add_into_solution.mp4)
+      [Video](files/attributemetadata_explorer/entity_add_to_solution.mp4)
 
-      [[[images/attributemetadata_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/attributemetadata_explorer/entity_add_into_solution.gif)
+      [[[images/attributemetadata_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/attributemetadata_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/attributemetadata_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/attributemetadata_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/attributemetadata_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/attributemetadata_explorer/entity_add_into_solution_last.gif)
+      [[[images/attributemetadata_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/attributemetadata_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

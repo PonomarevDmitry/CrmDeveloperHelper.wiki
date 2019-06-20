@@ -98,17 +98,17 @@
   - Add Chart to Solution
     <details>
 
-      [Video](files/charts_explorer/chart_add_into_solution.mp4)
+      [Video](files/charts_explorer/chart_add_to_solution.mp4)
 
-      [[[images/charts_explorer/chart_add_into_solution.gif|Add Chart to Solution]]](images/charts_explorer/chart_add_into_solution.gif)
+      [[[images/charts_explorer/chart_add_to_solution.gif|Add Chart to Solution]]](images/charts_explorer/chart_add_to_solution.gif)
     </details>
 
   - Add Chart to last selected Solution
     <details>
 
-      [Video](files/charts_explorer/chart_add_into_solution_last.mp4)
+      [Video](files/charts_explorer/chart_add_to_solution_last.mp4)
 
-      [[[images/charts_explorer/chart_add_into_solution_last.gif|Add Chart to last selected Solution]]](images/charts_explorer/chart_add_into_solution_last.gif)
+      [[[images/charts_explorer/chart_add_to_solution_last.gif|Add Chart to last selected Solution]]](images/charts_explorer/chart_add_to_solution_last.gif)
     </details>
 
 
@@ -164,17 +164,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/charts_explorer/entity_add_into_solution.mp4)
+      [Video](files/charts_explorer/entity_add_to_solution.mp4)
 
-      [[[images/charts_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/charts_explorer/entity_add_into_solution.gif)
+      [[[images/charts_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/charts_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/charts_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/charts_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/charts_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/charts_explorer/entity_add_into_solution_last.gif)
+      [[[images/charts_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/charts_explorer/entity_add_to_solution_last.gif)
     </details>
 
 

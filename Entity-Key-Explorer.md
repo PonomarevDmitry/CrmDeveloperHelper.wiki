@@ -21,17 +21,17 @@
   - Add EntityKey to Solution
     <details>
 
-      [Video](files/entitykey_explorer/key_add_into_solution.mp4)
+      [Video](files/entitykey_explorer/key_add_to_solution.mp4)
 
-      [[[images/entitykey_explorer/key_add_into_solution.gif|Add EntityKey to Solution]]](images/entitykey_explorer/key_add_into_solution.gif)
+      [[[images/entitykey_explorer/key_add_to_solution.gif|Add EntityKey to Solution]]](images/entitykey_explorer/key_add_to_solution.gif)
     </details>
 
   - Add EntityKey to last selected Solution
     <details>
 
-      [Video](files/entitykey_explorer/key_add_into_solution_last.mp4)
+      [Video](files/entitykey_explorer/key_add_to_solution_last.mp4)
 
-      [[[images/entitykey_explorer/key_add_into_solution_last.gif|Add EntityKey to last selected Solution]]](images/entitykey_explorer/key_add_into_solution_last.gif)
+      [[[images/entitykey_explorer/key_add_to_solution_last.gif|Add EntityKey to last selected Solution]]](images/entitykey_explorer/key_add_to_solution_last.gif)
     </details>
 
 
@@ -84,17 +84,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](files/entitykey_explorer/entity_add_into_solution.mp4)
+      [Video](files/entitykey_explorer/entity_add_to_solution.mp4)
 
-      [[[images/entitykey_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/entitykey_explorer/entity_add_into_solution.gif)
+      [[[images/entitykey_explorer/entity_add_to_solution.gif|Add Entity to Solution]]](images/entitykey_explorer/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](files/entitykey_explorer/entity_add_into_solution_last.mp4)
+      [Video](files/entitykey_explorer/entity_add_to_solution_last.mp4)
 
-      [[[images/entitykey_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/entitykey_explorer/entity_add_into_solution_last.gif)
+      [[[images/entitykey_explorer/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/entitykey_explorer/entity_add_to_solution_last.gif)
     </details>
 
 
