@@ -3,13 +3,13 @@
   - Add EntityMetadata Schema and Proxy files to Visual Studio Project
     <details>
 
-      [Account.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/Account.cs)
+      [Account.cs](images/csharp_files_generating/Account.cs)
 
-      [Account.Generated.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/Account.Generated.cs)
+      [Account.Generated.cs](images/csharp_files_generating/Account.Generated.cs)
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/add_entity_schema_and_proxy.mp4?raw=true)
+      [Video](files/csharp_files_generating/add_entity_schema_and_proxy.mp4)
 
-      [![Add EntityMetadata Schema and Proxy files to Visual Studio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/add_entity_schema_and_proxy.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/add_entity_schema_and_proxy.gif?raw=true)
+      [[[images/csharp_files_generating/add_entity_schema_and_proxy.gif|Add EntityMetadata Schema and Proxy files to Visual Studio Project]]](images/csharp_files_generating/add_entity_schema_and_proxy.gif)
     </details>
 
 
@@ -17,25 +17,25 @@
   - Add Global OptionSet Schema file to Visual Studio Project
     <details>
 
-      [gbc_multiselect.Generated.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/gbc_multiselect.Generated.cs)
+      [gbc_multiselect.Generated.cs](images/csharp_files_generating/gbc_multiselect.Generated.cs)
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/add_global_optionset_schema.mp4?raw=true)
+      [Video](files/csharp_files_generating/add_global_optionset_schema.mp4)
 
-      [![Add Global OptionSet Schema file to Visual Studio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/add_global_optionset_schema.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/add_global_optionset_schema.gif?raw=true)
+      [[[images/csharp_files_generating/add_global_optionset_schema.gif|Add Global OptionSet Schema file to Visual Studio Project]]](images/csharp_files_generating/add_global_optionset_schema.gif)
     </details>
 
   - Add SdkMessageRequest Proxy file to Visual Studio Project
     <details>
 
-      [Create.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/Create.cs)
+      [Create.cs](images/csharp_files_generating/Create.cs)
 
-      [CompoundCreate.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/CompoundCreate.cs)
+      [CompoundCreate.cs](images/csharp_files_generating/CompoundCreate.cs)
 
-      [gbc_TestAction.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/gbc_TestAction.cs)
+      [gbc_TestAction.cs](images/csharp_files_generating/gbc_TestAction.cs)
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/add_sdkmessagerequest_proxy.mp4?raw=true)
+      [Video](files/csharp_files_generating/add_sdkmessagerequest_proxy.mp4)
 
-      [![Add SdkMessageRequest Proxy file to Visual Studio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/add_sdkmessagerequest_proxy.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/add_sdkmessagerequest_proxy.gif?raw=true)
+      [[[images/csharp_files_generating/add_sdkmessagerequest_proxy.gif|Add SdkMessageRequest Proxy file to Visual Studio Project]]](images/csharp_files_generating/add_sdkmessagerequest_proxy.gif)
     </details>
 
 # Updating C# files
@@ -45,9 +45,9 @@
   - Updating Entity Proxy File
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_proxy_file.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_proxy_file.mp4)
 
-      [![Updating Entity Proxy File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_proxy_file.gif|Updating Entity Proxy File]]](images/csharp_files_generating/code_update_entity_proxy_file.gif)
     </details>
 
 
@@ -55,9 +55,9 @@
   - Updating Entity Proxy File with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_proxy_file_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_proxy_file_with_options.mp4)
 
-      [![Updating Entity Proxy File with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_proxy_file_with_options.gif|Updating Entity Proxy File with Options]]](images/csharp_files_generating/code_update_entity_proxy_file_with_options.gif)
     </details>
 
 
@@ -65,9 +65,9 @@
   - Updating Entity Proxy File with Entity Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_proxy_file_with_select.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_proxy_file_with_select.mp4)
 
-      [![Updating Entity Proxy File with Entity Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file_with_select.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_proxy_file_with_select.gif|Updating Entity Proxy File with Entity Select]]](images/csharp_files_generating/code_update_entity_proxy_file_with_select.gif)
     </details>
 
 
@@ -75,9 +75,9 @@
   - Updating Entity Proxy File with Wrong File Name
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_proxy_file_wrong_filename.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_proxy_file_wrong_filename.mp4)
 
-      [![Updating Entity Proxy File with Wrong File Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file_wrong_filename.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_proxy_file_wrong_filename.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_proxy_file_wrong_filename.gif|Updating Entity Proxy File with Wrong File Name]]](images/csharp_files_generating/code_update_entity_proxy_file_wrong_filename.gif)
     </details>
 
 
@@ -85,9 +85,9 @@
   - Updating Entity Schema File
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_schema_file.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_schema_file.mp4)
 
-      [![Updating Entity Schema File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_schema_file.gif|Updating Entity Schema File]]](images/csharp_files_generating/code_update_entity_schema_file.gif)
     </details>
 
 
@@ -95,9 +95,9 @@
   - Updating Entity Schema File with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_schema_file_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_schema_file_with_options.mp4)
 
-      [![Updating Entity Schema File with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_schema_file_with_options.gif|Updating Entity Schema File with Options]]](images/csharp_files_generating/code_update_entity_schema_file_with_options.gif)
     </details>
 
 
@@ -105,9 +105,9 @@
   - Updating Entity Schema File with Entity Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_schema_file_with_select.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_schema_file_with_select.mp4)
 
-      [![Updating Entity Schema File with Entity Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file_with_select.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_schema_file_with_select.gif|Updating Entity Schema File with Entity Select]]](images/csharp_files_generating/code_update_entity_schema_file_with_select.gif)
     </details>
 
 
@@ -115,9 +115,9 @@
   - Updating Entity Schema File with Wrong File Name
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_entity_schema_file_wrong_filename.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_entity_schema_file_wrong_filename.mp4)
 
-      [![Updating Entity Schema File with Wrong File Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file_wrong_filename.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_entity_schema_file_wrong_filename.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_entity_schema_file_wrong_filename.gif|Updating Entity Schema File with Wrong File Name]]](images/csharp_files_generating/code_update_entity_schema_file_wrong_filename.gif)
     </details>
 
 
@@ -125,9 +125,9 @@
   - Updating Global OptionSet Schema File
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_global_optionset_schema_file.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_global_optionset_schema_file.mp4)
 
-      [![Updating Global OptionSet Schema File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_global_optionset_schema_file.gif|Updating Global OptionSet Schema File]]](images/csharp_files_generating/code_update_global_optionset_schema_file.gif)
     </details>
 
 
@@ -135,9 +135,9 @@
   - Updating Global OptionSet Schema File with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_global_optionset_schema_file_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_global_optionset_schema_file_with_options.mp4)
 
-      [![Updating Global OptionSet Schema File with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_global_optionset_schema_file_with_options.gif|Updating Global OptionSet Schema File with Options]]](images/csharp_files_generating/code_update_global_optionset_schema_file_with_options.gif)
     </details>
 
 
@@ -145,9 +145,9 @@
   - Updating Global OptionSet Schema File with OptionSet Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_global_optionset_schema_file_with_select.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_global_optionset_schema_file_with_select.mp4)
 
-      [![Updating Global OptionSet Schema File with OptionSet Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file_with_select.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_global_optionset_schema_file_with_select.gif|Updating Global OptionSet Schema File with OptionSet Select]]](images/csharp_files_generating/code_update_global_optionset_schema_file_with_select.gif)
     </details>
 
 
@@ -155,9 +155,9 @@
   - Updating Global OptionSet Schema File with Wrong File Name
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/code_update_global_optionset_schema_file_wrong_filename.mp4?raw=true)
+      [Video](files/csharp_files_generating/code_update_global_optionset_schema_file_wrong_filename.mp4)
 
-      [![Updating Global OptionSet Schema File with Wrong File Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file_wrong_filename.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/code_update_global_optionset_schema_file_wrong_filename.gif?raw=true)
+      [[[images/csharp_files_generating/code_update_global_optionset_schema_file_wrong_filename.gif|Updating Global OptionSet Schema File with Wrong File Name]]](images/csharp_files_generating/code_update_global_optionset_schema_file_wrong_filename.gif)
     </details>
 
 ## Opened Documents
@@ -165,9 +165,9 @@
   - Updating Entity Proxy Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/documents_update_entity_proxy_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/documents_update_entity_proxy_files.mp4)
 
-      [![Updating Entity Proxy Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_proxy_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_proxy_files.gif?raw=true)
+      [[[images/csharp_files_generating/documents_update_entity_proxy_files.gif|Updating Entity Proxy Files]]](images/csharp_files_generating/documents_update_entity_proxy_files.gif)
     </details>
 
 
@@ -175,9 +175,9 @@
   - Updating Entity Proxy Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/documents_update_entity_proxy_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/documents_update_entity_proxy_files_with_options.mp4)
 
-      [![Updating Entity Proxy Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_proxy_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_proxy_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/documents_update_entity_proxy_files_with_options.gif|Updating Entity Proxy Files with Options]]](images/csharp_files_generating/documents_update_entity_proxy_files_with_options.gif)
     </details>
 
 
@@ -185,9 +185,9 @@
   - Updating Entity Schema Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/documents_update_entity_schema_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/documents_update_entity_schema_files.mp4)
 
-      [![Updating Entity Schema Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_schema_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_schema_files.gif?raw=true)
+      [[[images/csharp_files_generating/documents_update_entity_schema_files.gif|Updating Entity Schema Files]]](images/csharp_files_generating/documents_update_entity_schema_files.gif)
     </details>
 
 
@@ -195,9 +195,9 @@
   - Updating Entity Schema Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/documents_update_entity_schema_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/documents_update_entity_schema_files_with_options.mp4)
 
-      [![Updating Entity Schema Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_schema_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_entity_schema_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/documents_update_entity_schema_files_with_options.gif|Updating Entity Schema Files with Options]]](images/csharp_files_generating/documents_update_entity_schema_files_with_options.gif)
     </details>
 
 
@@ -205,9 +205,9 @@
   - Updating Global OptionSet Schema Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/documents_update_global_optionset_schema_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/documents_update_global_optionset_schema_files.mp4)
 
-      [![Updating Global OptionSet Schema Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_global_optionset_schema_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_global_optionset_schema_files.gif?raw=true)
+      [[[images/csharp_files_generating/documents_update_global_optionset_schema_files.gif|Updating Global OptionSet Schema Files]]](images/csharp_files_generating/documents_update_global_optionset_schema_files.gif)
     </details>
 
 
@@ -215,9 +215,9 @@
   - Updating Global OptionSet Schema Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/documents_update_global_optionset_schema_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/documents_update_global_optionset_schema_files_with_options.mp4)
 
-      [![Updating Global OptionSet Schema Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_global_optionset_schema_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/documents_update_global_optionset_schema_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/documents_update_global_optionset_schema_files_with_options.gif|Updating Global OptionSet Schema Files with Options]]](images/csharp_files_generating/documents_update_global_optionset_schema_files_with_options.gif)
     </details>
 
 ## File in Solution Explorer
@@ -227,9 +227,9 @@
   - Updating Entity Proxy Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_proxy_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_proxy_files.mp4)
 
-      [![Updating Entity Proxy Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_files.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_proxy_files.gif|Updating Entity Proxy Files]]](images/csharp_files_generating/file_update_entity_proxy_files.gif)
     </details>
 
 
@@ -237,9 +237,9 @@
   - Updating Entity Proxy Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_proxy_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_proxy_files_with_options.mp4)
 
-      [![Updating Entity Proxy Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_proxy_files_with_options.gif|Updating Entity Proxy Files with Options]]](images/csharp_files_generating/file_update_entity_proxy_files_with_options.gif)
     </details>
 
 
@@ -247,9 +247,9 @@
   - Updating Entity Proxy File with Entity Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_proxy_file_with_select.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_proxy_file_with_select.mp4)
 
-      [![Updating Entity Proxy File with Entity Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_file_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_file_with_select.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_proxy_file_with_select.gif|Updating Entity Proxy File with Entity Select]]](images/csharp_files_generating/file_update_entity_proxy_file_with_select.gif)
     </details>
 
 
@@ -257,9 +257,9 @@
   - Updating Entity Proxy File with Wrong File Name
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_proxy_file_wrong_filename.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_proxy_file_wrong_filename.mp4)
 
-      [![Updating Entity Proxy File with Wrong File Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_file_wrong_filename.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_proxy_file_wrong_filename.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_proxy_file_wrong_filename.gif|Updating Entity Proxy File with Wrong File Name]]](images/csharp_files_generating/file_update_entity_proxy_file_wrong_filename.gif)
     </details>
 
 
@@ -267,9 +267,9 @@
   - Updating Entity Schema Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_schema_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_schema_files.mp4)
 
-      [![Updating Entity Schema Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_files.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_schema_files.gif|Updating Entity Schema Files]]](images/csharp_files_generating/file_update_entity_schema_files.gif)
     </details>
 
 
@@ -277,9 +277,9 @@
   - Updating Entity Schema Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_schema_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_schema_files_with_options.mp4)
 
-      [![Updating Entity Schema Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_schema_files_with_options.gif|Updating Entity Schema Files with Options]]](images/csharp_files_generating/file_update_entity_schema_files_with_options.gif)
     </details>
 
 
@@ -287,9 +287,9 @@
   - Updating Entity Schema File with Entity Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_schema_file_with_select.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_schema_file_with_select.mp4)
 
-      [![Updating Entity Schema Files with Entity Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_file_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_file_with_select.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_schema_file_with_select.gif|Updating Entity Schema Files with Entity Select]]](images/csharp_files_generating/file_update_entity_schema_file_with_select.gif)
     </details>
 
 
@@ -297,9 +297,9 @@
   - Updating Entity Schema File with Wrong File Name
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_entity_schema_file_wrong_filename.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_entity_schema_file_wrong_filename.mp4)
 
-      [![Updating Entity Schema Files with Wrong File Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_file_wrong_filename.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_entity_schema_file_wrong_filename.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_entity_schema_file_wrong_filename.gif|Updating Entity Schema Files with Wrong File Name]]](images/csharp_files_generating/file_update_entity_schema_file_wrong_filename.gif)
     </details>
 
 
@@ -307,9 +307,9 @@
   - Updating Global OptionSet Schema Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_global_optionset_schema_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_global_optionset_schema_files.mp4)
 
-      [![Updating Global OptionSet Schema Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_files.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_global_optionset_schema_files.gif|Updating Global OptionSet Schema Files]]](images/csharp_files_generating/file_update_global_optionset_schema_files.gif)
     </details>
 
 
@@ -317,9 +317,9 @@
   - Updating Global OptionSet Schema Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_global_optionset_schema_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_global_optionset_schema_files_with_options.mp4)
 
-      [![Updating Global OptionSet Schema Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_global_optionset_schema_files_with_options.gif|Updating Global OptionSet Schema Files with Options]]](images/csharp_files_generating/file_update_global_optionset_schema_files_with_options.gif)
     </details>
 
 
@@ -327,9 +327,9 @@
   - Updating Global OptionSet Schema File with OptionSet Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_global_optionset_schema_file_with_select.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_global_optionset_schema_file_with_select.mp4)
 
-      [![Updating Global OptionSet Schema File with OptionSet Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_file_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_file_with_select.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_global_optionset_schema_file_with_select.gif|Updating Global OptionSet Schema File with OptionSet Select]]](images/csharp_files_generating/file_update_global_optionset_schema_file_with_select.gif)
     </details>
 
 
@@ -337,9 +337,9 @@
   - Updating Global OptionSet Schema File with Wrong File Name
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/file_update_global_optionset_schema_file_wrong_filename.mp4?raw=true)
+      [Video](files/csharp_files_generating/file_update_global_optionset_schema_file_wrong_filename.mp4)
 
-      [![Updating Global OptionSet Schema File with Wrong File Name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_file_wrong_filename.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/file_update_global_optionset_schema_file_wrong_filename.gif?raw=true)
+      [[[images/csharp_files_generating/file_update_global_optionset_schema_file_wrong_filename.gif|Updating Global OptionSet Schema File with Wrong File Name]]](images/csharp_files_generating/file_update_global_optionset_schema_file_wrong_filename.gif)
     </details>
 
 
@@ -351,9 +351,9 @@
   - Updating Global OptionSet Schema Files
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/folder_update_global_optionset_schema_files.mp4?raw=true)
+      [Video](files/csharp_files_generating/folder_update_global_optionset_schema_files.mp4)
 
-      [![Updating Global OptionSet Schema Files](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/folder_update_global_optionset_schema_files.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/folder_update_global_optionset_schema_files.gif?raw=true)
+      [[[images/csharp_files_generating/folder_update_global_optionset_schema_files.gif|Updating Global OptionSet Schema Files]]](images/csharp_files_generating/folder_update_global_optionset_schema_files.gif)
     </details>
 
 
@@ -361,7 +361,7 @@
   - Updating Global OptionSet Schema Files with Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/video/folder_update_global_optionset_schema_files_with_options.mp4?raw=true)
+      [Video](files/csharp_files_generating/folder_update_global_optionset_schema_files_with_options.mp4)
 
-      [![Updating Global OptionSet Schema Files with Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/folder_update_global_optionset_schema_files_with_options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/csharp_files_generating/folder_update_global_optionset_schema_files_with_options.gif?raw=true)
+      [[[images/csharp_files_generating/folder_update_global_optionset_schema_files_with_options.gif|Updating Global OptionSet Schema Files with Options]]](images/csharp_files_generating/folder_update_global_optionset_schema_files_with_options.gif)
     </details>

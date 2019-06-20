@@ -1,17 +1,17 @@
   - Organization Comparer SystemForm Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/filter.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/filter.mp4)
 
-      [![Organization Comparer SystemForm Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/filter.gif?raw=true)
+      [[[images/organizationcomparer_systemform/filter.gif|Organization Comparer SystemForm Filter]]](images/organizationcomparer_systemform/filter.gif)
     </details>
 
   - Organization Comparer SystemForm Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/options.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/options.mp4)
 
-      [![Organization Comparer SystemForm Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/options.gif?raw=true)
+      [[[images/organizationcomparer_systemform/options.gif|Organization Comparer SystemForm Options]]](images/organizationcomparer_systemform/options.gif)
     </details>
 
 
@@ -22,41 +22,41 @@
   - Showing Difference SystemForm Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/show_difference_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/show_difference_entity_description.mp4)
 
-      [![Showing Difference SystemForm Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_systemform/show_difference_entity_description.gif|Showing Difference SystemForm Entity Description]]](images/organizationcomparer_systemform/show_difference_entity_description.gif)
     </details>
 
   - Showing Difference SystemForm Form Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/show_difference_form_description.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/show_difference_form_description.mp4)
 
-      [![Showing Difference SystemForm Form Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_form_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_form_description.gif?raw=true)
+      [[[images/organizationcomparer_systemform/show_difference_form_description.gif|Showing Difference SystemForm Form Description]]](images/organizationcomparer_systemform/show_difference_form_description.gif)
     </details>
 
   - Showing Difference SystemForm FormXml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/show_difference_formxml.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/show_difference_formxml.mp4)
 
-      [![Showing Difference SystemForm FormXml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_formxml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_formxml.gif?raw=true)
+      [[[images/organizationcomparer_systemform/show_difference_formxml.gif|Showing Difference SystemForm FormXml]]](images/organizationcomparer_systemform/show_difference_formxml.gif)
     </details>
 
   - Showing Difference SystemForm FormJson
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/show_difference_formjson.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/show_difference_formjson.mp4)
 
-      [![Showing Difference SystemForm FormJson](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_formjson.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_formjson.gif?raw=true)
+      [[[images/organizationcomparer_systemform/show_difference_formjson.gif|Showing Difference SystemForm FormJson]]](images/organizationcomparer_systemform/show_difference_formjson.gif)
     </details>
 
   - Showing Difference SystemForm WebReources
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/show_difference_webresources.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/show_difference_webresources.mp4)
 
-      [![Showing Difference SystemForm WebReources](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_webresources.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/show_difference_webresources.gif?raw=true)
+      [[[images/organizationcomparer_systemform/show_difference_webresources.gif|Showing Difference SystemForm WebReources]]](images/organizationcomparer_systemform/show_difference_webresources.gif)
     </details>
 
 
@@ -67,49 +67,49 @@
   - Open SystemForm in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/open_in_web.mp4)
 
-      [![Open SystemForm in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_systemform/open_in_web.gif|Open SystemForm in Web]]](images/organizationcomparer_systemform/open_in_web.gif)
     </details>
 
   - Create SystemForm Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/create_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/create_entity_description.mp4)
 
-      [![Create SystemForm Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/create_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_systemform/create_entity_description.gif|Create SystemForm Entity Description]]](images/organizationcomparer_systemform/create_entity_description.gif)
     </details>
 
   - Create SystemForm Form Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/create_form_description.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/create_form_description.mp4)
 
-      [![Create SystemForm Form Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/create_form_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/create_form_description.gif?raw=true)
+      [[[images/organizationcomparer_systemform/create_form_description.gif|Create SystemForm Form Description]]](images/organizationcomparer_systemform/create_form_description.gif)
     </details>
 
   - Export SystemForm FormXml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/export_formxml.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/export_formxml.mp4)
 
-      [![Export SystemForm FormXml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/export_formxml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/export_formxml.gif?raw=true)
+      [[[images/organizationcomparer_systemform/export_formxml.gif|Export SystemForm FormXml]]](images/organizationcomparer_systemform/export_formxml.gif)
     </details>
 
   - Export SystemForm FormJson
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/export_formjson.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/export_formjson.mp4)
 
-      [![Export SystemForm FormJson](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/export_formjson.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/export_formjson.gif?raw=true)
+      [[[images/organizationcomparer_systemform/export_formjson.gif|Export SystemForm FormJson]]](images/organizationcomparer_systemform/export_formjson.gif)
     </details>
 
   - Export SystemForm WebReources
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/export_webresources.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/export_webresources.mp4)
 
-      [![Export SystemForm WebReources](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/export_webresources.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/export_webresources.gif?raw=true)
+      [[[images/organizationcomparer_systemform/export_webresources.gif|Export SystemForm WebReources]]](images/organizationcomparer_systemform/export_webresources.gif)
     </details>
 
 
@@ -117,17 +117,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/entity_open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_systemform/entity_open_in_web.gif|Open Entity Customization in Web]]](images/organizationcomparer_systemform/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/entity_open_list_in_web.gif?raw=true)
+      [[[images/organizationcomparer_systemform/entity_open_list_in_web.gif|Open Entity List in Web]]](images/organizationcomparer_systemform/entity_open_list_in_web.gif)
     </details>
 
 
@@ -152,9 +152,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_systemform/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_systemform/other_explorers.gif)
     </details>
 
 
@@ -172,7 +172,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_systemform/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_systemform/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_systemform/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_systemform/organization_comparer.gif)
     </details>
+

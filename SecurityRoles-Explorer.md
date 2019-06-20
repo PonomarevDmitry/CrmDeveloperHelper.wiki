@@ -1,9 +1,9 @@
   - Open SecurityRoles Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/common.mp4?raw=true)
+      [Video](files/securityroles_explorer/common.mp4)
 
-      [![Open SecurityRoles Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/common.gif?raw=true)
+      [[[images/securityroles_explorer/common.gif|Open SecurityRoles Explorer from Common]]](images/securityroles_explorer/common.gif)
     </details>
 
 # Security Roles Operations
@@ -11,9 +11,9 @@
   - Changing Role and Entity Privileges
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_changing.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_changing.mp4)
 
-      [![Changing Role and Entity Privileges](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_changing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_changing.gif?raw=true)
+      [[[images/securityroles_explorer/role_changing.gif|Changing Role and Entity Privileges]]](images/securityroles_explorer/role_changing.gif)
     </details>
 
 
@@ -21,33 +21,33 @@
   - Assign Role to User
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_assign_user.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_assign_user.mp4)
 
-      [![Assign Role to User](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_user.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_user.gif?raw=true)
+      [[[images/securityroles_explorer/role_assign_user.gif|Assign Role to User]]](images/securityroles_explorer/role_assign_user.gif)
     </details>
 
   - Assign Roles to User
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_assign_user_to_roles.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_assign_user_to_roles.mp4)
 
-      [![Assign Roles to User](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_user_to_roles.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_user_to_roles.gif?raw=true)
+      [[[images/securityroles_explorer/role_assign_user_to_roles.gif|Assign Roles to User]]](images/securityroles_explorer/role_assign_user_to_roles.gif)
     </details>
 
   - Remove Role from Users by ContextMenu
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_remove_user_contextmenu.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_remove_user_contextmenu.mp4)
 
-      [![Remove Role from Users by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_user_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_user_contextmenu.gif?raw=true)
+      [[[images/securityroles_explorer/role_remove_user_contextmenu.gif|Remove Role from Users by ContextMenu]]](images/securityroles_explorer/role_remove_user_contextmenu.gif)
     </details>
 
   - Remove Role from Users by Button
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_remove_user_button.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_remove_user_button.mp4)
 
-      [![Remove Role from Users by Button](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_user_button.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_user_button.gif?raw=true)
+      [[[images/securityroles_explorer/role_remove_user_button.gif|Remove Role from Users by Button]]](images/securityroles_explorer/role_remove_user_button.gif)
     </details>
 
 
@@ -56,33 +56,33 @@
   - Assign Role to Team
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_assign_team.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_assign_team.mp4)
 
-      [![Assign Role to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_team.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_team.gif?raw=true)
+      [[[images/securityroles_explorer/role_assign_team.gif|Assign Role to Team]]](images/securityroles_explorer/role_assign_team.gif)
     </details>
 
   - Assign Roles to Team
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_assign_team_to_roles.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_assign_team_to_roles.mp4)
 
-      [![Assign Roles to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_team_to_roles.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_assign_team_to_roles.gif?raw=true)
+      [[[images/securityroles_explorer/role_assign_team_to_roles.gif|Assign Roles to Team]]](images/securityroles_explorer/role_assign_team_to_roles.gif)
     </details>
 
   - Remove Role from Teams by ContextMenu
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_remove_team_contextmenu.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_remove_team_contextmenu.mp4)
 
-      [![Remove Role from Teams by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_team_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_team_contextmenu.gif?raw=true)
+      [[[images/securityroles_explorer/role_remove_team_contextmenu.gif|Remove Role from Teams by ContextMenu]]](images/securityroles_explorer/role_remove_team_contextmenu.gif)
     </details>
 
   - Remove Role from Teams by Button
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_remove_team_button.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_remove_team_button.mp4)
 
-      [![Remove Role from Teams by Button](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_team_button.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_remove_team_button.gif?raw=true)
+      [[[images/securityroles_explorer/role_remove_team_button.gif|Remove Role from Teams by Button]]](images/securityroles_explorer/role_remove_team_button.gif)
     </details>
 
 
@@ -96,25 +96,25 @@
   - Open Role in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_open_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_open_in_web.mp4)
 
-      [![Open Role in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/role_open_in_web.gif|Open Role in Web]]](images/securityroles_explorer/role_open_in_web.gif)
     </details>
 
   - Open Role List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_open_list_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_open_list_in_web.mp4)
 
-      [![Open Role List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_list_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/role_open_list_in_web.gif|Open Role List in Web]]](images/securityroles_explorer/role_open_list_in_web.gif)
     </details>
 
   - Create Role Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_create_entity_description.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_create_entity_description.mp4)
 
-      [![Create Role Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_create_entity_description.gif?raw=true)
+      [[[images/securityroles_explorer/role_create_entity_description.gif|Create Role Entity Description]]](images/securityroles_explorer/role_create_entity_description.gif)
     </details>
 
   - Compare Role Privileges
@@ -125,9 +125,9 @@
   - Create Role BackUp
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_create_backup.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_create_backup.mp4)
 
-      [![Create Role BackUp](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_create_backup.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_create_backup.gif?raw=true)
+      [[[images/securityroles_explorer/role_create_backup.gif|Create Role BackUp]]](images/securityroles_explorer/role_create_backup.gif)
     </details>
 
   - Change Role Privileges
@@ -144,9 +144,9 @@
   - Copy Role Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_clipboard.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_clipboard.mp4)
 
-      [![Copy Role Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_clipboard.gif?raw=true)
+      [[[images/securityroles_explorer/role_clipboard.gif|Copy Role Information to Clipboard]]](images/securityroles_explorer/role_clipboard.gif)
     </details>
 
 
@@ -155,17 +155,17 @@
   - Add Role in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_add_into_solution.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_add_into_solution.mp4)
 
-      [![Add Role in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_add_into_solution.gif?raw=true)
+      [[[images/securityroles_explorer/role_add_into_solution.gif|Add Role in Solution]]](images/securityroles_explorer/role_add_into_solution.gif)
     </details>
 
   - Add Role in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_add_into_solution_last.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_add_into_solution_last.mp4)
 
-      [![Add Role in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_add_into_solution_last.gif?raw=true)
+      [[[images/securityroles_explorer/role_add_into_solution_last.gif|Add Role in last selected Solution]]](images/securityroles_explorer/role_add_into_solution_last.gif)
     </details>
 
 
@@ -173,25 +173,25 @@
   - Open Solutions with Role
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_solution_containing.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_solution_containing.mp4)
 
-      [![role_solution_containing](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_solution_containing.gif?raw=true)
+      [[[images/securityroles_explorer/role_solution_containing.gif|role_solution_containing]]](images/securityroles_explorer/role_solution_containing.gif)
     </details>
 
   - Open Role Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_open_dependent_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_open_dependent_in_web.mp4)
 
-      [![role_open_dependent_in_web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_dependent_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/role_open_dependent_in_web.gif|role_open_dependent_in_web]]](images/securityroles_explorer/role_open_dependent_in_web.gif)
     </details>
 
   - Open Role Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/role_open_dependent_in_window.mp4?raw=true)
+      [Video](files/securityroles_explorer/role_open_dependent_in_window.mp4)
 
-      [![role_open_dependent_in_window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/role_open_dependent_in_window.gif?raw=true)
+      [[[images/securityroles_explorer/role_open_dependent_in_window.gif|role_open_dependent_in_window]]](images/securityroles_explorer/role_open_dependent_in_window.gif)
     </details>
 
 
@@ -200,41 +200,41 @@
   - Open User in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/user_open_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/user_open_in_web.mp4)
 
-      [![Open User in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_open_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/user_open_in_web.gif|Open User in Web]]](images/securityroles_explorer/user_open_in_web.gif)
     </details>
 
   - Open User List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/user_open_list_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/user_open_list_in_web.mp4)
 
-      [![Open User List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_open_list_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/user_open_list_in_web.gif|Open User List in Web]]](images/securityroles_explorer/user_open_list_in_web.gif)
     </details>
 
   - Open [[Users Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/user_open_users_explorer.mp4?raw=true)
+      [Video](files/securityroles_explorer/user_open_users_explorer.mp4)
 
-      [![Open Users Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_open_users_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_open_users_explorer.gif?raw=true)
+      [[[images/securityroles_explorer/user_open_users_explorer.gif|Open Users Explorer]]](images/securityroles_explorer/user_open_users_explorer.gif)
     </details>
 
   - Create User Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/user_create_entity_description.mp4?raw=true)
+      [Video](files/securityroles_explorer/user_create_entity_description.mp4)
 
-      [![Create User Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_create_entity_description.gif?raw=true)
+      [[[images/securityroles_explorer/user_create_entity_description.gif|Create User Entity Description]]](images/securityroles_explorer/user_create_entity_description.gif)
     </details>
 
   - Copy User Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/user_clipboard.mp4?raw=true)
+      [Video](files/securityroles_explorer/user_clipboard.mp4)
 
-      [![Copy User Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/user_clipboard.gif?raw=true)
+      [[[images/securityroles_explorer/user_clipboard.gif|Copy User Information to Clipboard]]](images/securityroles_explorer/user_clipboard.gif)
     </details>
 
 
@@ -244,41 +244,41 @@
   - Open Team in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/team_open_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/team_open_in_web.mp4)
 
-      [![Open Team in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_open_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/team_open_in_web.gif|Open Team in Web]]](images/securityroles_explorer/team_open_in_web.gif)
     </details>
 
   - Open Team List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/team_open_list_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/team_open_list_in_web.mp4)
 
-      [![Open Team List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_open_list_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/team_open_list_in_web.gif|Open Team List in Web]]](images/securityroles_explorer/team_open_list_in_web.gif)
     </details>
 
   - Open [[Teams Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/team_open_teams_explorer.mp4?raw=true)
+      [Video](files/securityroles_explorer/team_open_teams_explorer.mp4)
 
-      [![Open Team Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_open_teams_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_open_teams_explorer.gif?raw=true)
+      [[[images/securityroles_explorer/team_open_teams_explorer.gif|Open Team Explorer]]](images/securityroles_explorer/team_open_teams_explorer.gif)
     </details>
 
   - Create Team Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/team_create_entity_description.mp4?raw=true)
+      [Video](files/securityroles_explorer/team_create_entity_description.mp4)
 
-      [![Create Team Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_create_entity_description.gif?raw=true)
+      [[[images/securityroles_explorer/team_create_entity_description.gif|Create Team Entity Description]]](images/securityroles_explorer/team_create_entity_description.gif)
     </details>
 
   - Copy Team Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/team_clipboard.mp4?raw=true)
+      [Video](files/securityroles_explorer/team_clipboard.mp4)
 
-      [![Copy Team Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/team_clipboard.gif?raw=true)
+      [[[images/securityroles_explorer/team_clipboard.gif|Copy Team Information to Clipboard]]](images/securityroles_explorer/team_clipboard.gif)
     </details>
 
 
@@ -288,17 +288,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/securityroles_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/securityroles_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -306,17 +306,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/securityroles_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/securityroles_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/securityroles_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/securityroles_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -324,9 +324,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_publish.gif?raw=true)
+      [[[images/securityroles_explorer/entity_publish.gif|Publish Entity]]](images/securityroles_explorer/entity_publish.gif)
     </details>
 
 
@@ -334,25 +334,25 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_solution_containing.gif?raw=true)
+      [[[images/securityroles_explorer/entity_solution_containing.gif|Open Solutions with Entity]]](images/securityroles_explorer/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/securityroles_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/securityroles_explorer/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/securityroles_explorer/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/securityroles_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/securityroles_explorer/entity_open_dependent_in_window.gif)
     </details>
 
 
@@ -375,9 +375,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/securityroles_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/other_explorers.gif?raw=true)
+      [[[images/securityroles_explorer/other_explorers.gif|Open Other Explorers]]](images/securityroles_explorer/other_explorers.gif)
     </details>
 
 
@@ -392,7 +392,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/securityroles_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/securityroles_explorer/organization_comparer.gif?raw=true)
+      [[[images/securityroles_explorer/organization_comparer.gif|Open Organization Comparer]]](images/securityroles_explorer/organization_comparer.gif)
     </details>
+

@@ -1,17 +1,17 @@
   - Open PluginType Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/common.mp4?raw=true)
+      [Video](files/plugintype_explorer/common.mp4)
 
-      [![common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/common.gif?raw=true)
+      [[[images/plugintype_explorer/common.gif|common]]](images/plugintype_explorer/common.gif)
     </details>
 
   - Open PluginType Explorer from VisualStudio Project
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_plugintype_explorer.mp4?raw=true)
+      [Video](files/project/pluginassembly_plugintype_explorer.mp4)
 
-      [![Open PluginType Explorer from VisualStudio Project](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_plugintype_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_plugintype_explorer.gif?raw=true)
+      [[[images/project/pluginassembly_plugintype_explorer.gif|Open PluginType Explorer from VisualStudio Project]]](images/project/pluginassembly_plugintype_explorer.gif)
     </details>
 
 
@@ -19,17 +19,17 @@
   - Get PluginType Description by Double Click
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/plugintype_description.mp4?raw=true)
+      [Video](files/plugintype_explorer/plugintype_description.mp4)
 
-      [![Get PluginType Description by Double Click](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/plugintype_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/plugintype_description.gif?raw=true)
+      [[[images/plugintype_explorer/plugintype_description.gif|Get PluginType Description by Double Click]]](images/plugintype_explorer/plugintype_description.gif)
     </details>
 
   - Get PluginType Description from Context Menu
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/plugintype_description_contextmenu.mp4?raw=true)
+      [Video](files/plugintype_explorer/plugintype_description_contextmenu.mp4)
 
-      [![Get PluginType Description from Context Menu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/plugintype_description_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/plugintype_description_contextmenu.gif?raw=true)
+      [[[images/plugintype_explorer/plugintype_description_contextmenu.gif|Get PluginType Description from Context Menu]]](images/plugintype_explorer/plugintype_description_contextmenu.gif)
     </details>
 
 
@@ -37,41 +37,41 @@
   - Create Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/create_entity_description.mp4?raw=true)
+      [Video](files/plugintype_explorer/create_entity_description.mp4)
 
-      [![Create Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/create_entity_description.gif?raw=true)
+      [[[images/plugintype_explorer/create_entity_description.gif|Create Entity Description]]](images/plugintype_explorer/create_entity_description.gif)
     </details>
 
   - Change PluginType in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/change_in_editor.mp4?raw=true)
+      [Video](files/plugintype_explorer/change_in_editor.mp4)
 
-      [![Change PluginType in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/change_in_editor.gif?raw=true)
+      [[[images/plugintype_explorer/change_in_editor.gif|Change PluginType in Editor]]](images/plugintype_explorer/change_in_editor.gif)
     </details>
 
   - Add Plugin Step
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_step.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_step.mp4)
 
-      [![Add Plugin Step](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_step.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_step.gif?raw=true)
+      [[[images/plugintype_explorer/add_step.gif|Add Plugin Step]]](images/plugintype_explorer/add_step.gif)
     </details>
 
   - Delete PluginType
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/delete_plugintype.mp4?raw=true)
+      [Video](files/plugintype_explorer/delete_plugintype.mp4)
 
-      [![Delete PluginType](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/delete_plugintype.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/delete_plugintype.gif?raw=true)
+      [[[images/plugintype_explorer/delete_plugintype.gif|Delete PluginType]]](images/plugintype_explorer/delete_plugintype.gif)
     </details>
 
   - Delete PluginType with Error
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/delete_plugintype_error.mp4?raw=true)
+      [Video](files/plugintype_explorer/delete_plugintype_error.mp4)
 
-      [![Delete PluginType with Error](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/delete_plugintype_error.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/delete_plugintype_error.gif?raw=true)
+      [[[images/plugintype_explorer/delete_plugintype_error.gif|Delete PluginType with Error]]](images/plugintype_explorer/delete_plugintype_error.gif)
     </details>
 
 
@@ -79,9 +79,9 @@
   - Open [[Plugin Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/plugintree.mp4?raw=true)
+      [Video](files/plugintype_explorer/plugintree.mp4)
 
-      [![Open Plugin Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/plugintree.gif?raw=true)
+      [[[images/plugintype_explorer/plugintree.gif|Open Plugin Tree]]](images/plugintype_explorer/plugintree.gif)
     </details>
 
 
@@ -89,49 +89,49 @@
   - Add PluginType Steps to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_plugintype_steps_into_solution.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_plugintype_steps_into_solution.mp4)
 
-      [![Add PluginType Steps to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution.gif?raw=true)
+      [[[images/plugintype_explorer/add_plugintype_steps_into_solution.gif|Add PluginType Steps to Solution]]](images/plugintype_explorer/add_plugintype_steps_into_solution.gif)
     </details>
 
   - Add PluginType Steps to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_plugintype_steps_into_solution_last.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_plugintype_steps_into_solution_last.mp4)
 
-      [![Add PluginType Steps to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_plugintype_steps_into_solution_last.gif?raw=true)
+      [[[images/plugintype_explorer/add_plugintype_steps_into_solution_last.gif|Add PluginType Steps to last selected Solution]]](images/plugintype_explorer/add_plugintype_steps_into_solution_last.gif)
     </details>
 
   - Add PluginAssembly to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_into_solution.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_pluginassembly_into_solution.mp4)
 
-      [![Add PluginAssembly to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution.gif?raw=true)
+      [[[images/plugintype_explorer/add_pluginassembly_into_solution.gif|Add PluginAssembly to Solution]]](images/plugintype_explorer/add_pluginassembly_into_solution.gif)
     </details>
 
   - Add PluginAssembly to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_into_solution_last.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_pluginassembly_into_solution_last.mp4)
 
-      [![Add PluginAssembly to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_into_solution_last.gif?raw=true)
+      [[[images/plugintype_explorer/add_pluginassembly_into_solution_last.gif|Add PluginAssembly to last selected Solution]]](images/plugintype_explorer/add_pluginassembly_into_solution_last.gif)
     </details>
 
   - Add PluginAssembly Steps to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_steps_into_solution.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_pluginassembly_steps_into_solution.mp4)
 
-      [![Add PluginAssembly Steps to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution.gif?raw=true)
+      [[[images/plugintype_explorer/add_pluginassembly_steps_into_solution.gif|Add PluginAssembly Steps to Solution]]](images/plugintype_explorer/add_pluginassembly_steps_into_solution.gif)
     </details>
 
   - Add PluginAssembly Steps to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/add_pluginassembly_steps_into_solution_last.mp4?raw=true)
+      [Video](files/plugintype_explorer/add_pluginassembly_steps_into_solution_last.mp4)
 
-      [![Add PluginAssembly Steps to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif?raw=true)
+      [[[images/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif|Add PluginAssembly Steps to last selected Solution]]](images/plugintype_explorer/add_pluginassembly_steps_into_solution_last.gif)
     </details>
 
 
@@ -139,25 +139,25 @@
   - Open Solutions with PluginType
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/solution_containing.mp4?raw=true)
+      [Video](files/plugintype_explorer/solution_containing.mp4)
 
-      [![Open Solutions with PluginType](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/solution_containing.gif?raw=true)
+      [[[images/plugintype_explorer/solution_containing.gif|Open Solutions with PluginType]]](images/plugintype_explorer/solution_containing.gif)
     </details>
 
   - Open PluginType Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/open_dependent_in_web.mp4?raw=true)
+      [Video](files/plugintype_explorer/open_dependent_in_web.mp4)
 
-      [![Open PluginType Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/open_dependent_in_web.gif?raw=true)
+      [[[images/plugintype_explorer/open_dependent_in_web.gif|Open PluginType Dependencies in Web]]](images/plugintype_explorer/open_dependent_in_web.gif)
     </details>
 
   - Open PluginType Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/open_dependent_in_window.mp4?raw=true)
+      [Video](files/plugintype_explorer/open_dependent_in_window.mp4)
 
-      [![Open PluginType Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/open_dependent_in_window.gif?raw=true)
+      [[[images/plugintype_explorer/open_dependent_in_window.gif|Open PluginType Dependencies in Window]]](images/plugintype_explorer/open_dependent_in_window.gif)
     </details>
 
 
@@ -165,16 +165,17 @@
   - Open [[Organization Comparer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/plugintype_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/organization_comparer.gif?raw=true)
+      [[[images/plugintype_explorer/organization_comparer.gif|Open Organization Comparer]]](images/plugintype_explorer/organization_comparer.gif)
     </details>
 
   - Open [[Organization Comparer PluginAssemblies]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/video/organization_comparer_pluginassemblies.mp4?raw=true)
+      [Video](files/plugintype_explorer/organization_comparer_pluginassemblies.mp4)
 
-      [![Open Organization Comparer PluginAssemblies](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/organization_comparer_pluginassemblies.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/plugintype_explorer/organization_comparer_pluginassemblies.gif?raw=true)
+      [[[images/plugintype_explorer/organization_comparer_pluginassemblies.gif|Open Organization Comparer PluginAssemblies]]](images/plugintype_explorer/organization_comparer_pluginassemblies.gif)
     </details>
+
 

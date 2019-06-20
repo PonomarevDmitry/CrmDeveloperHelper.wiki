@@ -1,9 +1,9 @@
   - Organization Comparer Workflow Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/filter.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/filter.mp4)
 
-      [![Organization Comparer Workflow Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/filter.gif?raw=true)
+      [[[images/organizationcomparer_workflow/filter.gif|Organization Comparer Workflow Filter]]](images/organizationcomparer_workflow/filter.gif)
     </details>
 
 
@@ -14,57 +14,57 @@
   - Showing Difference Workflow Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_entity_description.mp4)
 
-      [![Showing Difference Workflow Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_entity_description.gif|Showing Difference Workflow Entity Description]]](images/organizationcomparer_workflow/show_difference_entity_description.gif)
     </details>
 
   - Showing Difference Workflow Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_xaml.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_xaml.mp4)
 
-      [![Showing Difference Workflow Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_xaml.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_xaml.gif|Showing Difference Workflow Xaml]]](images/organizationcomparer_workflow/show_difference_xaml.gif)
     </details>
 
   - Showing Difference Workflow InputParameters
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_inputparameters.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_inputparameters.mp4)
 
-      [![Showing Difference Workflow InputParameters](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_inputparameters.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_inputparameters.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_inputparameters.gif|Showing Difference Workflow InputParameters]]](images/organizationcomparer_workflow/show_difference_inputparameters.gif)
     </details>
 
   - Showing Difference Workflow ClientData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_clientdata.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_clientdata.mp4)
 
-      [![Showing Difference Workflow ClientData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_clientdata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_clientdata.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_clientdata.gif|Showing Difference Workflow ClientData]]](images/organizationcomparer_workflow/show_difference_clientdata.gif)
     </details>
 
   - Showing Difference Workflow UIData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_uidata.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_uidata.mp4)
 
-      [![Showing Difference Workflow UIData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_uidata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_uidata.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_uidata.gif|Showing Difference Workflow UIData]]](images/organizationcomparer_workflow/show_difference_uidata.gif)
     </details>
 
   - Showing Difference Workflow ProcessRoleAssignment
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_processroleassignment.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_processroleassignment.mp4)
 
-      [![Showing Difference Workflow ProcessRoleAssignment](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_processroleassignment.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_processroleassignment.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_processroleassignment.gif|Showing Difference Workflow ProcessRoleAssignment]]](images/organizationcomparer_workflow/show_difference_processroleassignment.gif)
     </details>
 
   - Showing Difference Workflow Corrected Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/show_difference_corrected_xaml.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/show_difference_corrected_xaml.mp4)
 
-      [![Showing Difference Workflow Corrected Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_corrected_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/show_difference_corrected_xaml.gif?raw=true)
+      [[[images/organizationcomparer_workflow/show_difference_corrected_xaml.gif|Showing Difference Workflow Corrected Xaml]]](images/organizationcomparer_workflow/show_difference_corrected_xaml.gif)
     </details>
 
 
@@ -75,73 +75,73 @@
   - Open Workflow in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/open_in_web.mp4)
 
-      [![Open Workflow in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_workflow/open_in_web.gif|Open Workflow in Web]]](images/organizationcomparer_workflow/open_in_web.gif)
     </details>
 
   - Open Workflow List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/open_list_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/open_list_in_web.mp4)
 
-      [![Open Workflow List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/open_list_in_web.gif?raw=true)
+      [[[images/organizationcomparer_workflow/open_list_in_web.gif|Open Workflow List in Web]]](images/organizationcomparer_workflow/open_list_in_web.gif)
     </details>
 
   - Create Workflow Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/create_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/create_entity_description.mp4)
 
-      [![Create Workflow Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/create_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_workflow/create_entity_description.gif|Create Workflow Entity Description]]](images/organizationcomparer_workflow/create_entity_description.gif)
     </details>
 
   - Export Workflow Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/export_xaml.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/export_xaml.mp4)
 
-      [![Export Workflow Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_xaml.gif?raw=true)
+      [[[images/organizationcomparer_workflow/export_xaml.gif|Export Workflow Xaml]]](images/organizationcomparer_workflow/export_xaml.gif)
     </details>
 
   - Export Workflow InputParameters
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/export_inputparameters.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/export_inputparameters.mp4)
 
-      [![Export Workflow InputParameters](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_inputparameters.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_inputparameters.gif?raw=true)
+      [[[images/organizationcomparer_workflow/export_inputparameters.gif|Export Workflow InputParameters]]](images/organizationcomparer_workflow/export_inputparameters.gif)
     </details>
 
   - Export Workflow ClientData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/export_clientdata.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/export_clientdata.mp4)
 
-      [![Export Workflow ClientData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_clientdata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_clientdata.gif?raw=true)
+      [[[images/organizationcomparer_workflow/export_clientdata.gif|Export Workflow ClientData]]](images/organizationcomparer_workflow/export_clientdata.gif)
     </details>
 
   - Export Workflow UIData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/export_uidata.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/export_uidata.mp4)
 
-      [![Export Workflow UIData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_uidata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_uidata.gif?raw=true)
+      [[[images/organizationcomparer_workflow/export_uidata.gif|Export Workflow UIData]]](images/organizationcomparer_workflow/export_uidata.gif)
     </details>
 
   - Export Workflow ProcessRoleAssignment
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/export_processroleassignment.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/export_processroleassignment.mp4)
 
-      [![Export Workflow ProcessRoleAssignment](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_processroleassignment.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_processroleassignment.gif?raw=true)
+      [[[images/organizationcomparer_workflow/export_processroleassignment.gif|Export Workflow ProcessRoleAssignment]]](images/organizationcomparer_workflow/export_processroleassignment.gif)
     </details>
 
   - Export Workflow Corrected Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/export_corrected_xaml.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/export_corrected_xaml.mp4)
 
-      [![Export Workflow Corrected Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_corrected_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/export_corrected_xaml.gif?raw=true)
+      [[[images/organizationcomparer_workflow/export_corrected_xaml.gif|Export Workflow Corrected Xaml]]](images/organizationcomparer_workflow/export_corrected_xaml.gif)
     </details>
 
 
@@ -149,17 +149,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/entity_open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_workflow/entity_open_in_web.gif|Open Entity Customization in Web]]](images/organizationcomparer_workflow/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/entity_open_list_in_web.gif?raw=true)
+      [[[images/organizationcomparer_workflow/entity_open_list_in_web.gif|Open Entity List in Web]]](images/organizationcomparer_workflow/entity_open_list_in_web.gif)
     </details>
 
 
@@ -184,9 +184,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_workflow/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_workflow/other_explorers.gif)
     </details>
 
 
@@ -204,7 +204,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_workflow/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_workflow/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_workflow/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_workflow/organization_comparer.gif)
     </details>
+

@@ -1,9 +1,9 @@
   - Open EntityKey Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/common.mp4?raw=true)
+      [Video](files/entitykey_explorer/common.mp4)
 
-      [![Open EntityKey Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/common.gif?raw=true)
+      [[[images/entitykey_explorer/common.gif|Open EntityKey Explorer from Common]]](images/entitykey_explorer/common.gif)
     </details>
 
 # EntityKeys Operations
@@ -11,9 +11,9 @@
   - Open EntityKey Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/key_open_in_web.mp4?raw=true)
+      [Video](files/entitykey_explorer/key_open_in_web.mp4)
 
-      [![Open EntityKey Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_open_in_web.gif?raw=true)
+      [[[images/entitykey_explorer/key_open_in_web.gif|Open EntityKey Customization in Web]]](images/entitykey_explorer/key_open_in_web.gif)
     </details>
 
 
@@ -21,17 +21,17 @@
   - Add EntityKey in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/key_add_into_solution.mp4?raw=true)
+      [Video](files/entitykey_explorer/key_add_into_solution.mp4)
 
-      [![Add EntityKey in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_add_into_solution.gif?raw=true)
+      [[[images/entitykey_explorer/key_add_into_solution.gif|Add EntityKey in Solution]]](images/entitykey_explorer/key_add_into_solution.gif)
     </details>
 
   - Add EntityKey in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/key_add_into_solution_last.mp4?raw=true)
+      [Video](files/entitykey_explorer/key_add_into_solution_last.mp4)
 
-      [![Add EntityKey in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_add_into_solution_last.gif?raw=true)
+      [[[images/entitykey_explorer/key_add_into_solution_last.gif|Add EntityKey in last selected Solution]]](images/entitykey_explorer/key_add_into_solution_last.gif)
     </details>
 
 
@@ -39,25 +39,25 @@
   - Open Solutions with EntityKey
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/key_solution_containing.mp4?raw=true)
+      [Video](files/entitykey_explorer/key_solution_containing.mp4)
 
-      [![Open Solutions with EntityKey](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_solution_containing.gif?raw=true)
+      [[[images/entitykey_explorer/key_solution_containing.gif|Open Solutions with EntityKey]]](images/entitykey_explorer/key_solution_containing.gif)
     </details>
 
   - Open EntityKey Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/key_open_dependent_in_web.mp4?raw=true)
+      [Video](files/entitykey_explorer/key_open_dependent_in_web.mp4)
 
-      [![Open EntityKey Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_open_dependent_in_web.gif?raw=true)
+      [[[images/entitykey_explorer/key_open_dependent_in_web.gif|Open EntityKey Dependencies in Web]]](images/entitykey_explorer/key_open_dependent_in_web.gif)
     </details>
 
   - Open EntityKey Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/key_open_dependent_in_window.mp4?raw=true)
+      [Video](files/entitykey_explorer/key_open_dependent_in_window.mp4)
 
-      [![Open EntityKey Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/key_open_dependent_in_window.gif?raw=true)
+      [[[images/entitykey_explorer/key_open_dependent_in_window.gif|Open EntityKey Dependencies in Window]]](images/entitykey_explorer/key_open_dependent_in_window.gif)
     </details>
 
 
@@ -66,17 +66,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/entitykey_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/entitykey_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/entitykey_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/entitykey_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -84,17 +84,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/entitykey_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/entitykey_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/entitykey_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/entitykey_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -102,9 +102,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_publish.gif?raw=true)
+      [[[images/entitykey_explorer/entity_publish.gif|Publish Entity]]](images/entitykey_explorer/entity_publish.gif)
     </details>
 
 
@@ -112,25 +112,25 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_solution_containing.gif?raw=true)
+      [[[images/entitykey_explorer/entity_solution_containing.gif|Open Solutions with Entity]]](images/entitykey_explorer/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/entitykey_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/entitykey_explorer/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/entitykey_explorer/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/entitykey_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/entitykey_explorer/entity_open_dependent_in_window.gif)
     </details>
 
 
@@ -153,9 +153,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/entitykey_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/other_explorers.gif?raw=true)
+      [[[images/entitykey_explorer/other_explorers.gif|Open Other Explorers]]](images/entitykey_explorer/other_explorers.gif)
     </details>
 
 
@@ -170,7 +170,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/entitykey_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entitykey_explorer/organization_comparer.gif?raw=true)
+      [[[images/entitykey_explorer/organization_comparer.gif|Open Organization Comparer]]](images/entitykey_explorer/organization_comparer.gif)
     </details>
+

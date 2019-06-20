@@ -1,77 +1,77 @@
   - Open SiteMap Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/common.mp4?raw=true)
+      [Video](files/sitemap_explorer/common.mp4)
 
-      [![Open SiteMap Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/common.gif?raw=true)
+      [[[images/sitemap_explorer/common.gif|Open SiteMap Explorer from Common]]](images/sitemap_explorer/common.gif)
     </details>
 
 
   - SiteMap Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/options.mp4?raw=true)
+      [Video](files/sitemap_explorer/options.mp4)
 
-      [![SiteMap Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/options.gif?raw=true)
+      [[[images/sitemap_explorer/options.gif|SiteMap Explorer Options]]](images/sitemap_explorer/options.gif)
     </details>
 
 
   - Open SiteMap in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/open_in_web.mp4?raw=true)
+      [Video](files/sitemap_explorer/open_in_web.mp4)
 
-      [![Open SiteMap in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/open_in_web.gif?raw=true)
+      [[[images/sitemap_explorer/open_in_web.gif|Open SiteMap in Web]]](images/sitemap_explorer/open_in_web.gif)
     </details>
 
 
   - Create SiteMap Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/create_entity_description.mp4?raw=true)
+      [Video](files/sitemap_explorer/create_entity_description.mp4)
 
-      [![Create SiteMap Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/create_entity_description.gif?raw=true)
+      [[[images/sitemap_explorer/create_entity_description.gif|Create SiteMap Entity Description]]](images/sitemap_explorer/create_entity_description.gif)
     </details>
 
   - Export SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/export_sitemap_xml.mp4?raw=true)
+      [Video](files/sitemap_explorer/export_sitemap_xml.mp4)
 
-      [![Export SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/export_sitemap_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/export_sitemap_xml.gif?raw=true)
+      [[[images/sitemap_explorer/export_sitemap_xml.gif|Export SiteMap Xml]]](images/sitemap_explorer/export_sitemap_xml.gif)
     </details>
 
   - Change SiteMap in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/change_in_editor.mp4?raw=true)
+      [Video](files/sitemap_explorer/change_in_editor.mp4)
 
-      [![Change SiteMap in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/change_in_editor.gif?raw=true)
+      [[[images/sitemap_explorer/change_in_editor.gif|Change SiteMap in Editor]]](images/sitemap_explorer/change_in_editor.gif)
     </details>
 
   - Change SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/change_sitemap_xml.mp4?raw=true)
+      [Video](files/sitemap_explorer/change_sitemap_xml.mp4)
 
-      [![Change SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/change_sitemap_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/change_sitemap_xml.gif?raw=true)
+      [[[images/sitemap_explorer/change_sitemap_xml.gif|Change SiteMap Xml]]](images/sitemap_explorer/change_sitemap_xml.gif)
     </details>
 
 
   - Add SiteMap to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/add_into_solution.mp4?raw=true)
+      [Video](files/sitemap_explorer/add_into_solution.mp4)
 
-      [![Add SiteMap to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/add_into_solution.gif?raw=true)
+      [[[images/sitemap_explorer/add_into_solution.gif|Add SiteMap to Solution]]](images/sitemap_explorer/add_into_solution.gif)
     </details>
 
   - Add SiteMap to last selected Solution 
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/add_into_solution_last.mp4?raw=true)
+      [Video](files/sitemap_explorer/add_into_solution_last.mp4)
 
-      [![Add SiteMap to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/add_into_solution_last.gif?raw=true)
+      [[[images/sitemap_explorer/add_into_solution_last.gif|Add SiteMap to last selected Solution]]](images/sitemap_explorer/add_into_solution_last.gif)
     </details>
 
 
@@ -79,9 +79,9 @@
   - Publish SiteMap
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/publish.mp4?raw=true)
+      [Video](files/sitemap_explorer/publish.mp4)
 
-      [![Publish SiteMap](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/publish.gif?raw=true)
+      [[[images/sitemap_explorer/publish.gif|Publish SiteMap]]](images/sitemap_explorer/publish.gif)
     </details>
 
 
@@ -89,25 +89,25 @@
   - Open Solutions with SiteMap
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/solution_containing.mp4?raw=true)
+      [Video](files/sitemap_explorer/solution_containing.mp4)
 
-      [![Open Solutions with SiteMap](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/solution_containing.gif?raw=true)
+      [[[images/sitemap_explorer/solution_containing.gif|Open Solutions with SiteMap]]](images/sitemap_explorer/solution_containing.gif)
     </details>
 
   - Open SiteMap Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/open_dependent_in_web.mp4?raw=true)
+      [Video](files/sitemap_explorer/open_dependent_in_web.mp4)
 
-      [![Open SiteMap Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/open_dependent_in_web.gif?raw=true)
+      [[[images/sitemap_explorer/open_dependent_in_web.gif|Open SiteMap Dependencies in Web]]](images/sitemap_explorer/open_dependent_in_web.gif)
     </details>
 
   - Open SiteMap Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/open_dependent_in_window.mp4?raw=true)
+      [Video](files/sitemap_explorer/open_dependent_in_window.mp4)
 
-      [![Open SiteMap Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/open_dependent_in_window.gif?raw=true)
+      [[[images/sitemap_explorer/open_dependent_in_window.gif|Open SiteMap Dependencies in Window]]](images/sitemap_explorer/open_dependent_in_window.gif)
     </details>
 
 
@@ -117,8 +117,9 @@
   - Open [[Organization Comparer SiteMaps]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/sitemap_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/sitemap_explorer/organization_comparer.gif?raw=true)
+      [[[images/sitemap_explorer/organization_comparer.gif|Open Organization Comparer]]](images/sitemap_explorer/organization_comparer.gif)
     </details>
+
 

@@ -1,17 +1,17 @@
   - Organization Comparer Chart Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/filter.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/filter.mp4)
 
-      [![Organization Comparer Chart Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/filter.gif?raw=true)
+      [[[images/organizationcomparer_chart/filter.gif|Organization Comparer Chart Filter]]](images/organizationcomparer_chart/filter.gif)
     </details>
 
   - Organization Comparer Chart Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/options.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/options.mp4)
 
-      [![Organization Comparer Chart Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/options.gif?raw=true)
+      [[[images/organizationcomparer_chart/options.gif|Organization Comparer Chart Options]]](images/organizationcomparer_chart/options.gif)
     </details>
 
 
@@ -22,25 +22,25 @@
   - Showing Difference Chart Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/show_difference_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/show_difference_entity_description.mp4)
 
-      [![Showing Difference Chart Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/show_difference_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/show_difference_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_chart/show_difference_entity_description.gif|Showing Difference Chart Entity Description]]](images/organizationcomparer_chart/show_difference_entity_description.gif)
     </details>
 
   - Showing Difference Chart Data Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/show_difference_data_description.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/show_difference_data_description.mp4)
 
-      [![Showing Difference Chart Data Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/show_difference_data_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/show_difference_data_description.gif?raw=true)
+      [[[images/organizationcomparer_chart/show_difference_data_description.gif|Showing Difference Chart Data Description]]](images/organizationcomparer_chart/show_difference_data_description.gif)
     </details>
 
   - Showing Difference Chart Presentation Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/show_difference_presentation_description.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/show_difference_presentation_description.mp4)
 
-      [![Showing Difference Chart Presentation Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/show_difference_presentation_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/show_difference_presentation_description.gif?raw=true)
+      [[[images/organizationcomparer_chart/show_difference_presentation_description.gif|Showing Difference Chart Presentation Description]]](images/organizationcomparer_chart/show_difference_presentation_description.gif)
     </details>
 
 
@@ -51,33 +51,33 @@
   - Open Chart in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/open_in_web.mp4)
 
-      [![Open Chart in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_chart/open_in_web.gif|Open Chart in Web]]](images/organizationcomparer_chart/open_in_web.gif)
     </details>
 
   - Create Chart Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/create_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/create_entity_description.mp4)
 
-      [![Create Chart Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/create_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_chart/create_entity_description.gif|Create Chart Entity Description]]](images/organizationcomparer_chart/create_entity_description.gif)
     </details>
 
   - Export Chart Data Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/export_data_description.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/export_data_description.mp4)
 
-      [![Export Chart Data Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/export_data_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/export_data_description.gif?raw=true)
+      [[[images/organizationcomparer_chart/export_data_description.gif|Export Chart Data Description]]](images/organizationcomparer_chart/export_data_description.gif)
     </details>
 
   - Export Chart Presentation Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/export_presentation_description.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/export_presentation_description.mp4)
 
-      [![Export Chart Presentation Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/export_presentation_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/export_presentation_description.gif?raw=true)
+      [[[images/organizationcomparer_chart/export_presentation_description.gif|Export Chart Presentation Description]]](images/organizationcomparer_chart/export_presentation_description.gif)
     </details>
 
 
@@ -85,17 +85,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/entity_open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_chart/entity_open_in_web.gif|Open Entity Customization in Web]]](images/organizationcomparer_chart/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/entity_open_list_in_web.gif?raw=true)
+      [[[images/organizationcomparer_chart/entity_open_list_in_web.gif|Open Entity List in Web]]](images/organizationcomparer_chart/entity_open_list_in_web.gif)
     </details>
 
 
@@ -120,9 +120,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_chart/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_chart/other_explorers.gif)
     </details>
 
 
@@ -140,7 +140,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_chart/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_chart/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_chart/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_chart/organization_comparer.gif)
     </details>
+

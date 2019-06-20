@@ -1,9 +1,9 @@
   - Open Relationship Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/common.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/common.mp4)
 
-      [![Open Relationship Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/common.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/common.gif|Open Relationship Explorer from Common]]](images/manytomanyrelationshipmetadata_explorer/common.gif)
     </details>
 
 # Relationships Operations
@@ -11,9 +11,9 @@
   - Open Relationship Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/relationship_open_in_web.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_open_in_web.mp4)
 
-      [![Open Relationship Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_open_in_web.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_open_in_web.gif|Open Relationship Customization in Web]]](images/manytomanyrelationshipmetadata_explorer/relationship_open_in_web.gif)
     </details>
 
 
@@ -21,17 +21,17 @@
   - Add Relationship in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/relationship_add_into_solution.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.mp4)
 
-      [![Add Relationship in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif|Add Relationship in Solution]]](images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif)
     </details>
 
   - Add Relationship in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/relationship_add_into_solution_last.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.mp4)
 
-      [![Add Relationship in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif|Add Relationship in last selected Solution]]](images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif)
     </details>
 
 
@@ -39,25 +39,25 @@
   - Open Solutions with Relationship
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/relationship_solution_containing.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_solution_containing.mp4)
 
-      [![Open Solutions with Relationship](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_solution_containing.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_solution_containing.gif|Open Solutions with Relationship]]](images/manytomanyrelationshipmetadata_explorer/relationship_solution_containing.gif)
     </details>
 
   - Open Relationship Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/relationship_open_dependent_in_web.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.mp4)
 
-      [![Open Relationship Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif|Open Relationship Dependencies in Web]]](images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif)
     </details>
 
   - Open Relationship Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/relationship_open_dependent_in_window.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.mp4)
 
-      [![Open Relationship Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif|Open Relationship Dependencies in Window]]](images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif)
     </details>
 
 
@@ -66,17 +66,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/manytomanyrelationshipmetadata_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/manytomanyrelationshipmetadata_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -84,17 +84,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -102,9 +102,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_publish.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_publish.gif|Publish Entity]]](images/manytomanyrelationshipmetadata_explorer/entity_publish.gif)
     </details>
 
 
@@ -112,25 +112,25 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_solution_containing.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_solution_containing.gif|Open Solutions with Entity]]](images/manytomanyrelationshipmetadata_explorer/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif)
     </details>
 
 
@@ -153,9 +153,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/other_explorers.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/other_explorers.gif|Open Other Explorers]]](images/manytomanyrelationshipmetadata_explorer/other_explorers.gif)
     </details>
 
 
@@ -170,8 +170,9 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/manytomanyrelationshipmetadata_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/manytomanyrelationshipmetadata_explorer/organization_comparer.gif?raw=true)
+      [[[images/manytomanyrelationshipmetadata_explorer/organization_comparer.gif|Open Organization Comparer]]](images/manytomanyrelationshipmetadata_explorer/organization_comparer.gif)
     </details>
+
 

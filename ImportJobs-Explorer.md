@@ -1,43 +1,43 @@
   - Open ImportJob Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/video/common.mp4?raw=true)
+      [Video](files/importjobs_explorer/common.mp4)
 
-      [![Open ImportJob Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/common.gif?raw=true)
+      [[[images/importjobs_explorer/common.gif|Open ImportJob Explorer from Common]]](images/importjobs_explorer/common.gif)
     </details>
 
 
   - ImportJob Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/video/options.mp4?raw=true)
+      [Video](files/importjobs_explorer/options.mp4)
 
-      [![ImportJob Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/options.gif?raw=true)
+      [[[images/importjobs_explorer/options.gif|ImportJob Explorer Options]]](images/importjobs_explorer/options.gif)
     </details>
 
 
   - Create ImportJob Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/video/create_entity_description.mp4?raw=true)
+      [Video](files/importjobs_explorer/create_entity_description.mp4)
 
-      [![Create ImportJob Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/create_entity_description.gif?raw=true)
+      [[[images/importjobs_explorer/create_entity_description.gif|Create ImportJob Entity Description]]](images/importjobs_explorer/create_entity_description.gif)
     </details>
 
 
   - Export ImportJob Data Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/video/export_data.mp4?raw=true)
+      [Video](files/importjobs_explorer/export_data.mp4)
 
-      [![Export ImportJob Data Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/export_data.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/export_data.gif?raw=true)
+      [[[images/importjobs_explorer/export_data.gif|Export ImportJob Data Xml]]](images/importjobs_explorer/export_data.gif)
     </details>
 
 
   - Export ImportJob Formatted Results
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/video/export_formatted_results.mp4?raw=true)
+      [Video](files/importjobs_explorer/export_formatted_results.mp4)
 
-      [![Export ImportJob Formatted Results](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/export_formatted_results.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/importjobs_explorer/export_formatted_results.gif?raw=true)
+      [[[images/importjobs_explorer/export_formatted_results.gif|Export ImportJob Formatted Results]]](images/importjobs_explorer/export_formatted_results.gif)
     </details>

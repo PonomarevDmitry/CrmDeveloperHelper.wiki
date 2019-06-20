@@ -3,33 +3,33 @@
   - Open SystemForm in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/video/code_open_in_web.mp4?raw=true)
+      [Video](files/codexml_systemform/code_open_in_web.mp4)
 
-      [![Open SystemForm in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_open_in_web.gif?raw=true)
+      [[[images/codexml_systemform/code_open_in_web.gif|Open SystemForm in Web]]](images/codexml_systemform/code_open_in_web.gif)
     </details>
 
   - Open [[SystemForms Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/video/code_open_systemform_explorer.mp4?raw=true)
+      [Video](files/codexml_systemform/code_open_systemform_explorer.mp4)
 
-      [![Open SystemForms Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_open_systemform_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_open_systemform_explorer.gif?raw=true)
+      [[[images/codexml_systemform/code_open_systemform_explorer.gif|Open SystemForms Explorer]]](images/codexml_systemform/code_open_systemform_explorer.gif)
     </details>
 
   - Showing Difference Local File and SystemForm in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/video/code_show_difference.mp4?raw=true)
+      [Video](files/codexml_systemform/code_show_difference.mp4)
 
-      [![Showing Difference Local File and SystemForm in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_show_difference.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_show_difference.gif?raw=true)
+      [[[images/codexml_systemform/code_show_difference.gif|Showing Difference Local File and SystemForm in CRM]]](images/codexml_systemform/code_show_difference.gif)
     </details>
 
   - Showing Difference Local File and SystemForm in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/video/code_show_difference_other_connection.mp4?raw=true)
+      [Video](files/codexml_systemform/code_show_difference_other_connection.mp4)
 
-      [![Showing Difference Local File and SystemForm in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_show_difference_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_show_difference_other_connection.gif?raw=true)
+      [[[images/codexml_systemform/code_show_difference_other_connection.gif|Showing Difference Local File and SystemForm in CRM in Other Connection]]](images/codexml_systemform/code_show_difference_other_connection.gif)
     </details>
 
 
@@ -40,15 +40,16 @@
   - Update SystemForm in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/video/code_update.mp4?raw=true)
+      [Video](files/codexml_systemform/code_update.mp4)
 
-      [![Update SystemForm in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_update.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_update.gif?raw=true)
+      [[[images/codexml_systemform/code_update.gif|Update SystemForm in CRM]]](images/codexml_systemform/code_update.gif)
     </details>
 
   - Update SystemForm in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/video/code_update_other_connection.mp4?raw=true)
+      [Video](files/codexml_systemform/code_update_other_connection.mp4)
 
-      [![Update SystemForm in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_update_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_systemform/code_update_other_connection.gif?raw=true)
+      [[[images/codexml_systemform/code_update_other_connection.gif|Update SystemForm in CRM in Other Connection]]](images/codexml_systemform/code_update_other_connection.gif)
     </details>
+

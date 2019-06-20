@@ -1,9 +1,9 @@
   - Open Teams Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/common.mp4?raw=true)
+      [Video](files/teams_explorer/common.mp4)
 
-      [![Open Teams Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/common.gif?raw=true)
+      [[[images/teams_explorer/common.gif|Open Teams Explorer from Common]]](images/teams_explorer/common.gif)
     </details>
 
 # Team Operations
@@ -11,66 +11,66 @@
   - Assign Role to Team
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_assign_role.mp4?raw=true)
+      [Video](files/teams_explorer/team_assign_role.mp4)
 
-      [![Assign Role to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_assign_role.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_assign_role.gif?raw=true)
+      [[[images/teams_explorer/team_assign_role.gif|Assign Role to Team]]](images/teams_explorer/team_assign_role.gif)
     </details>
 
   - Assign Role to Teams
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_assing_role_teams.mp4?raw=true)
+      [Video](files/teams_explorer/team_assing_role_teams.mp4)
 
-      [![Assign Role to Teams](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_assing_role_teams.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_assing_role_teams.gif?raw=true)
+      [[[images/teams_explorer/team_assing_role_teams.gif|Assign Role to Teams]]](images/teams_explorer/team_assing_role_teams.gif)
     </details>
 
   - Remove Roles from Team by ContextMenu
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_remove_roles_contextmenu.mp4?raw=true)
+      [Video](files/teams_explorer/team_remove_roles_contextmenu.mp4)
 
-      [![Remove Roles from Team by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_roles_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_roles_contextmenu.gif?raw=true)
+      [[[images/teams_explorer/team_remove_roles_contextmenu.gif|Remove Roles from Team by ContextMenu]]](images/teams_explorer/team_remove_roles_contextmenu.gif)
     </details>
 
   - Remove Roles from Team by Button
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_remove_roles_button.mp4?raw=true)
+      [Video](files/teams_explorer/team_remove_roles_button.mp4)
 
-      [![Remove Roles from Team by Button](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_roles_button.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_roles_button.gif?raw=true)
+      [[[images/teams_explorer/team_remove_roles_button.gif|Remove Roles from Team by Button]]](images/teams_explorer/team_remove_roles_button.gif)
     </details>
 
 
   - Add User to Team
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_add_user.mp4?raw=true)
+      [Video](files/teams_explorer/team_add_user.mp4)
 
-      [![Add User to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_add_user.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_add_user.gif?raw=true)
+      [[[images/teams_explorer/team_add_user.gif|Add User to Team]]](images/teams_explorer/team_add_user.gif)
     </details>
 
   - Add Users to Team
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_add_user_teams.mp4?raw=true)
+      [Video](files/teams_explorer/team_add_user_teams.mp4)
 
-      [![Add Users to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_add_user_teams.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_add_user_teams.gif?raw=true)
+      [[[images/teams_explorer/team_add_user_teams.gif|Add Users to Team]]](images/teams_explorer/team_add_user_teams.gif)
     </details>
 
   - Remove User from Teams by ContextMenu
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_remove_users_contextmenu.mp4?raw=true)
+      [Video](files/teams_explorer/team_remove_users_contextmenu.mp4)
 
-      [![Remove User from Teams by ContextMenu](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_users_contextmenu.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_users_contextmenu.gif?raw=true)
+      [[[images/teams_explorer/team_remove_users_contextmenu.gif|Remove User from Teams by ContextMenu]]](images/teams_explorer/team_remove_users_contextmenu.gif)
     </details>
 
   - Remove User from Teams by Button
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_remove_users_button.mp4?raw=true)
+      [Video](files/teams_explorer/team_remove_users_button.mp4)
 
-      [![Remove User from Teams by Button](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_users_button.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_remove_users_button.gif?raw=true)
+      [[[images/teams_explorer/team_remove_users_button.gif|Remove User from Teams by Button]]](images/teams_explorer/team_remove_users_button.gif)
     </details>
 
 
@@ -78,25 +78,25 @@
   - Open Team in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_open_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/team_open_in_web.mp4)
 
-      [![Open Team in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_open_in_web.gif?raw=true)
+      [[[images/teams_explorer/team_open_in_web.gif|Open Team in Web]]](images/teams_explorer/team_open_in_web.gif)
     </details>
 
   - Open Team List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_open_list_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/team_open_list_in_web.mp4)
 
-      [![Open Team List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_open_list_in_web.gif?raw=true)
+      [[[images/teams_explorer/team_open_list_in_web.gif|Open Team List in Web]]](images/teams_explorer/team_open_list_in_web.gif)
     </details>
 
   - Create Team Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_create_entity_description.mp4?raw=true)
+      [Video](files/teams_explorer/team_create_entity_description.mp4)
 
-      [![Create Team Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_create_entity_description.gif?raw=true)
+      [[[images/teams_explorer/team_create_entity_description.gif|Create Team Entity Description]]](images/teams_explorer/team_create_entity_description.gif)
     </details>
 
   - Compare Team Privileges
@@ -107,9 +107,9 @@
   - Copy Team Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/team_clipboard.mp4?raw=true)
+      [Video](files/teams_explorer/team_clipboard.mp4)
 
-      [![Copy Team Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/team_clipboard.gif?raw=true)
+      [[[images/teams_explorer/team_clipboard.gif|Copy Team Information to Clipboard]]](images/teams_explorer/team_clipboard.gif)
     </details>
 
 
@@ -119,57 +119,57 @@
   - Open Role in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_open_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/role_open_in_web.mp4)
 
-      [![Open Role in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_in_web.gif?raw=true)
+      [[[images/teams_explorer/role_open_in_web.gif|Open Role in Web]]](images/teams_explorer/role_open_in_web.gif)
     </details>
 
   - Open Role List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_open_list_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/role_open_list_in_web.mp4)
 
-      [![Open Role List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_list_in_web.gif?raw=true)
+      [[[images/teams_explorer/role_open_list_in_web.gif|Open Role List in Web]]](images/teams_explorer/role_open_list_in_web.gif)
     </details>
 
   - Open [[SecurityRoles Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_open_securityroles_explorer.mp4?raw=true)
+      [Video](files/teams_explorer/role_open_securityroles_explorer.mp4)
 
-      [![Open SecurityRoles Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_securityroles_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_open_securityroles_explorer.gif?raw=true)
+      [[[images/teams_explorer/role_open_securityroles_explorer.gif|Open SecurityRoles Explorer]]](images/teams_explorer/role_open_securityroles_explorer.gif)
     </details>
 
   - Create Role Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_create_entity_description.mp4?raw=true)
+      [Video](files/teams_explorer/role_create_entity_description.mp4)
 
-      [![Create Role Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_create_entity_description.gif?raw=true)
+      [[[images/teams_explorer/role_create_entity_description.gif|Create Role Entity Description]]](images/teams_explorer/role_create_entity_description.gif)
     </details>
 
   - Copy Role Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_clipboard.mp4?raw=true)
+      [Video](files/teams_explorer/role_clipboard.mp4)
 
-      [![Copy Role Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_clipboard.gif?raw=true)
+      [[[images/teams_explorer/role_clipboard.gif|Copy Role Information to Clipboard]]](images/teams_explorer/role_clipboard.gif)
     </details>
 
   - Add Role in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_add_into_solution.mp4?raw=true)
+      [Video](files/teams_explorer/role_add_into_solution.mp4)
 
-      [![Add Role in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_add_into_solution.gif?raw=true)
+      [[[images/teams_explorer/role_add_into_solution.gif|Add Role in Solution]]](images/teams_explorer/role_add_into_solution.gif)
     </details>
 
   - Add Role in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/role_add_into_solution_last.mp4?raw=true)
+      [Video](files/teams_explorer/role_add_into_solution_last.mp4)
 
-      [![Add Role in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/role_add_into_solution_last.gif?raw=true)
+      [[[images/teams_explorer/role_add_into_solution_last.gif|Add Role in last selected Solution]]](images/teams_explorer/role_add_into_solution_last.gif)
     </details>
 
 
@@ -181,41 +181,41 @@
   - Open User in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/user_open_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/user_open_in_web.mp4)
 
-      [![Open User in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_in_web.gif?raw=true)
+      [[[images/teams_explorer/user_open_in_web.gif|Open User in Web]]](images/teams_explorer/user_open_in_web.gif)
     </details>
 
   - Open User List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/user_open_list_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/user_open_list_in_web.mp4)
 
-      [![Open User List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_list_in_web.gif?raw=true)
+      [[[images/teams_explorer/user_open_list_in_web.gif|Open User List in Web]]](images/teams_explorer/user_open_list_in_web.gif)
     </details>
 
   - Open [[Users Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/user_open_users_explorer.mp4?raw=true)
+      [Video](files/teams_explorer/user_open_users_explorer.mp4)
 
-      [![Open Users Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_users_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_open_users_explorer.gif?raw=true)
+      [[[images/teams_explorer/user_open_users_explorer.gif|Open Users Explorer]]](images/teams_explorer/user_open_users_explorer.gif)
     </details>
 
   - Create User Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/user_create_entity_description.mp4?raw=true)
+      [Video](files/teams_explorer/user_create_entity_description.mp4)
 
-      [![Create User Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_create_entity_description.gif?raw=true)
+      [[[images/teams_explorer/user_create_entity_description.gif|Create User Entity Description]]](images/teams_explorer/user_create_entity_description.gif)
     </details>
 
   - Copy User Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/user_clipboard.mp4?raw=true)
+      [Video](files/teams_explorer/user_clipboard.mp4)
 
-      [![Copy User Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/user_clipboard.gif?raw=true)
+      [[[images/teams_explorer/user_clipboard.gif|Copy User Information to Clipboard]]](images/teams_explorer/user_clipboard.gif)
     </details>
 
 
@@ -224,17 +224,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/teams_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/teams_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/teams_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/teams_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -242,17 +242,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/teams_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/teams_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/teams_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/teams_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/teams_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/teams_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -260,9 +260,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/teams_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_publish.gif?raw=true)
+      [[[images/teams_explorer/entity_publish.gif|Publish Entity]]](images/teams_explorer/entity_publish.gif)
     </details>
 
 
@@ -270,25 +270,25 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/teams_explorer/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_solution_containing.gif?raw=true)
+      [[[images/teams_explorer/entity_solution_containing.gif|Open Solutions with Entity]]](images/teams_explorer/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/teams_explorer/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/teams_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/teams_explorer/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/teams_explorer/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/teams_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/teams_explorer/entity_open_dependent_in_window.gif)
     </details>
 
 
@@ -311,9 +311,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/teams_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/other_explorers.gif?raw=true)
+      [[[images/teams_explorer/other_explorers.gif|Open Other Explorers]]](images/teams_explorer/other_explorers.gif)
     </details>
 
 
@@ -328,7 +328,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/teams_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/teams_explorer/organization_comparer.gif?raw=true)
+      [[[images/teams_explorer/organization_comparer.gif|Open Organization Comparer]]](images/teams_explorer/organization_comparer.gif)
     </details>
+

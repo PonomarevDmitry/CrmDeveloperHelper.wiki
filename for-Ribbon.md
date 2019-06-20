@@ -39,34 +39,34 @@
 	- ToggleButton
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_image.mp4?raw=true)
+      [Video](files/intellisense/ribbon_image.mp4)
 
-      [![Ribbon Image](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_image.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_image.gif?raw=true)
+      [[[images/intellisense/ribbon_image.gif|Ribbon Image]]](images/intellisense/ribbon_image.gif)
     </details>
 
 
   - session for attribute ModernImage
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_modern_image.mp4?raw=true)
+      [Video](files/intellisense/ribbon_modern_image.mp4)
 
-      [![session for attribute ModernImage](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_modern_image.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_modern_image.gif?raw=true)
+      [[[images/intellisense/ribbon_modern_image.gif|session for attribute ModernImage]]](images/intellisense/ribbon_modern_image.gif)
     </details>
 
   - session for attribute Location in element CustomAction
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_location.mp4?raw=true)
+      [Video](files/intellisense/ribbon_location.mp4)
 
-      [![session for attribute Location in element CustomAction](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_location.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_location.gif?raw=true)
+      [[[images/intellisense/ribbon_location.gif|session for attribute Location in element CustomAction]]](images/intellisense/ribbon_location.gif)
     </details>
 
   - session for attribute Sequence
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_sequence.mp4?raw=true)
+      [Video](files/intellisense/ribbon_sequence.mp4)
 
-      [![session for attribute Sequence](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_sequence.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_sequence.gif?raw=true)
+      [[[images/intellisense/ribbon_sequence.gif|session for attribute Sequence]]](images/intellisense/ribbon_sequence.gif)
     </details>
   
   - session for attributes 
@@ -85,9 +85,9 @@
     - ScaleCommand
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_command.mp4?raw=true)
+      [Video](files/intellisense/ribbon_command.mp4)
 
-      [![Ribbon Command](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_command.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_command.gif?raw=true)
+      [[[images/intellisense/ribbon_command.gif|Ribbon Command]]](images/intellisense/ribbon_command.gif)
     </details>
 
   - session for attributes 
@@ -114,33 +114,33 @@
     - LayoutTitle
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_label.mp4?raw=true)
+      [Video](files/intellisense/ribbon_label.mp4)
 
-      [![Ribbon Label](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_label.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_label.gif?raw=true)
+      [[[images/intellisense/ribbon_label.gif|Ribbon Label]]](images/intellisense/ribbon_label.gif)
     </details>
 
   - session for attribute Id in element CommandDefinition/DisplayRules/DisplayRule
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_display_rule.mp4?raw=true)
+      [Video](files/intellisense/ribbon_display_rule.mp4)
 
-      [![Ribbon Display Rule](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_display_rule.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_display_rule.gif?raw=true)
+      [[[images/intellisense/ribbon_display_rule.gif|Ribbon Display Rule]]](images/intellisense/ribbon_display_rule.gif)
     </details>
 
   - session for attribute Id in element CommandDefinition/EnableRules/EnableRule
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_enable_rule.mp4?raw=true)
+      [Video](files/intellisense/ribbon_enable_rule.mp4)
 
-      [![Ribbon Enable Rule](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_enable_rule.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_enable_rule.gif?raw=true)
+      [[[images/intellisense/ribbon_enable_rule.gif|Ribbon Enable Rule]]](images/intellisense/ribbon_enable_rule.gif)
     </details>
 
   - session for attribute EntityName in element Intellisense Context
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_entity_name_intellisense_context.mp4?raw=true)
+      [Video](files/intellisense/ribbon_entity_name_intellisense_context.mp4)
 
-      [![session for attribute EntityName in element Intellisense Context](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name_intellisense_context.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name_intellisense_context.gif?raw=true)
+      [[[images/intellisense/ribbon_entity_name_intellisense_context.gif|session for attribute EntityName in element Intellisense Context]]](images/intellisense/ribbon_entity_name_intellisense_context.gif)
     </details>
 
   - session for attribute EntityName in elements
@@ -150,47 +150,47 @@
 	- EntityPrivilegeRule
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_entity_name.mp4?raw=true)
+      [Video](files/intellisense/ribbon_entity_name.mp4)
 
-      [![session for attribute EntityName](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_name.gif?raw=true)
+      [[[images/intellisense/ribbon_entity_name.gif|session for attribute EntityName]]](images/intellisense/ribbon_entity_name.gif)
     </details>
 
   - session for attribute Field in element ValueRule
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_entity_field.mp4?raw=true)
+      [Video](files/intellisense/ribbon_entity_field.mp4)
 
-      [![session for attribute Field in element ValueRule](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_field.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_field.gif?raw=true)
+      [[[images/intellisense/ribbon_entity_field.gif|session for attribute Field in element ValueRule]]](images/intellisense/ribbon_entity_field.gif)
     </details>
 
   - session for attribute Value in element ValueRule
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_entity_field_value.mp4?raw=true)
+      [Video](files/intellisense/ribbon_entity_field_value.mp4)
 
-      [![session for attribute Value in element ValueRule](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_field_value.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_entity_field_value.gif?raw=true)
+      [[[images/intellisense/ribbon_entity_field_value.gif|session for attribute Value in element ValueRule]]](images/intellisense/ribbon_entity_field_value.gif)
     </details>
 
   - session for attribute Library in elements CustomRule, JavaScriptFunction
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_library.mp4?raw=true)
+      [Video](files/intellisense/ribbon_library.mp4)
 
-      [![session for attribute Library in elements CustomRule, JavaScriptFunction](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_library.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_library.gif?raw=true)
+      [![session for attribute Library in elements CustomRule, JavaScriptFunction](images/intellisense/ribbon_library.gif)](images/intellisense/ribbon_library.gif)
     </details>
 
   - session for attribute FunctionName in elements CustomRule, JavaScriptFunction
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_function_name.mp4?raw=true)
+      [Video](files/intellisense/ribbon_function_name.mp4)
 
-      [![session for attribute FunctionName in elements CustomRule, JavaScriptFunction](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_function_name.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_function_name.gif?raw=true)
+      [![session for attribute FunctionName in elements CustomRule, JavaScriptFunction](images/intellisense/ribbon_function_name.gif)](images/intellisense/ribbon_function_name.gif)
     </details>
 
   - session for attribute languagecode in element Title
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/ribbon_languagecode.mp4?raw=true)
+      [Video](files/intellisense/ribbon_languagecode.mp4)
 
-      [![session for attribute languagecode in element Title](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_languagecode.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/ribbon_languagecode.gif?raw=true)
+      [[[images/intellisense/ribbon_languagecode.gif|session for attribute languagecode in element Title]]](images/intellisense/ribbon_languagecode.gif)
     </details>

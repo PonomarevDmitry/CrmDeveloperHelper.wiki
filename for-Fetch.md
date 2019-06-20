@@ -4,25 +4,25 @@
   - session for condition attribute 
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/fetch_attribute.mp4?raw=true)
+      [Video](files/intellisense/fetch_attribute.mp4)
 
-      [![Attribute](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_attribute.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_attribute.gif?raw=true)
+      [[[images/intellisense/fetch_attribute.gif|Attribute]]](images/intellisense/fetch_attribute.gif)
     </details>
 
   - session for boolean attribute value
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/fetch_booleanvalue.mp4?raw=true)
+      [Video](files/intellisense/fetch_booleanvalue.mp4)
 
-      [![boolean](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_booleanvalue.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_booleanvalue.gif?raw=true)
+      [[[images/intellisense/fetch_booleanvalue.gif|boolean]]](images/intellisense/fetch_booleanvalue.gif)
     </details>
 
   - session for picklist attribute value
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/fetch_picklistvalue.mp4?raw=true)
+      [Video](files/intellisense/fetch_picklistvalue.mp4)
 
-      [![picklist](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_picklistvalue.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_picklistvalue.gif?raw=true)
+      [[[images/intellisense/fetch_picklistvalue.gif|picklist]]](images/intellisense/fetch_picklistvalue.gif)
     </details>
 
   - session for link-entity name
@@ -30,15 +30,15 @@
   - session for link-entity to attribute
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/fetch_linked_entity.mp4?raw=true)
+      [Video](files/intellisense/fetch_linked_entity.mp4)
 
-      [![link-entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_linked_entity.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_linked_entity.gif?raw=true)
+      [![link-entity](images/intellisense/fetch_linked_entity.gif)](images/intellisense/fetch_linked_entity.gif)
     </details>
 
   - session for entity name attribute value
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/fetch_entitynamevalue.mp4?raw=true)
+      [Video](files/intellisense/fetch_entitynamevalue.mp4)
 
-      [![entity name](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_entitynamevalue.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch_entitynamevalue.gif?raw=true)
+      [[[images/intellisense/fetch_entitynamevalue.gif|entity name]]](images/intellisense/fetch_entitynamevalue.gif)
     </details>

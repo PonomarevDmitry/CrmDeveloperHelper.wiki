@@ -2,17 +2,17 @@
   - session for attribute Url in elements SiteMap, Area, Group, SubArea
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_urls.mp4?raw=true)
+      [Video](files/intellisense/sitemap_urls.mp4)
 
-      [![session for attribute Url in elements SiteMap, Area, Group, SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_urls.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_urls.gif?raw=true)
+      [![session for attribute Url in elements SiteMap, Area, Group, SubArea](images/intellisense/sitemap_urls.gif)](images/intellisense/sitemap_urls.gif)
     </details>
 
   - session for attributes Icon, OutlookShortcutIcon in elements Area, Group, SubArea
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_icons.mp4?raw=true)
+      [Video](files/intellisense/sitemap_icons.mp4)
 
-      [![session for attributes Icon, OutlookShortcutIcon in elements Area, Group, SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_icons.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_icons.gif?raw=true)
+      [![session for attributes Icon, OutlookShortcutIcon in elements Area, Group, SubArea](images/intellisense/sitemap_icons.gif)](images/intellisense/sitemap_icons.gif)
     </details>
 
   - session in elements Area, Group, SubArea for attributes
@@ -21,9 +21,9 @@
 	- ToolTipResourseId
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_resources.mp4?raw=true)
+      [Video](files/intellisense/sitemap_resources.mp4)
 
-      [![session in elements Area, Group, SubArea for Resources](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_resources.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_resources.gif?raw=true)
+      [![session in elements Area, Group, SubArea for Resources](images/intellisense/sitemap_resources.gif)](images/intellisense/sitemap_resources.gif)
     </details>
 
   - session in element SubArea for attributes
@@ -33,63 +33,64 @@
 	- GetStartedPanePathAdminOutlook
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_panes.mp4?raw=true)
+      [Video](files/intellisense/sitemap_panes.mp4)
 
-      [![session for attributes GetStartedPanePath, GetStartedPanePathOutlook, GetStartedPanePathAdmin, GetStartedPanePathAdminOutlook in element SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_panes.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_panes.gif?raw=true)
+      [![session for attributes GetStartedPanePath, GetStartedPanePathOutlook, GetStartedPanePathAdmin, GetStartedPanePathAdminOutlook in element SubArea](images/intellisense/sitemap_panes.gif)](images/intellisense/sitemap_panes.gif)
     </details>
 
   - session for attribute Sku in element SubArea
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_sku.mp4?raw=true)
+      [Video](files/intellisense/sitemap_sku.mp4)
 
-      [![session for attribute Sku in element SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_sku.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_sku.gif?raw=true)
+      [[[images/intellisense/sitemap_sku.gif|session for attribute Sku in element SubArea]]](images/intellisense/sitemap_sku.gif)
     </details>
 
   - session for attribute Client in element SubArea
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_client.mp4?raw=true)
+      [Video](files/intellisense/sitemap_client.mp4)
 
-      [![session for attribute Client in element SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_client.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_client.gif?raw=true)
+      [[[images/intellisense/sitemap_client.gif|session for attribute Client in element SubArea]]](images/intellisense/sitemap_client.gif)
     </details>
 
   - session for attribute DefaultDashboard in element SubArea
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_default_dashboard.mp4?raw=true)
+      [Video](files/intellisense/sitemap_default_dashboard.mp4)
 
-      [![session for attribute DefaultDashboard in element SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_default_dashboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_default_dashboard.gif?raw=true)
+      [[[images/intellisense/sitemap_default_dashboard.gif|session for attribute DefaultDashboard in element SubArea]]](images/intellisense/sitemap_default_dashboard.gif)
     </details>
 
   - session for attribute CheckExtensionProperty in element SubArea
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_checkextensionproperty.mp4?raw=true)
+      [Video](files/intellisense/sitemap_checkextensionproperty.mp4)
 
-      [![session for attribute CheckExtensionProperty in element SubArea](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_checkextensionproperty.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_checkextensionproperty.gif?raw=true)
+      [[[images/intellisense/sitemap_checkextensionproperty.gif|session for attribute CheckExtensionProperty in element SubArea]]](images/intellisense/sitemap_checkextensionproperty.gif)
     </details>
 
   - session for attribute Entity in elements SubArea, Privilege
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_entity.mp4?raw=true)
+      [Video](files/intellisense/sitemap_entity.mp4)
 
-      [![session for attribute Entity in elements SubArea, Privilege](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_entity.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_entity.gif?raw=true)
+      [![session for attribute Entity in elements SubArea, Privilege](images/intellisense/sitemap_entity.gif)](images/intellisense/sitemap_entity.gif)
     </details>
 
   - session for attribute Privilege in element Privilege
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_privilege.mp4?raw=true)
+      [Video](files/intellisense/sitemap_privilege.mp4)
 
-      [![session for attribute Privilege in element Privilege](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_privilege.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_privilege.gif?raw=true)
+      [[[images/intellisense/sitemap_privilege.gif|session for attribute Privilege in element Privilege]]](images/intellisense/sitemap_privilege.gif)
     </details>
 
   - session for attribute LCID in elements Title, Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/sitemap_lcid.mp4?raw=true)
+      [Video](files/intellisense/sitemap_lcid.mp4)
 
-      [![session for attribute LCID in elements Title, Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_lcid.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/sitemap_lcid.gif?raw=true)
+      [![session for attribute LCID in elements Title, Description](images/intellisense/sitemap_lcid.gif)](images/intellisense/sitemap_lcid.gif)
     </details>
+

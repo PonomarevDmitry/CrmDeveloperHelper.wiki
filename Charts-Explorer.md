@@ -1,61 +1,61 @@
   - Open Charts Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/common.mp4?raw=true)
+      [Video](files/charts_explorer/common.mp4)
 
-      [![Open Charts Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/common.gif?raw=true)
+      [[[images/charts_explorer/common.gif|Open Charts Explorer from Common]]](images/charts_explorer/common.gif)
     </details>
 
 
   - Chart Explorer Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/filter.mp4?raw=true)
+      [Video](files/charts_explorer/filter.mp4)
 
-      [![Chart Explorer Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/filter.gif?raw=true)
+      [[[images/charts_explorer/filter.gif|Chart Explorer Filter]]](images/charts_explorer/filter.gif)
     </details>
 
 
   - Chart Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/options.mp4?raw=true)
+      [Video](files/charts_explorer/options.mp4)
 
-      [![Chart Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/options.gif?raw=true)
+      [[[images/charts_explorer/options.gif|Chart Explorer Options]]](images/charts_explorer/options.gif)
     </details>
 
 
   - Open Chart in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_open_in_web.mp4?raw=true)
+      [Video](files/charts_explorer/chart_open_in_web.mp4)
 
-      [![Open Chart in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_open_in_web.gif?raw=true)
+      [[[images/charts_explorer/chart_open_in_web.gif|Open Chart in Web]]](images/charts_explorer/chart_open_in_web.gif)
     </details>
 
 
   - Create Chart Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_create_entity_description.mp4?raw=true)
+      [Video](files/charts_explorer/chart_create_entity_description.mp4)
 
-      [![Create Chart Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_create_entity_description.gif?raw=true)
+      [[[images/charts_explorer/chart_create_entity_description.gif|Create Chart Entity Description]]](images/charts_explorer/chart_create_entity_description.gif)
     </details>
 
   - Export Chart Data Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_export_data_description.mp4?raw=true)
+      [Video](files/charts_explorer/chart_export_data_description.mp4)
 
-      [![Export Chart Data Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_export_data_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_export_data_description.gif?raw=true)
+      [[[images/charts_explorer/chart_export_data_description.gif|Export Chart Data Description]]](images/charts_explorer/chart_export_data_description.gif)
     </details>
 
   - Export Chart Presentation Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_export_presentation_description.mp4?raw=true)
+      [Video](files/charts_explorer/chart_export_presentation_description.mp4)
 
-      [![Export Chart Presentation Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_export_presentation_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_export_presentation_description.gif?raw=true)
+      [[[images/charts_explorer/chart_export_presentation_description.gif|Export Chart Presentation Description]]](images/charts_explorer/chart_export_presentation_description.gif)
     </details>
 
 
@@ -63,34 +63,34 @@
   - Change Chart in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_in_editor.mp4?raw=true)
+      [Video](files/charts_explorer/chart_change_in_editor.mp4)
 
-      [![Change Chart in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_in_editor.gif?raw=true)
+      [[[images/charts_explorer/chart_change_in_editor.gif|Change Chart in Editor]]](images/charts_explorer/chart_change_in_editor.gif)
     </details>
 
   - Change Chart Data Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_data_description.mp4?raw=true)
+      [Video](files/charts_explorer/chart_change_data_description.mp4)
 
-      [![Change Chart Data Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_data_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_data_description.gif?raw=true)
+      [[[images/charts_explorer/chart_change_data_description.gif|Change Chart Data Description]]](images/charts_explorer/chart_change_data_description.gif)
     </details>
 
   - Change Chart Presentation Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_change_presentation_description.mp4?raw=true)
+      [Video](files/charts_explorer/chart_change_presentation_description.mp4)
 
-      [![Change Chart Presentation Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_presentation_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_change_presentation_description.gif?raw=true)
+      [[[images/charts_explorer/chart_change_presentation_description.gif|Change Chart Presentation Description]]](images/charts_explorer/chart_change_presentation_description.gif)
     </details>
 
 
   - Delete Chart
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_delete.mp4?raw=true)
+      [Video](files/charts_explorer/chart_delete.mp4)
 
-      [![Delete Chart](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_delete.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_delete.gif?raw=true)
+      [[[images/charts_explorer/chart_delete.gif|Delete Chart]]](images/charts_explorer/chart_delete.gif)
     </details>
 
 
@@ -98,17 +98,17 @@
   - Add Chart to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_add_into_solution.mp4?raw=true)
+      [Video](files/charts_explorer/chart_add_into_solution.mp4)
 
-      [![Add Chart in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_add_into_solution.gif?raw=true)
+      [[[images/charts_explorer/chart_add_into_solution.gif|Add Chart in Solution]]](images/charts_explorer/chart_add_into_solution.gif)
     </details>
 
   - Add Chart to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_add_into_solution_last.mp4?raw=true)
+      [Video](files/charts_explorer/chart_add_into_solution_last.mp4)
 
-      [![Add Chart in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_add_into_solution_last.gif?raw=true)
+      [[[images/charts_explorer/chart_add_into_solution_last.gif|Add Chart in last selected Solution]]](images/charts_explorer/chart_add_into_solution_last.gif)
     </details>
 
 
@@ -117,25 +117,25 @@
   - Open Solutions with Chart
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_solution_containing.mp4?raw=true)
+      [Video](files/charts_explorer/chart_solution_containing.mp4)
 
-      [![Open Solutions with Chart](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_solution_containing.gif?raw=true)
+      [[[images/charts_explorer/chart_solution_containing.gif|Open Solutions with Chart]]](images/charts_explorer/chart_solution_containing.gif)
     </details>
 
   - Open Chart Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_open_dependent_in_web.mp4?raw=true)
+      [Video](files/charts_explorer/chart_open_dependent_in_web.mp4)
 
-      [![Open Chart Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_open_dependent_in_web.gif?raw=true)
+      [[[images/charts_explorer/chart_open_dependent_in_web.gif|Open Chart Dependencies in Web]]](images/charts_explorer/chart_open_dependent_in_web.gif)
     </details>
 
   - Open Chart Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/chart_open_dependent_in_window.mp4?raw=true)
+      [Video](files/charts_explorer/chart_open_dependent_in_window.mp4)
 
-      [![Open Chart Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/chart_open_dependent_in_window.gif?raw=true)
+      [[[images/charts_explorer/chart_open_dependent_in_window.gif|Open Chart Dependencies in Window]]](images/charts_explorer/chart_open_dependent_in_window.gif)
     </details>
 
 
@@ -146,17 +146,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/charts_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/charts_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/charts_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/charts_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/charts_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/charts_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -164,17 +164,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/charts_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/charts_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/charts_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/charts_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/charts_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/charts_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -182,9 +182,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/charts_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/entity_publish.gif?raw=true)
+      [[[images/charts_explorer/entity_publish.gif|Publish Entity]]](images/charts_explorer/entity_publish.gif)
     </details>
 
 
@@ -207,9 +207,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/charts_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/other_explorers.gif?raw=true)
+      [[[images/charts_explorer/other_explorers.gif|Open Other Explorers]]](images/charts_explorer/other_explorers.gif)
     </details>
 
 
@@ -224,7 +224,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/charts_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/charts_explorer/organization_comparer.gif?raw=true)
+      [[[images/charts_explorer/organization_comparer.gif|Open Organization Comparer]]](images/charts_explorer/organization_comparer.gif)
     </details>
+

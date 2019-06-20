@@ -3,9 +3,9 @@
   - Intellisense
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/video/fetch-attribute.mp4?raw=true)
+      [Video](files/intellisense/fetch-attribute.mp4)
 
-      [![Intellisense for Fetch](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch-attribute.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/intellisense/fetch-attribute.gif?raw=true)
+      [![Intellisense for Fetch](images/intellisense/fetch-attribute.gif)](images/intellisense/fetch-attribute.gif)
     </details>
 
 ## Fetch Executor Operations
@@ -13,83 +13,83 @@
   - Operations
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/operations.mp4?raw=true)
+      [Video](files/fetchexecutor/operations.mp4)
 
-      [![Operations](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/operations.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/operations.gif?raw=true)
+      [[[images/fetchexecutor/operations.gif|Operations]]](images/fetchexecutor/operations.gif)
     </details>
 
   - Execute Fetch Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/execute_fetch_xml.mp4?raw=true)
+      [Video](files/fetchexecutor/execute_fetch_xml.mp4)
 
-      [![Execute Fetch Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/execute_fetch_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/execute_fetch_xml.gif?raw=true)
+      [[[images/fetchexecutor/execute_fetch_xml.gif|Execute Fetch Xml]]](images/fetchexecutor/execute_fetch_xml.gif)
     </details>
 
   - Create New Entity Instance
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/create_new_entity_instance.mp4?raw=true)
+      [Video](files/fetchexecutor/create_new_entity_instance.mp4)
 
-      [![Create New Entity Instance](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/create_new_entity_instance.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/create_new_entity_instance.gif?raw=true)
+      [[[images/fetchexecutor/create_new_entity_instance.gif|Create New Entity Instance]]](images/fetchexecutor/create_new_entity_instance.gif)
     </details>
 
   - Copy JavaScript to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/copy_javascript_to_clipboard.mp4?raw=true)
+      [Video](files/fetchexecutor/copy_javascript_to_clipboard.mp4)
 
-      [![Copy JavaScript to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/copy_javascript_to_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/copy_javascript_to_clipboard.gif?raw=true)
+      [[[images/fetchexecutor/copy_javascript_to_clipboard.gif|Copy JavaScript to Clipboard]]](images/fetchexecutor/copy_javascript_to_clipboard.gif)
     </details>
 
   - Bulk Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_editor.mp4?raw=true)
+      [Video](files/fetchexecutor/bulk_editor.mp4)
 
-      [![Bulk Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_editor.gif?raw=true)
+      [[[images/fetchexecutor/bulk_editor.gif|Bulk Editor]]](images/fetchexecutor/bulk_editor.gif)
     </details>
 
 	
   - Bulk Assign Entities to User
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_assign_to_user.mp4?raw=true)
+      [Video](files/fetchexecutor/bulk_assign_to_user.mp4)
 
-      [![Bulk Assign Entities to User](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_assign_to_user.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_assign_to_user.gif?raw=true)
+      [[[images/fetchexecutor/bulk_assign_to_user.gif|Bulk Assign Entities to User]]](images/fetchexecutor/bulk_assign_to_user.gif)
     </details>
 
   - Bulk Assign Entities to Team
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_assign_to_team.mp4?raw=true)
+      [Video](files/fetchexecutor/bulk_assign_to_team.mp4)
 
-      [![Bulk Assign Entities to Team](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_assign_to_team.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_assign_to_team.gif?raw=true)
+      [[[images/fetchexecutor/bulk_assign_to_team.gif|Bulk Assign Entities to Team]]](images/fetchexecutor/bulk_assign_to_team.gif)
     </details>
 
   - Bulk Execute Workflow
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_execute_workflow.mp4?raw=true)
+      [Video](files/fetchexecutor/bulk_execute_workflow.mp4)
 
-      [![Bulk Execute Workflow](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_execute_workflow.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_execute_workflow.gif?raw=true)
+      [[[images/fetchexecutor/bulk_execute_workflow.gif|Bulk Execute Workflow]]](images/fetchexecutor/bulk_execute_workflow.gif)
     </details>
 
   - Bulk Set Entities State
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_set_state.mp4?raw=true)
+      [Video](files/fetchexecutor/bulk_set_state.mp4)
 
-      [![Bulk Set Entities State](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_set_state.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_set_state.gif?raw=true)
+      [[[images/fetchexecutor/bulk_set_state.gif|Bulk Set Entities State]]](images/fetchexecutor/bulk_set_state.gif)
     </details>
 
 
   - Transfer Entities to Another Connection by [[Entity Bulk Transfer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/bulk_transfer_to_other_connection.mp4?raw=true)
+      [Video](files/fetchexecutor/bulk_transfer_to_other_connection.mp4)
 
-      [![Transfer Entities to Another Connection by Entity Bulk Transfer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_transfer_to_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/bulk_transfer_to_other_connection.gif?raw=true)
+      [[[images/fetchexecutor/bulk_transfer_to_other_connection.gif|Transfer Entities to Another Connection by Entity Bulk Transfer]]](images/fetchexecutor/bulk_transfer_to_other_connection.gif)
     </details>
 
 
@@ -98,60 +98,60 @@
   - Open Entity in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_open_in_web.mp4)
 
-      [![Open Entity in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_in_web.gif?raw=true)
+      [[[images/fetchexecutor/entity_open_in_web.gif|Open Entity in Web]]](images/fetchexecutor/entity_open_in_web.gif)
     </details>
 
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_open_customization_in_web.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_open_customization_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_customization_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_customization_in_web.gif?raw=true)
+      [[[images/fetchexecutor/entity_open_customization_in_web.gif|Open Entity Customization in Web]]](images/fetchexecutor/entity_open_customization_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_list_in_web.gif?raw=true)
+      [[[images/fetchexecutor/entity_open_list_in_web.gif|Open Entity List in Web]]](images/fetchexecutor/entity_open_list_in_web.gif)
     </details>
 
   - Open [[Entity Metadata Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_open_entity_explorer.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_open_entity_explorer.mp4)
 
-      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_entity_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_open_entity_explorer.gif?raw=true)
+      [[[images/fetchexecutor/entity_open_entity_explorer.gif|Open Entity Metadata Explorer]]](images/fetchexecutor/entity_open_entity_explorer.gif)
     </details>
 
 
   - Change Entity in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_change_in_editor.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_change_in_editor.mp4)
 
-      [![Change Entity in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_change_in_editor.gif?raw=true)
+      [[[images/fetchexecutor/entity_change_in_editor.gif|Change Entity in Editor]]](images/fetchexecutor/entity_change_in_editor.gif)
     </details>
 
 
   - Create Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_create_entity_description.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_create_entity_description.mp4)
 
-      [![Create Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_create_entity_description.gif?raw=true)
+      [[[images/fetchexecutor/entity_create_entity_description.gif|Create Entity Description]]](images/fetchexecutor/entity_create_entity_description.gif)
     </details>
 
 
   - Copy Entity Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_clipboard.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_clipboard.mp4)
 
-      [![Copy Entity Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_clipboard.gif?raw=true)
+      [[[images/fetchexecutor/entity_clipboard.gif|Copy Entity Information to Clipboard]]](images/fetchexecutor/entity_clipboard.gif)
     </details>
 
 
@@ -159,17 +159,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_add_to_solution.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_add_to_solution.mp4)
 
-      [![Add Entity to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_add_to_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_add_to_solution.gif?raw=true)
+      [[[images/fetchexecutor/entity_add_to_solution.gif|Add Entity to Solution]]](images/fetchexecutor/entity_add_to_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entity_add_to_solution_last.mp4?raw=true)
+      [Video](files/fetchexecutor/entity_add_to_solution_last.mp4)
 
-      [![Add Entity to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_add_to_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entity_add_to_solution_last.gif?raw=true)
+      [[[images/fetchexecutor/entity_add_to_solution_last.gif|Add Entity to last selected Solution]]](images/fetchexecutor/entity_add_to_solution_last.gif)
     </details>
 
 
@@ -177,9 +177,9 @@
   - Delete Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/delete_entity_instance.mp4?raw=true)
+      [Video](files/fetchexecutor/delete_entity_instance.mp4)
 
-      [![Delete Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/delete_entity_instance.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/delete_entity_instance.gif?raw=true)
+      [[[images/fetchexecutor/delete_entity_instance.gif|Delete Entity]]](images/fetchexecutor/delete_entity_instance.gif)
     </details>
 
 
@@ -192,51 +192,51 @@
   - Open EntityReference in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_open_in_web.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_open_in_web.mp4)
 
-      [![Open EntityReference in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_in_web.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_open_in_web.gif|Open EntityReference in Web]]](images/fetchexecutor/entityreference_open_in_web.gif)
     </details>
 
   - Open EntityReference Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_open_customization_in_web.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_open_customization_in_web.mp4)
 
-      [![Open EntityReference Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_customization_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_customization_in_web.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_open_customization_in_web.gif|Open EntityReference Customization in Web]]](images/fetchexecutor/entityreference_open_customization_in_web.gif)
     </details>
 
   - Open EntityReference List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_open_list_in_web.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_open_list_in_web.mp4)
 
-      [![Open EntityReference List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_list_in_web.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_open_list_in_web.gif|Open EntityReference List in Web]]](images/fetchexecutor/entityreference_open_list_in_web.gif)
     </details>
 
   - Open [[Entity Metadata Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_open_entity_explorer.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_open_entity_explorer.mp4)
 
-      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_entity_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_open_entity_explorer.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_open_entity_explorer.gif|Open Entity Metadata Explorer]]](images/fetchexecutor/entityreference_open_entity_explorer.gif)
     </details>
 
 
   - Create EntityReference Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_create_entity_description.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_create_entity_description.mp4)
 
-      [![Create EntityReference Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_create_entity_description.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_create_entity_description.gif|Create EntityReference Description]]](images/fetchexecutor/entityreference_create_entity_description.gif)
     </details>
 
 
   - Copy EntityReference Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_clipboard.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_clipboard.mp4)
 
-      [![Copy EntityReference Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_clipboard.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_clipboard.gif|Copy EntityReference Information to Clipboard]]](images/fetchexecutor/entityreference_clipboard.gif)
     </details>
 
 
@@ -244,15 +244,15 @@
   - Add EntityReference to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_add_to_solution.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_add_to_solution.mp4)
 
-      [![Add EntityReference to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_add_to_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_add_to_solution.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_add_to_solution.gif|Add EntityReference to Solution]]](images/fetchexecutor/entityreference_add_to_solution.gif)
     </details>
 
   - Add EntityReference to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/video/entityreference_add_to_solution_last.mp4?raw=true)
+      [Video](files/fetchexecutor/entityreference_add_to_solution_last.mp4)
 
-      [![Add EntityReference to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_add_to_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/fetchexecutor/entityreference_add_to_solution_last.gif?raw=true)
+      [[[images/fetchexecutor/entityreference_add_to_solution_last.gif|Add EntityReference to last selected Solution]]](images/fetchexecutor/entityreference_add_to_solution_last.gif)
     </details>

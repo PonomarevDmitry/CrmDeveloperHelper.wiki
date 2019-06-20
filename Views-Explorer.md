@@ -1,126 +1,126 @@
   - Open Views Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/common.mp4?raw=true)
+      [Video](files/views_explorer/common.mp4)
 
-      [![Open Views Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/common.gif?raw=true)
+      [[[images/views_explorer/common.gif|Open Views Explorer from Common]]](images/views_explorer/common.gif)
     </details>
 
 
   - View Explorer Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/filter.mp4?raw=true)
+      [Video](files/views_explorer/filter.mp4)
 
-      [![View Explorer Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/filter.gif?raw=true)
+      [[[images/views_explorer/filter.gif|View Explorer Filter]]](images/views_explorer/filter.gif)
     </details>
 
 
   - View Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/options.mp4?raw=true)
+      [Video](files/views_explorer/options.mp4)
 
-      [![View Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/options.gif?raw=true)
+      [[[images/views_explorer/options.gif|View Explorer Options]]](images/views_explorer/options.gif)
     </details>
 
 
   - Open View in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_open_in_web.mp4?raw=true)
+      [Video](files/views_explorer/view_open_in_web.mp4)
 
-      [![Open View in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_open_in_web.gif?raw=true)
+      [[[images/views_explorer/view_open_in_web.gif|Open View in Web]]](images/views_explorer/view_open_in_web.gif)
     </details>
 
 
   - Create View Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_create_entity_description.mp4?raw=true)
+      [Video](files/views_explorer/view_create_entity_description.mp4)
 
-      [![Create View Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_create_entity_description.gif?raw=true)
+      [[[images/views_explorer/view_create_entity_description.gif|Create View Entity Description]]](images/views_explorer/view_create_entity_description.gif)
     </details>
 
   - Export View Fetch XML
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_fetch_xml.mp4?raw=true)
+      [Video](files/views_explorer/view_export_fetch_xml.mp4)
 
-      [![Export View Fetch XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_fetch_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_fetch_xml.gif?raw=true)
+      [[[images/views_explorer/view_export_fetch_xml.gif|Export View Fetch XML]]](images/views_explorer/view_export_fetch_xml.gif)
     </details>
 
   - Export View Layout XML
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_layout_xml.mp4?raw=true)
+      [Video](files/views_explorer/view_export_layout_xml.mp4)
 
-      [![Export View Layout XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_layout_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_layout_xml.gif?raw=true)
+      [[[images/views_explorer/view_export_layout_xml.gif|Export View Layout XML]]](images/views_explorer/view_export_layout_xml.gif)
     </details>
 
   - Export View ColumnSet XML
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_columnset_xml.mp4?raw=true)
+      [Video](files/views_explorer/view_export_columnset_xml.mp4)
 
-      [![Export View ColumnSet XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_columnset_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_columnset_xml.gif?raw=true)
+      [[[images/views_explorer/view_export_columnset_xml.gif|Export View ColumnSet XML]]](images/views_explorer/view_export_columnset_xml.gif)
     </details>
 
   - Export View Layout JSON
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_layout_json.mp4?raw=true)
+      [Video](files/views_explorer/view_export_layout_json.mp4)
 
-      [![Export View Layout JSON](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_layout_json.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_layout_json.gif?raw=true)
+      [[[images/views_explorer/view_export_layout_json.gif|Export View Layout JSON]]](images/views_explorer/view_export_layout_json.gif)
     </details>
 
   - Export View Offline Sql Query
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_export_offline_sql_query.mp4?raw=true)
+      [Video](files/views_explorer/view_export_offline_sql_query.mp4)
 
-      [![Export View Offline Sql Query](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_offline_sql_query.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_export_offline_sql_query.gif?raw=true)
+      [[[images/views_explorer/view_export_offline_sql_query.gif|Export View Offline Sql Query]]](images/views_explorer/view_export_offline_sql_query.gif)
     </details>
 
 
   - Copy to Clipboard View Fetch XML
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_fetch_xml.mp4?raw=true)
+      [Video](files/views_explorer/view_clipboard_fetch_xml.mp4)
 
-      [![Copy to Clipboard View Fetch XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_fetch_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_fetch_xml.gif?raw=true)
+      [[[images/views_explorer/view_clipboard_fetch_xml.gif|Copy to Clipboard View Fetch XML]]](images/views_explorer/view_clipboard_fetch_xml.gif)
     </details>
 
   - Copy to Clipboard View Layout XML
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_layout_xml.mp4?raw=true)
+      [Video](files/views_explorer/view_clipboard_layout_xml.mp4)
 
-      [![Copy to Clipboard View Layout XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_layout_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_layout_xml.gif?raw=true)
+      [[[images/views_explorer/view_clipboard_layout_xml.gif|Copy to Clipboard View Layout XML]]](images/views_explorer/view_clipboard_layout_xml.gif)
     </details>
 
   - Copy to Clipboard View ColumnSet XML
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_columnset_xml.mp4?raw=true)
+      [Video](files/views_explorer/view_clipboard_columnset_xml.mp4)
 
-      [![Copy to Clipboard View ColumnSet XML](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_columnset_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_columnset_xml.gif?raw=true)
+      [[[images/views_explorer/view_clipboard_columnset_xml.gif|Copy to Clipboard View ColumnSet XML]]](images/views_explorer/view_clipboard_columnset_xml.gif)
     </details>
 
   - Copy to Clipboard View Layout JSON
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_layout_json.mp4?raw=true)
+      [Video](files/views_explorer/view_clipboard_layout_json.mp4)
 
-      [![Copy to Clipboard View Layout JSON](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_layout_json.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_layout_json.gif?raw=true)
+      [[[images/views_explorer/view_clipboard_layout_json.gif|Copy to Clipboard View Layout JSON]]](images/views_explorer/view_clipboard_layout_json.gif)
     </details>
 
   - Copy to Clipboard View Offline Sql Query
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_clipboard_offline_sql_query.mp4?raw=true)
+      [Video](files/views_explorer/view_clipboard_offline_sql_query.mp4)
 
-      [![Copy to Clipboard View Offline Sql Query](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_offline_sql_query.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_clipboard_offline_sql_query.gif?raw=true)
+      [[[images/views_explorer/view_clipboard_offline_sql_query.gif|Copy to Clipboard View Offline Sql Query]]](images/views_explorer/view_clipboard_offline_sql_query.gif)
     </details>
 
 
@@ -129,17 +129,17 @@
   - Change View in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_change_in_editor.mp4?raw=true)
+      [Video](files/views_explorer/view_change_in_editor.mp4)
 
-      [![Change View in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_change_in_editor.gif?raw=true)
+      [[[images/views_explorer/view_change_in_editor.gif|Change View in Editor]]](images/views_explorer/view_change_in_editor.gif)
     </details>
 
   - Change View Attributes
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_change_attributes.mp4?raw=true)
+      [Video](files/views_explorer/view_change_attributes.mp4)
 
-      [![Change View Attributes](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_change_attributes.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_change_attributes.gif?raw=true)
+      [[[images/views_explorer/view_change_attributes.gif|Change View Attributes]]](images/views_explorer/view_change_attributes.gif)
     </details>
 
 
@@ -147,18 +147,18 @@
   - Activate and Deactivate View
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_activate_deactivate.mp4?raw=true)
+      [Video](files/views_explorer/view_activate_deactivate.mp4)
 
-      [![Activate and Deactivate View](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_activate_deactivate.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_activate_deactivate.gif?raw=true)
+      [[[images/views_explorer/view_activate_deactivate.gif|Activate and Deactivate View]]](images/views_explorer/view_activate_deactivate.gif)
     </details>
 
 
   - Delete View
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_delete.mp4?raw=true)
+      [Video](files/views_explorer/view_delete.mp4)
 
-      [![Delete View](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_delete.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_delete.gif?raw=true)
+      [[[images/views_explorer/view_delete.gif|Delete View]]](images/views_explorer/view_delete.gif)
     </details>
 
 
@@ -166,17 +166,17 @@
   - Add View to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_add_into_solution.mp4?raw=true)
+      [Video](files/views_explorer/view_add_into_solution.mp4)
 
-      [![Add View in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_add_into_solution.gif?raw=true)
+      [[[images/views_explorer/view_add_into_solution.gif|Add View in Solution]]](images/views_explorer/view_add_into_solution.gif)
     </details>
 
   - Add View to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_add_into_solution_last.mp4?raw=true)
+      [Video](files/views_explorer/view_add_into_solution_last.mp4)
 
-      [![Add View in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_add_into_solution_last.gif?raw=true)
+      [[[images/views_explorer/view_add_into_solution_last.gif|Add View in last selected Solution]]](images/views_explorer/view_add_into_solution_last.gif)
     </details>
 
 
@@ -185,25 +185,25 @@
   - Open Solutions with View
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_solution_containing.mp4?raw=true)
+      [Video](files/views_explorer/view_solution_containing.mp4)
 
-      [![Open Solutions with View](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_solution_containing.gif?raw=true)
+      [[[images/views_explorer/view_solution_containing.gif|Open Solutions with View]]](images/views_explorer/view_solution_containing.gif)
     </details>
 
   - Open View Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_open_dependent_in_web.mp4?raw=true)
+      [Video](files/views_explorer/view_open_dependent_in_web.mp4)
 
-      [![Open View Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_open_dependent_in_web.gif?raw=true)
+      [[[images/views_explorer/view_open_dependent_in_web.gif|Open View Dependencies in Web]]](images/views_explorer/view_open_dependent_in_web.gif)
     </details>
 
   - Open View Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/view_open_dependent_in_window.mp4?raw=true)
+      [Video](files/views_explorer/view_open_dependent_in_window.mp4)
 
-      [![Open View Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/view_open_dependent_in_window.gif?raw=true)
+      [[[images/views_explorer/view_open_dependent_in_window.gif|Open View Dependencies in Window]]](images/views_explorer/view_open_dependent_in_window.gif)
     </details>
 
 
@@ -214,17 +214,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/views_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/views_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/views_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/views_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/views_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/views_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -232,17 +232,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/views_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/views_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/views_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/views_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/views_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/views_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -250,9 +250,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/views_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/entity_publish.gif?raw=true)
+      [[[images/views_explorer/entity_publish.gif|Publish Entity]]](images/views_explorer/entity_publish.gif)
     </details>
 
 
@@ -275,9 +275,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/views_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/other_explorers.gif?raw=true)
+      [[[images/views_explorer/other_explorers.gif|Open Other Explorers]]](images/views_explorer/other_explorers.gif)
     </details>
 
 
@@ -292,7 +292,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/views_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/organization_comparer.gif?raw=true)
+      [[[images/views_explorer/organization_comparer.gif|Open Organization Comparer]]](images/views_explorer/organization_comparer.gif)
     </details>
+

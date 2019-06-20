@@ -1,9 +1,9 @@
   - Organization Comparer ApplicationRibbons Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/options.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/options.mp4)
 
-      [![Organization Comparer ApplicationRibbons Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/options.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/options.gif|Organization Comparer ApplicationRibbons Options]]](images/organizationcomparer_applicationribbon/options.gif)
     </details>
 
 
@@ -14,17 +14,17 @@
   - Showing Difference Application Ribbons Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/show_difference_ribbon.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/show_difference_ribbon.mp4)
 
-      [![Showing Difference Application Ribbons Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/show_difference_ribbon.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/show_difference_ribbon.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/show_difference_ribbon.gif|Showing Difference Application Ribbons Xml]]](images/organizationcomparer_applicationribbon/show_difference_ribbon.gif)
     </details>
 
   - Showing Difference Application RibbonDiffs Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/show_difference_ribbondiff.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/show_difference_ribbondiff.mp4)
 
-      [![Showing Difference Application RibbonDiffs Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/show_difference_ribbondiff.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/show_difference_ribbondiff.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/show_difference_ribbondiff.gif|Showing Difference Application RibbonDiffs Xml]]](images/organizationcomparer_applicationribbon/show_difference_ribbondiff.gif)
     </details>
 
 
@@ -35,25 +35,25 @@
   - Export Application Ribbon Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/export_ribbon.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/export_ribbon.mp4)
 
-      [![Export Application Ribbon Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/export_ribbon.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/export_ribbon.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/export_ribbon.gif|Export Application Ribbon Xml]]](images/organizationcomparer_applicationribbon/export_ribbon.gif)
     </details>
 
   - Export Application RibbonDiff Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/export_ribbondiff.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/export_ribbondiff.mp4)
 
-      [![Export Application RibbonDiff Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/export_ribbondiff.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/export_ribbondiff.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/export_ribbondiff.gif|Export Application RibbonDiff Xml]]](images/organizationcomparer_applicationribbon/export_ribbondiff.gif)
     </details>
 
   - Export Application Ribbon Zip
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/export_ribbonzip.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/export_ribbonzip.mp4)
 
-      [![Export Application Ribbon Zip](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/export_ribbonzip.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/export_ribbonzip.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/export_ribbonzip.gif|Export Application Ribbon Zip]]](images/organizationcomparer_applicationribbon/export_ribbonzip.gif)
     </details>
 
 
@@ -79,9 +79,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_applicationribbon/other_explorers.gif)
     </details>
 
 
@@ -99,7 +99,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_applicationribbon/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_applicationribbon/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_applicationribbon/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_applicationribbon/organization_comparer.gif)
     </details>
+

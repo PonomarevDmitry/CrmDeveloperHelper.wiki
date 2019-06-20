@@ -1,35 +1,35 @@
   - Open Workflows Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/common.mp4?raw=true)
+      [Video](files/workflows_explorer/common.mp4)
 
-      [![Open Workflows Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/common.gif?raw=true)
+      [[[images/workflows_explorer/common.gif|Open Workflows Explorer from Common]]](images/workflows_explorer/common.gif)
     </details>
 
 
   - Workflow Explorer Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/filter.mp4?raw=true)
+      [Video](files/workflows_explorer/filter.mp4)
 
-      [![Workflow Explorer Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/filter.gif?raw=true)
+      [[[images/workflows_explorer/filter.gif|Workflow Explorer Filter]]](images/workflows_explorer/filter.gif)
     </details>
 
 
   - Open Workflow in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_open_in_web.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_open_in_web.mp4)
 
-      [![Open Workflow in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_in_web.gif?raw=true)
+      [[[images/workflows_explorer/workflow_open_in_web.gif|Open Workflow in Web]]](images/workflows_explorer/workflow_open_in_web.gif)
     </details>
 
   - Open Workflow List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_open_list_in_web.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_open_list_in_web.mp4)
 
-      [![Open Workflow List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_list_in_web.gif?raw=true)
+      [[[images/workflows_explorer/workflow_open_list_in_web.gif|Open Workflow List in Web]]](images/workflows_explorer/workflow_open_list_in_web.gif)
     </details>
 
 
@@ -37,66 +37,66 @@
   - Create Workflow Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_create_entity_description.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_create_entity_description.mp4)
 
-      [![Create Workflow Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_create_entity_description.gif?raw=true)
+      [[[images/workflows_explorer/workflow_create_entity_description.gif|Create Workflow Entity Description]]](images/workflows_explorer/workflow_create_entity_description.gif)
     </details>
 
   - Export Workflow Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_export_xaml.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_export_xaml.mp4)
 
-      [![Export Workflow Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_xaml.gif?raw=true)
+      [[[images/workflows_explorer/workflow_export_xaml.gif|Export Workflow Xaml]]](images/workflows_explorer/workflow_export_xaml.gif)
     </details>
 
   - Export Workflow InputParameters
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_export_inputparameters.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_export_inputparameters.mp4)
 
-      [![Export Workflow InputParameters](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_inputparameters.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_inputparameters.gif?raw=true)
+      [[[images/workflows_explorer/workflow_export_inputparameters.gif|Export Workflow InputParameters]]](images/workflows_explorer/workflow_export_inputparameters.gif)
     </details>
 
   - Export Workflow ClientData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_export_clientdata.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_export_clientdata.mp4)
 
-      [![Export Workflow ClientData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_clientdata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_clientdata.gif?raw=true)
+      [[[images/workflows_explorer/workflow_export_clientdata.gif|Export Workflow ClientData]]](images/workflows_explorer/workflow_export_clientdata.gif)
     </details>
 
   - Export Workflow UIData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_export_uidata.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_export_uidata.mp4)
 
-      [![Export Workflow UIData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_uidata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_uidata.gif?raw=true)
+      [[[images/workflows_explorer/workflow_export_uidata.gif|Export Workflow UIData]]](images/workflows_explorer/workflow_export_uidata.gif)
     </details>
 
   - Export Workflow ProcessRoleAssignment
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_export_processroleassignment.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_export_processroleassignment.mp4)
 
-      [![Export Workflow ProcessRoleAssignment](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_processroleassignment.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_processroleassignment.gif?raw=true)
+      [[[images/workflows_explorer/workflow_export_processroleassignment.gif|Export Workflow ProcessRoleAssignment]]](images/workflows_explorer/workflow_export_processroleassignment.gif)
     </details>
 
 
   - Export Workflow Corrected Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_export_corrected_xaml.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_export_corrected_xaml.mp4)
 
-      [![Export Workflow Corrected Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_corrected_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_export_corrected_xaml.gif?raw=true)
+      [[[images/workflows_explorer/workflow_export_corrected_xaml.gif|Export Workflow Corrected Xaml]]](images/workflows_explorer/workflow_export_corrected_xaml.gif)
     </details>
 
   - Showing Difference Xaml and Corrected Xaml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_show_difference_xaml_and_corrected_xaml.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_show_difference_xaml_and_corrected_xaml.mp4)
 
-      [![Showing Difference Xaml and Corrected Xaml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_show_difference_xaml_and_corrected_xaml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_show_difference_xaml_and_corrected_xaml.gif?raw=true)
+      [[[images/workflows_explorer/workflow_show_difference_xaml_and_corrected_xaml.gif|Showing Difference Xaml and Corrected Xaml]]](images/workflows_explorer/workflow_show_difference_xaml_and_corrected_xaml.gif)
     </details>
 
 
@@ -104,17 +104,17 @@
   - Change Workflow in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_change_in_editor.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_change_in_editor.mp4)
 
-      [![Change Workflow in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_change_in_editor.gif?raw=true)
+      [[[images/workflows_explorer/workflow_change_in_editor.gif|Change Workflow in Editor]]](images/workflows_explorer/workflow_change_in_editor.gif)
     </details>
 
   - Change Workflow Attributes
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_change_attributes.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_change_attributes.mp4)
 
-      [![Change Workflow Attributes](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_change_attributes.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_change_attributes.gif?raw=true)
+      [[[images/workflows_explorer/workflow_change_attributes.gif|Change Workflow Attributes]]](images/workflows_explorer/workflow_change_attributes.gif)
     </details>
 
 
@@ -122,18 +122,18 @@
   - Activate and Deactivate Workflow
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_activate_deactivate.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_activate_deactivate.mp4)
 
-      [![Activate and Deactivate Workflow](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_activate_deactivate.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_activate_deactivate.gif?raw=true)
+      [[[images/workflows_explorer/workflow_activate_deactivate.gif|Activate and Deactivate Workflow]]](images/workflows_explorer/workflow_activate_deactivate.gif)
     </details>
 
 
   - Delete Workflow
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_delete.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_delete.mp4)
 
-      [![Delete Workflow](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_delete.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_delete.gif?raw=true)
+      [[[images/workflows_explorer/workflow_delete.gif|Delete Workflow]]](images/workflows_explorer/workflow_delete.gif)
     </details>
 
 
@@ -141,17 +141,17 @@
   - Add Workflow to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_add_into_solution.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_add_into_solution.mp4)
 
-      [![Add Workflow to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_add_into_solution.gif?raw=true)
+      [[[images/workflows_explorer/workflow_add_into_solution.gif|Add Workflow to Solution]]](images/workflows_explorer/workflow_add_into_solution.gif)
     </details>
 
   - Add Workflow to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_add_into_solution_last.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_add_into_solution_last.mp4)
 
-      [![Add Workflow to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_add_into_solution_last.gif?raw=true)
+      [[[images/workflows_explorer/workflow_add_into_solution_last.gif|Add Workflow to last selected Solution]]](images/workflows_explorer/workflow_add_into_solution_last.gif)
     </details>
 
 
@@ -160,25 +160,25 @@
   - Open Solutions with Workflow
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_solution_containing.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_solution_containing.mp4)
 
-      [![Open Solutions with Workflow](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_solution_containing.gif?raw=true)
+      [[[images/workflows_explorer/workflow_solution_containing.gif|Open Solutions with Workflow]]](images/workflows_explorer/workflow_solution_containing.gif)
     </details>
 
   - Open Workflow Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_open_dependent_in_web.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_open_dependent_in_web.mp4)
 
-      [![Open Workflow Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_dependent_in_web.gif?raw=true)
+      [[[images/workflows_explorer/workflow_open_dependent_in_web.gif|Open Workflow Dependencies in Web]]](images/workflows_explorer/workflow_open_dependent_in_web.gif)
     </details>
 
   - Open Workflow Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/workflow_open_dependent_in_window.mp4?raw=true)
+      [Video](files/workflows_explorer/workflow_open_dependent_in_window.mp4)
 
-      [![Open Workflow Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/workflow_open_dependent_in_window.gif?raw=true)
+      [[[images/workflows_explorer/workflow_open_dependent_in_window.gif|Open Workflow Dependencies in Window]]](images/workflows_explorer/workflow_open_dependent_in_window.gif)
     </details>
 
 
@@ -189,17 +189,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/workflows_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/workflows_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/workflows_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/workflows_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/workflows_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/workflows_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -207,17 +207,17 @@
   - Add Entity to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/workflows_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/workflows_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/workflows_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/workflows_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/workflows_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/workflows_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -240,9 +240,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/workflows_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/other_explorers.gif?raw=true)
+      [[[images/workflows_explorer/other_explorers.gif|Open Other Explorers]]](images/workflows_explorer/other_explorers.gif)
     </details>
 
 
@@ -257,7 +257,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/workflows_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/workflows_explorer/organization_comparer.gif?raw=true)
+      [[[images/workflows_explorer/organization_comparer.gif|Open Organization Comparer]]](images/workflows_explorer/organization_comparer.gif)
     </details>
+

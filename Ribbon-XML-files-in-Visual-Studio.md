@@ -3,41 +3,41 @@
   - Open Entity in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_open_entity_in_web.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_open_entity_in_web.mp4)
 
-      [![Open Entity in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_open_entity_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_open_entity_in_web.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_open_entity_in_web.gif|Open Entity in Web]]](images/codexml_ribbon/code_ribbondiff_open_entity_in_web.gif)
     </details>
 
   - Open [[ApplicationRibbon Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_open_application_explorer.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_open_application_explorer.mp4)
 
-      [![Open ApplicationRibbon Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_open_application_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_open_application_explorer.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_open_application_explorer.gif|Open ApplicationRibbon Explorer]]](images/codexml_ribbon/code_ribbondiff_open_application_explorer.gif)
     </details>
 
   - Open [[Entity Metadata Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_open_entity_explorer.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_open_entity_explorer.mp4)
 
-      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_open_entity_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_open_entity_explorer.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_open_entity_explorer.gif|Open Entity Metadata Explorer]]](images/codexml_ribbon/code_ribbondiff_open_entity_explorer.gif)
     </details>
 
   - Showing Difference Local File and RibbonDiff in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_show_difference.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_show_difference.mp4)
 
-      [![Showing Difference Local File and RibbonDiff in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_show_difference.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_show_difference.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_show_difference.gif|Showing Difference Local File and RibbonDiff in CRM]]](images/codexml_ribbon/code_ribbondiff_show_difference.gif)
     </details>
 
   - Showing Difference Local File and RibbonDiff in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_show_difference_other_connection.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_show_difference_other_connection.mp4)
 
-      [![Showing Difference Local File and RibbonDiff in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_show_difference_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_show_difference_other_connection.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_show_difference_other_connection.gif|Showing Difference Local File and RibbonDiff in CRM in Other Connection]]](images/codexml_ribbon/code_ribbondiff_show_difference_other_connection.gif)
     </details>
 
 
@@ -48,17 +48,17 @@
   - Update RibbonDiff in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_update.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_update.mp4)
 
-      [![Update RibbonDiff in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_update.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_update.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_update.gif|Update RibbonDiff in CRM]]](images/codexml_ribbon/code_ribbondiff_update.gif)
     </details>
 
   - Update RibbonDiff in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbondiff_update_other_connection.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbondiff_update_other_connection.mp4)
 
-      [![Update RibbonDiff in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_update_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbondiff_update_other_connection.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbondiff_update_other_connection.gif|Update RibbonDiff in CRM in Other Connection]]](images/codexml_ribbon/code_ribbondiff_update_other_connection.gif)
     </details>
 
 
@@ -69,39 +69,39 @@
   - Open Entity in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbon_open_entity_in_web.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbon_open_entity_in_web.mp4)
 
-      [![Open Entity in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_open_entity_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_open_entity_in_web.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbon_open_entity_in_web.gif|Open Entity in Web]]](images/codexml_ribbon/code_ribbon_open_entity_in_web.gif)
     </details>
 
   - Open [[ApplicationRibbon Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbon_open_application_explorer.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbon_open_application_explorer.mp4)
 
-      [![Open ApplicationRibbon Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_open_application_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_open_application_explorer.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbon_open_application_explorer.gif|Open ApplicationRibbon Explorer]]](images/codexml_ribbon/code_ribbon_open_application_explorer.gif)
     </details>
 
   - Open [[Entity Metadata Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbon_open_entity_explorer.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbon_open_entity_explorer.mp4)
 
-      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_open_entity_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_open_entity_explorer.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbon_open_entity_explorer.gif|Open Entity Metadata Explorer]]](images/codexml_ribbon/code_ribbon_open_entity_explorer.gif)
     </details>
 
   - Showing Difference Local File and Ribbon in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbon_show_difference.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbon_show_difference.mp4)
 
-      [![Showing Difference Local File and Ribbon in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_show_difference.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_show_difference.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbon_show_difference.gif|Showing Difference Local File and Ribbon in CRM]]](images/codexml_ribbon/code_ribbon_show_difference.gif)
     </details>
 
   - Showing Difference Local File and Ribbon in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/video/code_ribbon_show_difference_other_connection.mp4?raw=true)
+      [Video](files/codexml_ribbon/code_ribbon_show_difference_other_connection.mp4)
 
-      [![Showing Difference Local File and Ribbon in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_show_difference_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_ribbon/code_ribbon_show_difference_other_connection.gif?raw=true)
+      [[[images/codexml_ribbon/code_ribbon_show_difference_other_connection.gif|Showing Difference Local File and Ribbon in CRM in Other Connection]]](images/codexml_ribbon/code_ribbon_show_difference_other_connection.gif)
     </details>

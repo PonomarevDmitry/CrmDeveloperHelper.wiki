@@ -1,9 +1,9 @@
   - Open Entity Privileges Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/common.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/common.mp4)
 
-      [![Open Entity Privileges Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/common.gif?raw=true)
+      [[[images/entityprivileges_explorer/common.gif|Open Entity Privileges Explorer from Common]]](images/entityprivileges_explorer/common.gif)
     </details>
 
 # Security Roles Operations
@@ -11,9 +11,9 @@
   - Changing Role and Entity Privileges
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_changing.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_changing.mp4)
 
-      [![Changing Role and Entity Privileges](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_changing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_changing.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_changing.gif|Changing Role and Entity Privileges]]](images/entityprivileges_explorer/role_changing.gif)
     </details>
 
 
@@ -21,58 +21,58 @@
   - Open Role in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_open_in_web.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_open_in_web.mp4)
 
-      [![Open Role in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_in_web.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_open_in_web.gif|Open Role in Web]]](images/entityprivileges_explorer/role_open_in_web.gif)
     </details>
 
   - Open Role List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_open_list_in_web.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_open_list_in_web.mp4)
 
-      [![Open Role List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_list_in_web.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_open_list_in_web.gif|Open Role List in Web]]](images/entityprivileges_explorer/role_open_list_in_web.gif)
     </details>
 
   - Open [[SecurityRoles Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_open_securityroles_explorer.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_open_securityroles_explorer.mp4)
 
-      [![Open SecurityRoles Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_securityroles_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_securityroles_explorer.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_open_securityroles_explorer.gif|Open SecurityRoles Explorer]]](images/entityprivileges_explorer/role_open_securityroles_explorer.gif)
     </details>
 
   - Create Role BackUp
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_create_backup.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_create_backup.mp4)
 
-      [![Create Role BackUp](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_create_backup.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_create_backup.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_create_backup.gif|Create Role BackUp]]](images/entityprivileges_explorer/role_create_backup.gif)
     </details>
 
   - Copy Role Information to Clipboard
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_clipboard.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_clipboard.mp4)
 
-      [![Copy Role Information to Clipboard](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_clipboard.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_clipboard.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_clipboard.gif|Copy Role Information to Clipboard]]](images/entityprivileges_explorer/role_clipboard.gif)
     </details>
 
 
   - Add Role in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_add_into_solution.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_add_into_solution.mp4)
 
-      [![Add Role in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_add_into_solution.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_add_into_solution.gif|Add Role in Solution]]](images/entityprivileges_explorer/role_add_into_solution.gif)
     </details>
 
   - Add Role in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_add_into_solution_last.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_add_into_solution_last.mp4)
 
-      [![Add Role in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_add_into_solution_last.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_add_into_solution_last.gif|Add Role in last selected Solution]]](images/entityprivileges_explorer/role_add_into_solution_last.gif)
     </details>
 
 
@@ -80,25 +80,25 @@
   - Open Solutions with Role
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_solution_containing.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_solution_containing.mp4)
 
-      [![Open Solutions with Role](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_solution_containing.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_solution_containing.gif|Open Solutions with Role]]](images/entityprivileges_explorer/role_solution_containing.gif)
     </details>
 
   - Open Role Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_open_dependent_in_web.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_open_dependent_in_web.mp4)
 
-      [![Open Role Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_dependent_in_web.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_open_dependent_in_web.gif|Open Role Dependencies in Web]]](images/entityprivileges_explorer/role_open_dependent_in_web.gif)
     </details>
 
   - Open Role Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/role_open_dependent_in_window.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/role_open_dependent_in_window.mp4)
 
-      [![Open Role Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/role_open_dependent_in_window.gif?raw=true)
+      [[[images/entityprivileges_explorer/role_open_dependent_in_window.gif|Open Role Dependencies in Window]]](images/entityprivileges_explorer/role_open_dependent_in_window.gif)
     </details>
 
 
@@ -107,17 +107,17 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/entityprivileges_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/entityprivileges_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -125,17 +125,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/entityprivileges_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/entityprivileges_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -143,9 +143,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_publish.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_publish.gif|Publish Entity]]](images/entityprivileges_explorer/entity_publish.gif)
     </details>
 
 
@@ -153,25 +153,25 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_solution_containing.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_solution_containing.gif|Open Solutions with Entity]]](images/entityprivileges_explorer/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/entityprivileges_explorer/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/entityprivileges_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/entityprivileges_explorer/entity_open_dependent_in_window.gif)
     </details>
 
 
@@ -194,9 +194,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/other_explorers.gif?raw=true)
+      [[[images/entityprivileges_explorer/other_explorers.gif|Open Other Explorers]]](images/entityprivileges_explorer/other_explorers.gif)
     </details>
 
 
@@ -211,8 +211,9 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/entityprivileges_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/entityprivileges_explorer/organization_comparer.gif?raw=true)
+      [[[images/entityprivileges_explorer/organization_comparer.gif|Open Organization Comparer]]](images/entityprivileges_explorer/organization_comparer.gif)
     </details>
+
 

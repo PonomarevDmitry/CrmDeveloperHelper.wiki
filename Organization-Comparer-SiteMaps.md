@@ -1,9 +1,9 @@
   - Organization Comparer SiteMap Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/options.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/options.mp4)
 
-      [![Organization Comparer ApplicationRibbons Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/options.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/options.gif|Organization Comparer ApplicationRibbons Options]]](images/organizationcomparer_sitemap/options.gif)
     </details>
 
 
@@ -14,17 +14,17 @@
   - Showing Difference SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/show_difference_sitemapxml.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/show_difference_sitemapxml.mp4)
 
-      [![Showing Difference SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/show_difference_sitemapxml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/show_difference_sitemapxml.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/show_difference_sitemapxml.gif|Showing Difference SiteMap Xml]]](images/organizationcomparer_sitemap/show_difference_sitemapxml.gif)
     </details>
 
   - Showing Difference SiteMap Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/show_difference_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/show_difference_entity_description.mp4)
 
-      [![Showing Difference SiteMap Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/show_difference_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/show_difference_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/show_difference_entity_description.gif|Showing Difference SiteMap Entity Description]]](images/organizationcomparer_sitemap/show_difference_entity_description.gif)
     </details>
 
 
@@ -35,25 +35,25 @@
   - Open SiteMap in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/open_in_web.mp4)
 
-      [![Open SiteMap in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/open_in_web.gif|Open SiteMap in Web]]](images/organizationcomparer_sitemap/open_in_web.gif)
     </details>
 
   - Create SiteMap Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/create_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/create_entity_description.mp4)
 
-      [![Create SiteMap Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/create_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/create_entity_description.gif|Create SiteMap Entity Description]]](images/organizationcomparer_sitemap/create_entity_description.gif)
     </details>
 
   - Export SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/export_sitemapxml.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/export_sitemapxml.mp4)
 
-      [![Export SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/export_sitemapxml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/export_sitemapxml.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/export_sitemapxml.gif|Export SiteMap Xml]]](images/organizationcomparer_sitemap/export_sitemapxml.gif)
     </details>
 
 
@@ -64,9 +64,9 @@
   - Open [[SiteMap Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_sitemap/other_explorers.gif)
     </details>
 
 
@@ -77,7 +77,8 @@
   - Open [[Organization Comparer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_sitemap/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_sitemap/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_sitemap/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_sitemap/organization_comparer.gif)
     </details>
+

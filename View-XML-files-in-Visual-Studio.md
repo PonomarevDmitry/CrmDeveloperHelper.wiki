@@ -3,33 +3,33 @@
   - Open View in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/video/code_open_in_web.mp4?raw=true)
+      [Video](files/codexml_view/code_open_in_web.mp4)
 
-      [![Open View in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_open_in_web.gif?raw=true)
+      [[[images/codexml_view/code_open_in_web.gif|Open View in Web]]](images/codexml_view/code_open_in_web.gif)
     </details>
 
   - Open [[Views Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/video/code_open_view_explorer.mp4?raw=true)
+      [Video](files/codexml_view/code_open_view_explorer.mp4)
 
-      [![Open Views Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_open_view_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_open_view_explorer.gif?raw=true)
+      [[[images/codexml_view/code_open_view_explorer.gif|Open Views Explorer]]](images/codexml_view/code_open_view_explorer.gif)
     </details>
 
   - Showing Difference Local File and View in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/video/code_show_difference.mp4?raw=true)
+      [Video](files/codexml_view/code_show_difference.mp4)
 
-      [![Showing Difference Local File and View in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_show_difference.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_show_difference.gif?raw=true)
+      [[[images/codexml_view/code_show_difference.gif|Showing Difference Local File and View in CRM]]](images/codexml_view/code_show_difference.gif)
     </details>
 
   - Showing Difference Local File and View in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/video/code_show_difference_other_connection.mp4?raw=true)
+      [Video](files/codexml_view/code_show_difference_other_connection.mp4)
 
-      [![Showing Difference Local File and View in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_show_difference_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_show_difference_other_connection.gif?raw=true)
+      [[[images/codexml_view/code_show_difference_other_connection.gif|Showing Difference Local File and View in CRM in Other Connection]]](images/codexml_view/code_show_difference_other_connection.gif)
     </details>
 
 
@@ -40,15 +40,16 @@
   - Update View in CRM
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/video/code_update.mp4?raw=true)
+      [Video](files/codexml_view/code_update.mp4)
 
-      [![Update View in CRM](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_update.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_update.gif?raw=true)
+      [[[images/codexml_view/code_update.gif|Update View in CRM]]](images/codexml_view/code_update.gif)
     </details>
 
   - Update View in CRM in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/video/code_update_other_connection.mp4?raw=true)
+      [Video](files/codexml_view/code_update_other_connection.mp4)
 
-      [![Update View in CRM in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_update_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/codexml_view/code_update_other_connection.gif?raw=true)
+      [[[images/codexml_view/code_update_other_connection.gif|Update View in CRM in Other Connection]]](images/codexml_view/code_update_other_connection.gif)
     </details>
+

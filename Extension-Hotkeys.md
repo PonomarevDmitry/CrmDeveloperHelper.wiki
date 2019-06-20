@@ -5,9 +5,9 @@
 
       [[Fetch Executor]]
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/execute_fetch.mp4?raw=true)
+      [Video](files/hotkeys/execute_fetch.mp4)
 
-      [![Excute Fetch](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/execute_fetch.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/execute_fetch.gif?raw=true)
+      [[[images/hotkeys/execute_fetch.gif|Excute Fetch]]](images/hotkeys/execute_fetch.gif)
     </details>
 
   - Find Entities by Id by Alt+C+F
@@ -15,9 +15,9 @@
 
       [[Find and Edit Commands]]
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/find_entity_by_id.mp4?raw=true)
+      [Video](files/hotkeys/find_entity_by_id.mp4)
 
-      [![Find Entities by Id](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/find_entity_by_id.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/find_entity_by_id.gif?raw=true)
+      [[[images/hotkeys/find_entity_by_id.gif|Find Entities by Id]]](images/hotkeys/find_entity_by_id.gif)
     </details>
 
 
@@ -26,18 +26,18 @@
 
       [[Find and Edit Commands]]
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/edit_entity_by_id.mp4?raw=true)
+      [Video](files/hotkeys/edit_entity_by_id.mp4)
 
-      [![Edit Entities by Id](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/edit_entity_by_id.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/edit_entity_by_id.gif?raw=true)
+      [[[images/hotkeys/edit_entity_by_id.gif|Edit Entities by Id]]](images/hotkeys/edit_entity_by_id.gif)
     </details>
 
 
   - Open [[Entity Metadata Explorer]] by Alt+C+E
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/open_entitymetadata_explorer.mp4?raw=true)
+      [Video](files/hotkeys/open_entitymetadata_explorer.mp4)
 
-      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/open_entitymetadata_explorer.gif?raw=true)
+      [[[images/hotkeys/open_entitymetadata_explorer.gif|Open Entity Metadata Explorer]]](images/hotkeys/open_entitymetadata_explorer.gif)
     </details>
 
   - Publish WebResource in Code Window by Alt+C+P
@@ -45,7 +45,7 @@
 
       [[WebResources in Visual Studio]]
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/video/publish_webresource.mp4?raw=true)
+      [Video](files/hotkeys/publish_webresource.mp4)
 
-      [![Publish WebResource in Code Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/publish_webresource.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/hotkeys/publish_webresource.gif?raw=true)
+      [[[images/hotkeys/publish_webresource.gif|Publish WebResource in Code Window]]](images/hotkeys/publish_webresource.gif)
     </details>

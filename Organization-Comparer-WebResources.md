@@ -1,17 +1,17 @@
   - Organization Comparer WebResource Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/options.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/options.mp4)
 
-      [![Organization Comparer WebResource Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/options.gif?raw=true)
+      [[[images/organizationcomparer_webresource/options.gif|Organization Comparer WebResource Options]]](images/organizationcomparer_webresource/options.gif)
     </details>
 
   - Organization Comparer WebResource Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/filter.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/filter.mp4)
 
-      [![Organization Comparer WebResource Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/filter.gif?raw=true)
+      [[[images/organizationcomparer_webresource/filter.gif|Organization Comparer WebResource Filter]]](images/organizationcomparer_webresource/filter.gif)
     </details>
 
 
@@ -20,33 +20,33 @@
   - Showing Difference WebResource Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/show_difference_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/show_difference_entity_description.mp4)
 
-      [![Showing Difference WebResource Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_webresource/show_difference_entity_description.gif|Showing Difference WebResource Entity Description]]](images/organizationcomparer_webresource/show_difference_entity_description.gif)
     </details>
 
   - Showing Difference WebResource Content
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/show_difference_content.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/show_difference_content.mp4)
 
-      [![Showing Difference WebResource Content](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_content.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_content.gif?raw=true)
+      [[[images/organizationcomparer_webresource/show_difference_content.gif|Showing Difference WebResource Content]]](images/organizationcomparer_webresource/show_difference_content.gif)
     </details>
 
   - Showing Difference WebResource ContentJson
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/show_difference_contentjson.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/show_difference_contentjson.mp4)
 
-      [![Showing Difference WebResource ContentJson](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_contentjson.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_contentjson.gif?raw=true)
+      [[[images/organizationcomparer_webresource/show_difference_contentjson.gif|Showing Difference WebResource ContentJson]]](images/organizationcomparer_webresource/show_difference_contentjson.gif)
     </details>
 
   - Showing Difference WebResource Dependency Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/show_difference_dependencyxml.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/show_difference_dependencyxml.mp4)
 
-      [![Showing Difference WebResource Dependency Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_dependencyxml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/show_difference_dependencyxml.gif?raw=true)
+      [[[images/organizationcomparer_webresource/show_difference_dependencyxml.gif|Showing Difference WebResource Dependency Xml]]](images/organizationcomparer_webresource/show_difference_dependencyxml.gif)
     </details>
 
 
@@ -57,41 +57,41 @@
   - Open WebResource in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/open_in_web.mp4)
 
-      [![Open WebResource in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_webresource/open_in_web.gif|Open WebResource in Web]]](images/organizationcomparer_webresource/open_in_web.gif)
     </details>
 
   - Create WebResource Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/create_entity_description.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/create_entity_description.mp4)
 
-      [![Create WebResource Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/create_entity_description.gif?raw=true)
+      [[[images/organizationcomparer_webresource/create_entity_description.gif|Create WebResource Entity Description]]](images/organizationcomparer_webresource/create_entity_description.gif)
     </details>
 
   - Export WebResource Content
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/export_content.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/export_content.mp4)
 
-      [![Export WebResource Content](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/export_content.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/export_content.gif?raw=true)
+      [[[images/organizationcomparer_webresource/export_content.gif|Export WebResource Content]]](images/organizationcomparer_webresource/export_content.gif)
     </details>
 
   - Export WebResource ContentJson
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/export_contentjson.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/export_contentjson.mp4)
 
-      [![Export WebResource ContentJson](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/export_contentjson.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/export_contentjson.gif?raw=true)
+      [[[images/organizationcomparer_webresource/export_contentjson.gif|Export WebResource ContentJson]]](images/organizationcomparer_webresource/export_contentjson.gif)
     </details>
 
   - Export WebResource Dependency Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/export_dependencyxml.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/export_dependencyxml.mp4)
 
-      [![Export WebResource Dependency Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/export_dependencyxml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/export_dependencyxml.gif?raw=true)
+      [[[images/organizationcomparer_webresource/export_dependencyxml.gif|Export WebResource Dependency Xml]]](images/organizationcomparer_webresource/export_dependencyxml.gif)
     </details>
 
 
@@ -102,9 +102,9 @@
   - Open [[WebResource Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_webresource/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_webresource/other_explorers.gif)
     </details>
 
 
@@ -115,7 +115,8 @@
   - Open [[Organization Comparer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_webresource/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_webresource/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_webresource/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_webresource/organization_comparer.gif)
     </details>
+

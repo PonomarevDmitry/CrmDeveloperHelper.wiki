@@ -4,72 +4,73 @@
   - Register Plugin Assembly
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_register.mp4?raw=true)
+      [Video](files/project/pluginassembly_register.mp4)
 
-      [![Register Plugin Assembly](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_register.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_register.gif?raw=true)
+      [[[images/project/pluginassembly_register.gif|Register Plugin Assembly]]](images/project/pluginassembly_register.gif)
     </details>
 
   - Updating Plugin Assembly
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_update.mp4?raw=true)
+      [Video](files/project/pluginassembly_update.mp4)
 
-      [![Updating Plugin Assembly](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_update.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_update.gif?raw=true)
+      [[[images/project/pluginassembly_update.gif|Updating Plugin Assembly]]](images/project/pluginassembly_update.gif)
     </details>
 
   - Updating Plugin Assembly with missing Plugin Type
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_update_error.mp4?raw=true)
+      [Video](files/project/pluginassembly_update_error.mp4)
 
-      [![Updating Plugin Assembly with missing Plugin Type](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_update_error.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_update_error.gif?raw=true)
+      [[[images/project/pluginassembly_update_error.gif|Updating Plugin Assembly with missing Plugin Type]]](images/project/pluginassembly_update_error.gif)
     </details>
 
   - Comparing Plugin Assembly and Local Dll
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_compare.mp4?raw=true)
+      [Video](files/project/pluginassembly_compare.mp4)
 
-      [![Comparing Plugin Assembly and Local Dll](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_compare.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_compare.gif?raw=true)
+      [[[images/project/pluginassembly_compare.gif|Comparing Plugin Assembly and Local Dll]]](images/project/pluginassembly_compare.gif)
     </details>
 
   - Open [[Plugin Assembly Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_pluginassembly_explorer.mp4?raw=true)
+      [Video](files/project/pluginassembly_pluginassembly_explorer.mp4)
 
-      [![Open Plugin Assembly Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_pluginassembly_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_pluginassembly_explorer.gif?raw=true)
+      [[[images/project/pluginassembly_pluginassembly_explorer.gif|Open Plugin Assembly Explorer]]](images/project/pluginassembly_pluginassembly_explorer.gif)
     </details>
 
   - Open [[Plugin Type Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_plugintype_explorer.mp4?raw=true)
+      [Video](files/project/pluginassembly_plugintype_explorer.mp4)
 
-      [![Open Plugin Type Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_plugintype_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_plugintype_explorer.gif?raw=true)
+      [[[images/project/pluginassembly_plugintype_explorer.gif|Open Plugin Type Explorer]]](images/project/pluginassembly_plugintype_explorer.gif)
     </details>
 
   - Open [[Plugin Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_plugintree.mp4?raw=true)
+      [Video](files/project/pluginassembly_plugintree.mp4)
 
-      [![Open Plugin Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_plugintree.gif?raw=true)
+      [[[images/project/pluginassembly_plugintree.gif|Open Plugin Tree]]](images/project/pluginassembly_plugintree.gif)
     </details>
 
   - Add Plugin Assembly in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_add_into_solution.mp4?raw=true)
+      [Video](files/project/pluginassembly_add_into_solution.mp4)
 
-      [![Add Plugin Assembly in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_add_into_solution.gif?raw=true)
+      [[[images/project/pluginassembly_add_into_solution.gif|Add Plugin Assembly in Solution]]](images/project/pluginassembly_add_into_solution.gif)
     </details>
 
   - Add Plugin Assembly in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/video/pluginassembly_add_into_solution_last.mp4?raw=true)
+      [Video](files/project/pluginassembly_add_into_solution_last.mp4)
 
-      [![Add Plugin Assembly in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/project/pluginassembly_add_into_solution_last.gif?raw=true)
+      [[[images/project/pluginassembly_add_into_solution_last.gif|Add Plugin Assembly in last selected Solution]]](images/project/pluginassembly_add_into_solution_last.gif)
     </details>
+
 

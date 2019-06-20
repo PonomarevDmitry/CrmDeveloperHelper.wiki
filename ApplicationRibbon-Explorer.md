@@ -1,9 +1,9 @@
   - Open Application Ribbon Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/common.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/common.mp4)
 
-      [![Open Application Ribbon Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/common.gif?raw=true)
+      [[[images/applicationribbon_explorer/common.gif|Open Application Ribbon Explorer from Common]]](images/applicationribbon_explorer/common.gif)
     </details>
 
 
@@ -11,9 +11,9 @@
   - Application Ribbon Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/options.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/options.mp4)
 
-      [![Application Ribbon Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/options.gif?raw=true)
+      [[[images/applicationribbon_explorer/options.gif|Application Ribbon Explorer Options]]](images/applicationribbon_explorer/options.gif)
     </details>
 
 
@@ -21,17 +21,17 @@
   - Add Application Ribbon to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/add_into_solution.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/add_into_solution.mp4)
 
-      [![Add Application Ribbon to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/add_into_solution.gif?raw=true)
+      [[[images/applicationribbon_explorer/add_into_solution.gif|Add Application Ribbon to Solution]]](images/applicationribbon_explorer/add_into_solution.gif)
     </details>
 
   - Add Application Ribbon to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/add_into_solution_last.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/add_into_solution_last.mp4)
 
-      [![Add Application Ribbon to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/add_into_solution_last.gif?raw=true)
+      [[[images/applicationribbon_explorer/add_into_solution_last.gif|Add Application Ribbon to last selected Solution]]](images/applicationribbon_explorer/add_into_solution_last.gif)
     </details>
 
 
@@ -39,25 +39,25 @@
   - Export Application Ribbon Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/ribbon.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/ribbon.mp4)
 
-      [![Export Application Ribbon Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/ribbon.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/ribbon.gif?raw=true)
+      [[[images/applicationribbon_explorer/ribbon.gif|Export Application Ribbon Xml]]](images/applicationribbon_explorer/ribbon.gif)
     </details>
 
   - Export Application RibbonDiff Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/ribbondiff.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/ribbondiff.mp4)
 
-      [![Export Application RibbonDiff Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/ribbondiff.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/ribbondiff.gif?raw=true)
+      [[[images/applicationribbon_explorer/ribbondiff.gif|Export Application RibbonDiff Xml]]](images/applicationribbon_explorer/ribbondiff.gif)
     </details>
 
   - Export Application Ribbon Zip
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/ribbonzip.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/ribbonzip.mp4)
 
-      [![Export Application Ribbon Zip](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/ribbonzip.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/ribbonzip.gif?raw=true)
+      [[[images/applicationribbon_explorer/ribbonzip.gif|Export Application Ribbon Zip]]](images/applicationribbon_explorer/ribbonzip.gif)
     </details>
 
   - Update Application RibbonDiff Xml
@@ -67,9 +67,9 @@
   - Publish Application Ribbon
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/publish.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/publish.mp4)
 
-      [![Publish Application Ribbon](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/publish.gif?raw=true)
+      [[[images/applicationribbon_explorer/publish.gif|Publish Application Ribbon]]](images/applicationribbon_explorer/publish.gif)
     </details>
 
 
@@ -77,25 +77,25 @@
   - Open Solutions with Application Ribbon
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/solution_containing.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/solution_containing.mp4)
 
-      [![Open Solutions with Application Ribbon](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/solution_containing.gif?raw=true)
+      [[[images/applicationribbon_explorer/solution_containing.gif|Open Solutions with Application Ribbon]]](images/applicationribbon_explorer/solution_containing.gif)
     </details>
 
   - Open Application Ribbon Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/open_dependent_in_web.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/open_dependent_in_web.mp4)
 
-      [![Open Application Ribbon Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/open_dependent_in_web.gif?raw=true)
+      [[[images/applicationribbon_explorer/open_dependent_in_web.gif|Open Application Ribbon Dependencies in Web]]](images/applicationribbon_explorer/open_dependent_in_web.gif)
     </details>
 
   - Open Application Ribbon Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/open_dependent_in_window.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/open_dependent_in_window.mp4)
 
-      [![Open Application Ribbon Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/open_dependent_in_window.gif?raw=true)
+      [[[images/applicationribbon_explorer/open_dependent_in_window.gif|Open Application Ribbon Dependencies in Window]]](images/applicationribbon_explorer/open_dependent_in_window.gif)
     </details>
 
 
@@ -118,9 +118,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/other_explorers.gif?raw=true)
+      [[[images/applicationribbon_explorer/other_explorers.gif|Open Other Explorers]]](images/applicationribbon_explorer/other_explorers.gif)
     </details>
 
 
@@ -135,7 +135,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/applicationribbon_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/applicationribbon_explorer/organization_comparer.gif?raw=true)
+      [[[images/applicationribbon_explorer/organization_comparer.gif|Open Organization Comparer]]](images/applicationribbon_explorer/organization_comparer.gif)
     </details>
+

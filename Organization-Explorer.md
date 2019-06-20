@@ -1,9 +1,9 @@
   - Open Organization Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/common.mp4?raw=true)
+      [Video](files/organization_explorer/common.mp4)
 
-      [![Open Organization Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/common.gif?raw=true)
+      [[[images/organization_explorer/common.gif|Open Organization Explorer from Common]]](images/organization_explorer/common.gif)
     </details>
 
 
@@ -11,9 +11,9 @@
   - Organization Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/options.mp4?raw=true)
+      [Video](files/organization_explorer/options.mp4)
 
-      [![Organization Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/options.gif?raw=true)
+      [[[images/organization_explorer/options.gif|Organization Explorer Options]]](images/organization_explorer/options.gif)
     </details>
 
 
@@ -21,119 +21,120 @@
   - Create Organization Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/create_entity_description.mp4?raw=true)
+      [Video](files/organization_explorer/create_entity_description.mp4)
 
-      [![Create Organization Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/create_entity_description.gif?raw=true)
+      [[[images/organization_explorer/create_entity_description.gif|Create Organization Entity Description]]](images/organization_explorer/create_entity_description.gif)
     </details>
 
   - Export Default Email Settings
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_default_email_settings.mp4?raw=true)
+      [Video](files/organization_explorer/export_default_email_settings.mp4)
 
-      [![Export Default Email Settings](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_default_email_settings.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_default_email_settings.gif?raw=true)
+      [[[images/organization_explorer/export_default_email_settings.gif|Export Default Email Settings]]](images/organization_explorer/export_default_email_settings.gif)
     </details>
 
   - Export External Party Correlation Keys
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_external_party_correlation_keys.mp4?raw=true)
+      [Video](files/organization_explorer/export_external_party_correlation_keys.mp4)
 
-      [![Export External Party Correlation Keys](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_external_party_correlation_keys.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_external_party_correlation_keys.gif?raw=true)
+      [[[images/organization_explorer/export_external_party_correlation_keys.gif|Export External Party Correlation Keys]]](images/organization_explorer/export_external_party_correlation_keys.gif)
     </details>
 
   - Export External Party Entity Settings
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_external_party_entity_settings.mp4?raw=true)
+      [Video](files/organization_explorer/export_external_party_entity_settings.mp4)
 
-      [![Export External Party Entity Settings](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_external_party_entity_settings.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_external_party_entity_settings.gif?raw=true)
+      [[[images/organization_explorer/export_external_party_entity_settings.gif|Export External Party Entity Settings]]](images/organization_explorer/export_external_party_entity_settings.gif)
     </details>
 
   - Export Feature Set
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_feature_set.mp4?raw=true)
+      [Video](files/organization_explorer/export_feature_set.mp4)
 
-      [![Export Feature Set](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_feature_set.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_feature_set.gif?raw=true)
+      [[[images/organization_explorer/export_feature_set.gif|Export Feature Set]]](images/organization_explorer/export_feature_set.gif)
     </details>
 
   - Export KM Settings
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_km_settings.mp4?raw=true)
+      [Video](files/organization_explorer/export_km_settings.mp4)
 
-      [![Export KM Settings](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_km_settings.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_km_settings.gif?raw=true)
+      [[[images/organization_explorer/export_km_settings.gif|Export KM Settings]]](images/organization_explorer/export_km_settings.gif)
     </details>
 
   - Export Reference SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_reference_sitemap_xml.mp4?raw=true)
+      [Video](files/organization_explorer/export_reference_sitemap_xml.mp4)
 
-      [![Export Reference SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_reference_sitemap_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_reference_sitemap_xml.gif?raw=true)
+      [[[images/organization_explorer/export_reference_sitemap_xml.gif|Export Reference SiteMap Xml]]](images/organization_explorer/export_reference_sitemap_xml.gif)
     </details>
 
   - Export SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_sitemap_xml.mp4?raw=true)
+      [Video](files/organization_explorer/export_sitemap_xml.mp4)
 
-      [![Export SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_sitemap_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_sitemap_xml.gif?raw=true)
+      [[[images/organization_explorer/export_sitemap_xml.gif|Export SiteMap Xml]]](images/organization_explorer/export_sitemap_xml.gif)
     </details>
 
   - Export Default ThemeData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_default_themedata.mp4?raw=true)
+      [Video](files/organization_explorer/export_default_themedata.mp4)
 
-      [![Export Default ThemeData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_default_themedata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_default_themedata.gif?raw=true)
+      [[[images/organization_explorer/export_default_themedata.gif|Export Default ThemeData]]](images/organization_explorer/export_default_themedata.gif)
     </details>
 
   - Export High Contrast Theme Data
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_high_contrast_theme_data.mp4?raw=true)
+      [Video](files/organization_explorer/export_high_contrast_theme_data.mp4)
 
-      [![Export High Contrast Theme Data](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_high_contrast_theme_data.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_high_contrast_theme_data.gif?raw=true)
+      [[[images/organization_explorer/export_high_contrast_theme_data.gif|Export High Contrast Theme Data]]](images/organization_explorer/export_high_contrast_theme_data.gif)
     </details>
 
   - Export Sla Pause States
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/export_sla_pause_states.mp4?raw=true)
+      [Video](files/organization_explorer/export_sla_pause_states.mp4)
 
-      [![Export Sla Pause States](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_sla_pause_states.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/export_sla_pause_states.gif?raw=true)
+      [[[images/organization_explorer/export_sla_pause_states.gif|Export Sla Pause States]]](images/organization_explorer/export_sla_pause_states.gif)
     </details>
 
   - Change Organization in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/change_in_editor.mp4?raw=true)
+      [Video](files/organization_explorer/change_in_editor.mp4)
 
-      [![Change Organization in Editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/change_in_editor.gif?raw=true)
+      [[[images/organization_explorer/change_in_editor.gif|Change Organization in Editor]]](images/organization_explorer/change_in_editor.gif)
     </details>
 
   - Change Organization Attribute
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/change_attribute.mp4?raw=true)
+      [Video](files/organization_explorer/change_attribute.mp4)
 
-      [![Change Organization Attribute](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/change_attribute.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/change_attribute.gif?raw=true)
+      [[[images/organization_explorer/change_attribute.gif|Change Organization Attribute]]](images/organization_explorer/change_attribute.gif)
     </details>
 
   - Show Difference SiteMap Xml And Reference SiteMap Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/show_difference_sitemap_and_reference_sitemap.mp4?raw=true)
+      [Video](files/organization_explorer/show_difference_sitemap_and_reference_sitemap.mp4)
 
-      [![Show Difference SiteMap Xml And Reference SiteMap Xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/show_difference_sitemap_and_reference_sitemap.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/show_difference_sitemap_and_reference_sitemap.gif?raw=true)
+      [[[images/organization_explorer/show_difference_sitemap_and_reference_sitemap.gif|Show Difference SiteMap Xml And Reference SiteMap Xml]]](images/organization_explorer/show_difference_sitemap_and_reference_sitemap.gif)
     </details>
 
   - Show Difference Default ThemeData And High Contrast ThemeData
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/video/show_difference_default_and_high_contrast_themedata.mp4?raw=true)
+      [Video](files/organization_explorer/show_difference_default_and_high_contrast_themedata.mp4)
 
-      [![Show Difference Default ThemeData And High Contrast ThemeData](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/show_difference_default_and_high_contrast_themedata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organization_explorer/show_difference_default_and_high_contrast_themedata.gif?raw=true)
+      [[[images/organization_explorer/show_difference_default_and_high_contrast_themedata.gif|Show Difference Default ThemeData And High Contrast ThemeData]]](images/organization_explorer/show_difference_default_and_high_contrast_themedata.gif)
     </details>
+

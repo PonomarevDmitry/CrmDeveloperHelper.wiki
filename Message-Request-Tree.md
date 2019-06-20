@@ -1,51 +1,51 @@
   - Open Message Request Tree from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/common.mp4?raw=true)
+      [Video](files/messagerequest_tree/common.mp4)
 
-      [![Open Message Request Tree from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/common.gif?raw=true)
+      [[[images/messagerequest_tree/common.gif|Open Message Request Tree from Common]]](images/messagerequest_tree/common.gif)
     </details>
 
   - Message Request Tree Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/filter.mp4?raw=true)
+      [Video](files/messagerequest_tree/filter.mp4)
 
-      [![Message Request Tree Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/filter.gif?raw=true)
+      [[[images/messagerequest_tree/filter.gif|Message Request Tree Filter]]](images/messagerequest_tree/filter.gif)
     </details>
 
   - Message Request Tree Group View
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/view_group.mp4?raw=true)
+      [Video](files/messagerequest_tree/view_group.mp4)
 
-      [![Message Request Tree Group View](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/view_group.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/view_group.gif?raw=true)
+      [[[images/messagerequest_tree/view_group.gif|Message Request Tree Group View]]](images/messagerequest_tree/view_group.gif)
     </details>
 
 
   - Message Request Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/options.mp4?raw=true)
+      [Video](files/messagerequest_tree/options.mp4)
 
-      [![Message Request Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/options.gif?raw=true)
+      [[[images/messagerequest_tree/options.gif|Message Request Options]]](images/messagerequest_tree/options.gif)
     </details>
 
 
   - Open [[Plugin Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/open_plugintree.mp4?raw=true)
+      [Video](files/messagerequest_tree/open_plugintree.mp4)
 
-      [![Open Plugin Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/open_plugintree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/open_plugintree.gif?raw=true)
+      [[[images/messagerequest_tree/open_plugintree.gif|Open Plugin Tree]]](images/messagerequest_tree/open_plugintree.gif)
     </details>
 
   - Open [[Message Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/open_message_tree.mp4?raw=true)
+      [Video](files/messagerequest_tree/open_message_tree.mp4)
 
-      [![Open Message Tree](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/open_message_tree.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/open_message_tree.gif?raw=true)
+      [[[images/messagerequest_tree/open_message_tree.gif|Open Message Tree]]](images/messagerequest_tree/open_message_tree.gif)
     </details>
 
 
@@ -57,33 +57,33 @@
   - Create Message Request Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/sdkmessagerequest_create_entity_description.mp4?raw=true)
+      [Video](files/messagerequest_tree/sdkmessagerequest_create_entity_description.mp4)
 
-      [![Create Message Request Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_entity_description.gif?raw=true)
+      [[[images/messagerequest_tree/sdkmessagerequest_create_entity_description.gif|Create Message Request Entity Description]]](images/messagerequest_tree/sdkmessagerequest_create_entity_description.gif)
     </details>
 
   - Create Message Response Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/sdkmessageresponse_create_entity_description.mp4?raw=true)
+      [Video](files/messagerequest_tree/sdkmessageresponse_create_entity_description.mp4)
 
-      [![Create Message Response Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessageresponse_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessageresponse_create_entity_description.gif?raw=true)
+      [[[images/messagerequest_tree/sdkmessageresponse_create_entity_description.gif|Create Message Response Entity Description]]](images/messagerequest_tree/sdkmessageresponse_create_entity_description.gif)
     </details>
 
   - Create Message Request Proxy Class 
     <details>
 
-      [TestMain.gbc_TestAction.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.gbc_TestAction.cs)  
+      [TestMain.gbc_TestAction.cs](images/messagerequest_tree/TestMain.gbc_TestAction.cs)  
 
-	  [TestMain.RetrieveMembersBulkOperation.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.RetrieveMembersBulkOperation.cs)  
+	  [TestMain.RetrieveMembersBulkOperation.cs](images/messagerequest_tree/TestMain.RetrieveMembersBulkOperation.cs)  
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/sdkmessagerequest_create_proxy_class.mp4?raw=true)
+      [Video](files/messagerequest_tree/sdkmessagerequest_create_proxy_class.mp4)
 
-      [![Create Message Request Proxy Class](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class.gif?raw=true)
+      [[[images/messagerequest_tree/sdkmessagerequest_create_proxy_class.gif|Create Message Request Proxy Class]]](images/messagerequest_tree/sdkmessagerequest_create_proxy_class.gif)
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/sdkmessagerequest_create_proxy_class2.mp4?raw=true)
+      [Video](files/messagerequest_tree/sdkmessagerequest_create_proxy_class2.mp4)
 
-      [![Create Message Request Proxy Class](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class2.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/sdkmessagerequest_create_proxy_class2.gif?raw=true)
+      [[[images/messagerequest_tree/sdkmessagerequest_create_proxy_class2.gif|Create Message Request Proxy Class]]](images/messagerequest_tree/sdkmessagerequest_create_proxy_class2.gif)
     </details>
 
   - Message Request Pair
@@ -128,19 +128,19 @@
   - Create Message Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_create_entity_description.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_create_entity_description.mp4)
 
-      [![Create Message Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_create_entity_description.gif?raw=true)
+      [[[images/messagerequest_tree/message_create_entity_description.gif|Create Message Entity Description]]](images/messagerequest_tree/message_create_entity_description.gif)
     </details>
 
   - Create Message Proxy Classes 
     <details>
 
-      [TestMain.LogSuccess.cs](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/TestMain.LogSuccess.cs)  
+      [TestMain.LogSuccess.cs](images/messagerequest_tree/TestMain.LogSuccess.cs)  
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_create_proxy_class.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_create_proxy_class.mp4)
   
-      [![Create Message Proxy Classes](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_create_proxy_class.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_create_proxy_class.gif?raw=true)
+      [[[images/messagerequest_tree/message_create_proxy_class.gif|Create Message Proxy Classes]]](images/messagerequest_tree/message_create_proxy_class.gif)
     </details>
 
 
@@ -148,17 +148,17 @@
   - Add Message in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_add_into_solution.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_add_into_solution.mp4)
 
-      [![Add Message in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_add_into_solution.gif?raw=true)
+      [[[images/messagerequest_tree/message_add_into_solution.gif|Add Message in Solution]]](images/messagerequest_tree/message_add_into_solution.gif)
     </details>
 
   - Add Message in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_add_into_solution_last.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_add_into_solution_last.mp4)
 
-      [![Add Message in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_add_into_solution_last.gif?raw=true)
+      [[[images/messagerequest_tree/message_add_into_solution_last.gif|Add Message in last selected Solution]]](images/messagerequest_tree/message_add_into_solution_last.gif)
     </details>
 
 
@@ -166,25 +166,25 @@
   - Open Solutions with Message
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_solution_containing.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_solution_containing.mp4)
 
-      [![Open Solutions with Message](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_solution_containing.gif?raw=true)
+      [[[images/messagerequest_tree/message_solution_containing.gif|Open Solutions with Message]]](images/messagerequest_tree/message_solution_containing.gif)
     </details>
 
   - Open Message Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_open_dependent_in_web.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_open_dependent_in_web.mp4)
 
-      [![Open Message Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_open_dependent_in_web.gif?raw=true)
+      [[[images/messagerequest_tree/message_open_dependent_in_web.gif|Open Message Dependencies in Web]]](images/messagerequest_tree/message_open_dependent_in_web.gif)
     </details>
 
   - Open Message Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/message_open_dependent_in_window.mp4?raw=true)
+      [Video](files/messagerequest_tree/message_open_dependent_in_window.mp4)
 
-      [![Open Message Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/message_open_dependent_in_window.gif?raw=true)
+      [[[images/messagerequest_tree/message_open_dependent_in_window.gif|Open Message Dependencies in Window]]](images/messagerequest_tree/message_open_dependent_in_window.gif)
     </details>
 
 
@@ -194,9 +194,9 @@
   - Entity Operations
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_operations.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_operations.mp4)
 
-      [![Entity Operations](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_operations.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_operations.gif?raw=true)
+      [[[images/messagerequest_tree/entity_operations.gif|Entity Operations]]](images/messagerequest_tree/entity_operations.gif)
     </details>
 
 
@@ -204,25 +204,25 @@
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_in_web.gif?raw=true)
+      [[[images/messagerequest_tree/entity_open_in_web.gif|Open Entity Customization in Web]]](images/messagerequest_tree/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_list_in_web.gif?raw=true)
+      [[[images/messagerequest_tree/entity_open_list_in_web.gif|Open Entity List in Web]]](images/messagerequest_tree/entity_open_list_in_web.gif)
     </details>
 
   - Open [[Entity Metadata Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_open_entity_explorer.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_open_entity_explorer.mp4)
 
-      [![Open Entity Metadata Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_entity_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_entity_explorer.gif?raw=true)
+      [[[images/messagerequest_tree/entity_open_entity_explorer.gif|Open Entity Metadata Explorer]]](images/messagerequest_tree/entity_open_entity_explorer.gif)
     </details>
 
 
@@ -230,17 +230,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_add_into_solution.gif?raw=true)
+      [[[images/messagerequest_tree/entity_add_into_solution.gif|Add Entity in Solution]]](images/messagerequest_tree/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_add_into_solution_last.gif?raw=true)
+      [[[images/messagerequest_tree/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/messagerequest_tree/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -248,9 +248,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_publish.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_publish.gif?raw=true)
+      [[[images/messagerequest_tree/entity_publish.gif|Publish Entity]]](images/messagerequest_tree/entity_publish.gif)
     </details>
 
 
@@ -258,23 +258,24 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_solution_containing.gif?raw=true)
+      [[[images/messagerequest_tree/entity_solution_containing.gif|Open Solutions with Entity]]](images/messagerequest_tree/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/messagerequest_tree/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/messagerequest_tree/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/messagerequest_tree/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/messagerequest_tree/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/messagerequest_tree/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/messagerequest_tree/entity_open_dependent_in_window.gif)
     </details>
+

@@ -1,25 +1,25 @@
   - Organization Comparer GlobalOptionSets Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/filter.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/filter.mp4)
 
-      [![Organization Comparer GlobalOptionSets Filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/filter.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/filter.gif|Organization Comparer GlobalOptionSets Filter]]](images/organizationcomparer_globaloptionset/filter.gif)
     </details>
 
   - File Generation Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/options.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/options.mp4)
 
-      [![File Generation Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/options.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/options.gif|File Generation Options]]](images/organizationcomparer_globaloptionset/options.gif)
     </details>
 
   - File Generation Namespaces
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/namespaces.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/namespaces.mp4)
 
-      [![File Generation Namespaces](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/namespaces.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/namespaces.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/namespaces.gif|File Generation Namespaces]]](images/organizationcomparer_globaloptionset/namespaces.gif)
     </details>
 
 
@@ -30,17 +30,17 @@
   - Showing Difference C# Files with Global OptionSet
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/show_difference_schema_file.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/show_difference_schema_file.mp4)
 
-      [![Showing Difference C# Files with Global OptionSet](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_schema_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_schema_file.gif?raw=true)
+      [![Showing Difference C# Files with Global OptionSet](images/organizationcomparer_globaloptionset/show_difference_schema_file.gif)](images/organizationcomparer_globaloptionset/show_difference_schema_file.gif)
     </details>
 
   - Showing Difference JavaScript Files with Global OptionSet
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/show_difference_javascript.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/show_difference_javascript.mp4)
 
-      [![Showing Difference JavaScript Files with Global OptionSet](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_javascript.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_javascript.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/show_difference_javascript.gif|Showing Difference JavaScript Files with Global OptionSet]]](images/organizationcomparer_globaloptionset/show_difference_javascript.gif)
     </details>
 
 
@@ -49,17 +49,17 @@
   - Showing Difference C# Files with All Global OptionSets
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/show_difference_schema_file_all.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/show_difference_schema_file_all.mp4)
 
-      [![Showing Difference C# Files with All Global OptionSets](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_schema_file_all.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_schema_file_all.gif?raw=true)
+      [![Showing Difference C# Files with All Global OptionSets](images/organizationcomparer_globaloptionset/show_difference_schema_file_all.gif)](images/organizationcomparer_globaloptionset/show_difference_schema_file_all.gif)
     </details>
 
   - Showing Difference JavaScript Files with All Global OptionSets
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/show_difference_javascript_all.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/show_difference_javascript_all.mp4)
 
-      [![Showing Difference JavaScript Files with All Global OptionSets](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_javascript_all.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/show_difference_javascript_all.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/show_difference_javascript_all.gif|Showing Difference JavaScript Files with All Global OptionSets]]](images/organizationcomparer_globaloptionset/show_difference_javascript_all.gif)
     </details>
 
 
@@ -70,41 +70,41 @@
   - Open Global OptionSet Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/globaloptionset_open_in_web.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/globaloptionset_open_in_web.mp4)
 
-      [![Open Global OptionSet Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/globaloptionset_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/globaloptionset_open_in_web.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/globaloptionset_open_in_web.gif|Open Global OptionSet Customization in Web]]](images/organizationcomparer_globaloptionset/globaloptionset_open_in_web.gif)
     </details>
 
   - Create C# File with Global OptionSet
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/generate_schema_file.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/generate_schema_file.mp4)
 
-      [![Create C# File with Global OptionSet](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_schema_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_schema_file.gif?raw=true)
+      [![Create C# File with Global OptionSet](images/organizationcomparer_globaloptionset/generate_schema_file.gif)](images/organizationcomparer_globaloptionset/generate_schema_file.gif)
     </details>
 
   - Create JavaScript File with Global OptionSet
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/generate_javascript.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/generate_javascript.mp4)
 
-      [![Create JavaScript File with Global OptionSet](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_javascript.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_javascript.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/generate_javascript.gif|Create JavaScript File with Global OptionSet]]](images/organizationcomparer_globaloptionset/generate_javascript.gif)
     </details>
 
   - Create C# File with All Global OptionSets
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/generate_schema_file_all.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/generate_schema_file_all.mp4)
 
-      [![Create C# File with All Global OptionSets](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_schema_file_all.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_schema_file_all.gif?raw=true)
+      [![Create C# File with All Global OptionSets](images/organizationcomparer_globaloptionset/generate_schema_file_all.gif)](images/organizationcomparer_globaloptionset/generate_schema_file_all.gif)
     </details>
 
   - Create JavaScript File with All Global OptionSets
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/generate_javascript_all.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/generate_javascript_all.mp4)
 
-      [![Create JavaScript File with All Global OptionSets](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_javascript_all.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/generate_javascript_all.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/generate_javascript_all.gif|Create JavaScript File with All Global OptionSets]]](images/organizationcomparer_globaloptionset/generate_javascript_all.gif)
     </details>
 
 
@@ -130,9 +130,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/other_explorers.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/other_explorers.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/other_explorers.gif|Open Other Explorers]]](images/organizationcomparer_globaloptionset/other_explorers.gif)
     </details>
 
 
@@ -150,7 +150,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/video/organization_comparer.mp4?raw=true)
+      [Video](files/organizationcomparer_globaloptionset/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/organizationcomparer_globaloptionset/organization_comparer.gif?raw=true)
+      [[[images/organizationcomparer_globaloptionset/organization_comparer.gif|Open Organization Comparer]]](images/organizationcomparer_globaloptionset/organization_comparer.gif)
     </details>
+

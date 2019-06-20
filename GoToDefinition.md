@@ -3,25 +3,25 @@
   - Export Entity Ribbon
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/export_ribbon.mp4?raw=true)
+      [Video](files/gotodefinition/export_ribbon.mp4)
 
-      [![Export Entity Ribbon](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/export_ribbon.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/export_ribbon.gif?raw=true)
+      [[[images/gotodefinition/export_ribbon.gif|Export Entity Ribbon]]](images/gotodefinition/export_ribbon.gif)
     </details>
 
   - Go to Command Definition
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/ribbon_commanddefinition.mp4?raw=true)
+      [Video](files/gotodefinition/ribbon_commanddefinition.mp4)
 
-      [![Go to Command Definition](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbon_commanddefinition.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbon_commanddefinition.gif?raw=true)
+      [[[images/gotodefinition/ribbon_commanddefinition.gif|Go to Command Definition]]](images/gotodefinition/ribbon_commanddefinition.gif)
     </details>
 
   - Go to Rule Definition
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/ribbon_rules.mp4?raw=true)
+      [Video](files/gotodefinition/ribbon_rules.mp4)
 
-      [![Go to Rule Definition](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbon_rules.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbon_rules.gif?raw=true)
+      [[[images/gotodefinition/ribbon_rules.gif|Go to Rule Definition]]](images/gotodefinition/ribbon_rules.gif)
     </details>
 
 # RibbonDiffXml
@@ -29,31 +29,32 @@
   - Export Entity RibbonDiffXml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/export_ribbondiff.mp4?raw=true)
+      [Video](files/gotodefinition/export_ribbondiff.mp4)
 
-      [![Export Entity RibbonDiffXml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/export_ribbondiff.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/export_ribbondiff.gif?raw=true)
+      [[[images/gotodefinition/export_ribbondiff.gif|Export Entity RibbonDiffXml]]](images/gotodefinition/export_ribbondiff.gif)
     </details>
 
   - Go to Command Definition
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/ribbondiff_commanddefinition.mp4?raw=true)
+      [Video](files/gotodefinition/ribbondiff_commanddefinition.mp4)
 
-      [![Go to Command Definition](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbondiff_commanddefinition.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbondiff_commanddefinition.gif?raw=true)
+      [[[images/gotodefinition/ribbondiff_commanddefinition.gif|Go to Command Definition]]](images/gotodefinition/ribbondiff_commanddefinition.gif)
     </details>
 
   - Go to Rule Definition
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/ribbondiff_rules.mp4?raw=true)
+      [Video](files/gotodefinition/ribbondiff_rules.mp4)
 
-      [![Go to Rule Definition](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbondiff_rules.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbondiff_rules.gif?raw=true)
+      [[[images/gotodefinition/ribbondiff_rules.gif|Go to Rule Definition]]](images/gotodefinition/ribbondiff_rules.gif)
     </details>
 
   - Go to Local Label Definition
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/video/ribbondiff_local_labels.mp4?raw=true)
+      [Video](files/gotodefinition/ribbondiff_local_labels.mp4)
 
-      [![Go to Local Label Definition](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbondiff_local_labels.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/gotodefinition/ribbondiff_local_labels.gif?raw=true)
+      [[[images/gotodefinition/ribbondiff_local_labels.gif|Go to Local Label Definition]]](images/gotodefinition/ribbondiff_local_labels.gif)
     </details>
+

@@ -1,9 +1,9 @@
   - Ouput Window Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_output_window.mp4?raw=true)
+      [Video](files/output_window/connection_output_window.mp4)
 
-      [![Ouput Window Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_output_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_output_window.gif?raw=true)
+      [[[images/output_window/connection_output_window.gif|Ouput Window Connection]]](images/output_window/connection_output_window.gif)
     </details>
 
 # Connection to CRM
@@ -11,25 +11,25 @@
   - Test Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_test.mp4?raw=true)
+      [Video](files/output_window/connection_test.mp4)
 
-      [![Test Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_test.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_test.gif?raw=true)
+      [[[images/output_window/connection_test.gif|Test Connection]]](images/output_window/connection_test.gif)
     </details>
 
   - Select Connection as Current
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_select_as_current.mp4?raw=true)
+      [Video](files/output_window/connection_select_as_current.mp4)
 
-      [![Select Connection as Current](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_select_as_current.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_select_as_current.gif?raw=true)
+      [[[images/output_window/connection_select_as_current.gif|Select Connection as Current]]](images/output_window/connection_select_as_current.gif)
     </details>
 
   - Publish All in Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_publish_all.mp4?raw=true)
+      [Video](files/output_window/connection_operations_publish_all.mp4)
 
-      [![Publish All in Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_publish_all.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_publish_all.gif?raw=true)
+      [[[images/output_window/connection_operations_publish_all.gif|Publish All in Connection]]](images/output_window/connection_operations_publish_all.gif)
     </details>
 
 
@@ -38,25 +38,25 @@
   - [[Checks]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_checks.mp4?raw=true)
+      [Video](files/output_window/connection_operations_checks.mp4)
 
-      [![Checks](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_checks.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_checks.gif?raw=true)
+      [[[images/output_window/connection_operations_checks.gif|Checks]]](images/output_window/connection_operations_checks.gif)
     </details>
 
   - [[Find and Edit Commands]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_finds.mp4?raw=true)
+      [Video](files/output_window/connection_operations_finds.mp4)
 
-      [![Find and Edit Commands](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_finds.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_finds.gif?raw=true)
+      [[[images/output_window/connection_operations_finds.gif|Find and Edit Commands]]](images/output_window/connection_operations_finds.gif)
     </details>
 
   - PluginConfiguration
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_pluginconfiguration.mp4?raw=true)
+      [Video](files/output_window/connection_operations_pluginconfiguration.mp4)
 
-      [![PluginConfiguration](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_pluginconfiguration.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_pluginconfiguration.gif?raw=true)
+      [[[images/output_window/connection_operations_pluginconfiguration.gif|PluginConfiguration]]](images/output_window/connection_operations_pluginconfiguration.gif)
     </details>
 
   - Open [[Entity Metadata Explorer]]
@@ -67,9 +67,9 @@
   - Open [[Entity Privileges Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_entitymetadata.mp4?raw=true)
+      [Video](files/output_window/connection_operations_entitymetadata.mp4)
 
-      [![Entity Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_entitymetadata.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_entitymetadata.gif?raw=true)
+      [[[images/output_window/connection_operations_entitymetadata.gif|Entity Explorers]]](images/output_window/connection_operations_entitymetadata.gif)
     </details>
 
   - Open [[Plugin Assembly Explorer]]
@@ -79,9 +79,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_plugin_information.mp4?raw=true)
+      [Video](files/output_window/connection_operations_plugin_information.mp4)
 
-      [![Plugin Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_plugin_information.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_plugin_information.gif?raw=true)
+      [[[images/output_window/connection_operations_plugin_information.gif|Plugin Explorers]]](images/output_window/connection_operations_plugin_information.gif)
     </details>
 
   - Open [[Entity Privileges Explorer]]
@@ -90,9 +90,9 @@
   - Open [[Teams Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_security.mp4?raw=true)
+      [Video](files/output_window/connection_operations_security.mp4)
 
-      [![Security Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_security.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_security.gif?raw=true)
+      [[[images/output_window/connection_operations_security.gif|Security Explorers]]](images/output_window/connection_operations_security.gif)
     </details>
 
   - Open [[ApplicationRibbon Explorer]]
@@ -103,56 +103,57 @@
   - Open [[Workflows Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_explorers.mp4?raw=true)
+      [Video](files/output_window/connection_operations_explorers.mp4)
 
-      [![Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_explorers.gif?raw=true)
+      [[[images/output_window/connection_operations_explorers.gif|Other Explorers]]](images/output_window/connection_operations_explorers.gif)
     </details>
 
   - Open [[Solutions Explorer]]
   - Open [[ImportJobs Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_solutions.mp4?raw=true)
+      [Video](files/output_window/connection_operations_solutions.mp4)
 
-      [![connection_operations_solutions](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_solutions.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_solutions.gif?raw=true)
+      [[[images/output_window/connection_operations_solutions.gif|connection_operations_solutions]]](images/output_window/connection_operations_solutions.gif)
     </details>
 
   - Open Solution in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_solutions_open_in_web.mp4?raw=true)
+      [Video](files/output_window/connection_operations_solutions_open_in_web.mp4)
 
-      [![Open Solution in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_solutions_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_solutions_open_in_web.gif?raw=true)
+      [[[images/output_window/connection_operations_solutions_open_in_web.gif|Open Solution in Web]]](images/output_window/connection_operations_solutions_open_in_web.gif)
     </details>
 
   - Open [[Organization Comparer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_organization_comparer.mp4?raw=true)
+      [Video](files/output_window/connection_operations_organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_organization_comparer.gif?raw=true)
+      [[[images/output_window/connection_operations_organization_comparer.gif|Open Organization Comparer]]](images/output_window/connection_operations_organization_comparer.gif)
     </details>
 
   - Open [[Trace Reader]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_trace_reader.mp4?raw=true)
+      [Video](files/output_window/connection_operations_trace_reader.mp4)
 
-      [![Open Trace Reader](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_trace_reader.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_trace_reader.gif?raw=true)
+      [[[images/output_window/connection_operations_trace_reader.gif|Open Trace Reader]]](images/output_window/connection_operations_trace_reader.gif)
     </details>
 
   - Export Trace .reg File
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_trace_reader_reg_file.mp4?raw=true)
+      [Video](files/output_window/connection_operations_trace_reader_reg_file.mp4)
 
-      [![Export Trace .reg File](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_trace_reader_reg_file.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_trace_reader_reg_file.gif?raw=true)
+      [![Export Trace .reg File](images/output_window/connection_operations_trace_reader_reg_file.gif)](images/output_window/connection_operations_trace_reader_reg_file.gif)
     </details>
 
   - Open CRM Web Sites
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/video/connection_operations_open_crm_web_sites.mp4?raw=true)
+      [Video](files/output_window/connection_operations_open_crm_web_sites.mp4)
 
-      [![Open CRM Web Sites](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_open_crm_web_sites.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/output_window/connection_operations_open_crm_web_sites.gif?raw=true)
+      [[[images/output_window/connection_operations_open_crm_web_sites.gif|Open CRM Web Sites]]](images/output_window/connection_operations_open_crm_web_sites.gif)
     </details>
+

@@ -1,144 +1,144 @@
   - Open Report Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/common.mp4?raw=true)
+      [Video](files/reports_explorer/common.mp4)
 
-      [![common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/common.gif?raw=true)
+      [[[images/reports_explorer/common.gif|common]]](images/reports_explorer/common.gif)
     </details>
 
 
   - Create New Report
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/create_new_report.mp4?raw=true)
+      [Video](files/reports_explorer/create_new_report.mp4)
 
-      [![create_new_report](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/create_new_report.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/create_new_report.gif?raw=true)
+      [[[images/reports_explorer/create_new_report.gif|create_new_report]]](images/reports_explorer/create_new_report.gif)
     </details>
 
 
   - Open Report in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/open_in_web.mp4?raw=true)
+      [Video](files/reports_explorer/open_in_web.mp4)
 
-      [![open_in_web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_in_web.gif?raw=true)
+      [[[images/reports_explorer/open_in_web.gif|open_in_web]]](images/reports_explorer/open_in_web.gif)
     </details>
 
 
   - Open Report List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/open_list_in_web.mp4?raw=true)
+      [Video](files/reports_explorer/open_list_in_web.mp4)
 
-      [![open_list_in_web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_list_in_web.gif?raw=true)
+      [[[images/reports_explorer/open_list_in_web.gif|open_list_in_web]]](images/reports_explorer/open_list_in_web.gif)
     </details>
 
 
   - Create Report Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/create_entity_description.mp4?raw=true)
+      [Video](files/reports_explorer/create_entity_description.mp4)
 
-      [![create_entity_description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/create_entity_description.gif?raw=true)
+      [[[images/reports_explorer/create_entity_description.gif|create_entity_description]]](images/reports_explorer/create_entity_description.gif)
     </details>
 
   - Export Body Text
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_body_text.mp4?raw=true)
+      [Video](files/reports_explorer/export_body_text.mp4)
 
-      [![export_body_text](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_body_text.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_body_text.gif?raw=true)
+      [[[images/reports_explorer/export_body_text.gif|export_body_text]]](images/reports_explorer/export_body_text.gif)
     </details>
 
   - Export Original Body Text
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_original_body_text.mp4?raw=true)
+      [Video](files/reports_explorer/export_original_body_text.mp4)
 
-      [![export_original_body_text](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_original_body_text.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_original_body_text.gif?raw=true)
+      [[[images/reports_explorer/export_original_body_text.gif|export_original_body_text]]](images/reports_explorer/export_original_body_text.gif)
     </details>
 
   - Export Default Filter
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_default_filter.mp4?raw=true)
+      [Video](files/reports_explorer/export_default_filter.mp4)
 
-      [![export_default_filter](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_default_filter.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_default_filter.gif?raw=true)
+      [[[images/reports_explorer/export_default_filter.gif|export_default_filter]]](images/reports_explorer/export_default_filter.gif)
     </details>
 
   - Export Custom Report Xml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_custom_report_xml.mp4?raw=true)
+      [Video](files/reports_explorer/export_custom_report_xml.mp4)
 
-      [![export_custom_report_xml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_custom_report_xml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_custom_report_xml.gif?raw=true)
+      [[[images/reports_explorer/export_custom_report_xml.gif|export_custom_report_xml]]](images/reports_explorer/export_custom_report_xml.gif)
     </details>
 
   - Export ScheduleXml
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_schedulexml.mp4?raw=true)
+      [Video](files/reports_explorer/export_schedulexml.mp4)
 
-      [![export_schedulexml](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_schedulexml.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_schedulexml.gif?raw=true)
+      [[[images/reports_explorer/export_schedulexml.gif|export_schedulexml]]](images/reports_explorer/export_schedulexml.gif)
     </details>
 
   - Export Query Info
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_query_info.mp4?raw=true)
+      [Video](files/reports_explorer/export_query_info.mp4)
 
-      [![export_query_info](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_query_info.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_query_info.gif?raw=true)
+      [[[images/reports_explorer/export_query_info.gif|export_query_info]]](images/reports_explorer/export_query_info.gif)
     </details>
 
   - Export Body Binary
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/export_body_binary.mp4?raw=true)
+      [Video](files/reports_explorer/export_body_binary.mp4)
 
-      [![export_body_binary](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_body_binary.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/export_body_binary.gif?raw=true)
+      [[[images/reports_explorer/export_body_binary.gif|export_body_binary]]](images/reports_explorer/export_body_binary.gif)
     </details>
 
 
   - Change Report in Editor
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/change_in_editor.mp4?raw=true)
+      [Video](files/reports_explorer/change_in_editor.mp4)
 
-      [![change_in_editor](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/change_in_editor.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/change_in_editor.gif?raw=true)
+      [[[images/reports_explorer/change_in_editor.gif|change_in_editor]]](images/reports_explorer/change_in_editor.gif)
     </details>
 
   - Change Report Attributes
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/change_attributes.mp4?raw=true)
+      [Video](files/reports_explorer/change_attributes.mp4)
 
-      [![change_attributes](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/change_attributes.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/change_attributes.gif?raw=true)
+      [[[images/reports_explorer/change_attributes.gif|change_attributes]]](images/reports_explorer/change_attributes.gif)
     </details>
 
 
   - Delete Report
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/delete.mp4?raw=true)
+      [Video](files/reports_explorer/delete.mp4)
 
-      [![delete](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/delete.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/delete.gif?raw=true)
+      [[[images/reports_explorer/delete.gif|delete]]](images/reports_explorer/delete.gif)
     </details>
 
 
   - Add Report to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/add_to_solution.mp4?raw=true)
+      [Video](files/reports_explorer/add_to_solution.mp4)
 
-      [![add_to_solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/add_to_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/add_to_solution.gif?raw=true)
+      [[[images/reports_explorer/add_to_solution.gif|add_to_solution]]](images/reports_explorer/add_to_solution.gif)
     </details>
 
   - Add Report to last selected Solution 
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/add_to_solution_last.mp4?raw=true)
+      [Video](files/reports_explorer/add_to_solution_last.mp4)
 
-      [![add_to_solution_last](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/add_to_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/add_to_solution_last.gif?raw=true)
+      [[[images/reports_explorer/add_to_solution_last.gif|add_to_solution_last]]](images/reports_explorer/add_to_solution_last.gif)
     </details>
 
 
@@ -146,25 +146,25 @@
   - Open Solutions with Report
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/solution_containing.mp4?raw=true)
+      [Video](files/reports_explorer/solution_containing.mp4)
 
-      [![solution_containing](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/solution_containing.gif?raw=true)
+      [[[images/reports_explorer/solution_containing.gif|solution_containing]]](images/reports_explorer/solution_containing.gif)
     </details>
 
   - Open Report Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/open_dependent_in_web.mp4?raw=true)
+      [Video](files/reports_explorer/open_dependent_in_web.mp4)
 
-      [![open_dependent_in_web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_dependent_in_web.gif?raw=true)
+      [[[images/reports_explorer/open_dependent_in_web.gif|open_dependent_in_web]]](images/reports_explorer/open_dependent_in_web.gif)
     </details>
 
   - Open Report Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/open_dependent_in_window.mp4?raw=true)
+      [Video](files/reports_explorer/open_dependent_in_window.mp4)
 
-      [![open_dependent_in_window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/open_dependent_in_window.gif?raw=true)
+      [[[images/reports_explorer/open_dependent_in_window.gif|open_dependent_in_window]]](images/reports_explorer/open_dependent_in_window.gif)
     </details>
 
 
@@ -174,8 +174,9 @@
   - Open [[Organization Comparer Reports]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/reports_explorer/organization_comparer.mp4)
 
-      [![Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/reports_explorer/organization_comparer.gif?raw=true)
+      [[[images/reports_explorer/organization_comparer.gif|Organization Comparer]]](images/reports_explorer/organization_comparer.gif)
     </details>
+
 

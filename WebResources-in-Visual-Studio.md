@@ -4,25 +4,25 @@
   - Create WebResource
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_create.mp4?raw=true)
+      [Video](files/webresources/code_create.mp4)
 
-      [![Create WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_create.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_create.gif?raw=true)
+      [[[images/webresources/code_create.gif|Create WebResource]]](images/webresources/code_create.gif)
     </details>
 
   - Create WebResource with Path
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_create_with_path.mp4?raw=true)
+      [Video](files/webresources/code_create_with_path.mp4)
 
-      [![Create WebResource with Path](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_create_with_path.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_create_with_path.gif?raw=true)
+      [[[images/webresources/code_create_with_path.gif|Create WebResource with Path]]](images/webresources/code_create_with_path.gif)
     </details>
 
   - Create WebResource in not Current Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_create_other_connection.mp4?raw=true)
+      [Video](files/webresources/code_create_other_connection.mp4)
 
-      [![Create WebResource in not Current Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_create_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_create_other_connection.gif?raw=true)
+      [[[images/webresources/code_create_other_connection.gif|Create WebResource in not Current Connection]]](images/webresources/code_create_other_connection.gif)
     </details>
 
 
@@ -30,49 +30,49 @@
   - Showing Difference Local File and WebResource
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_show_difference.mp4?raw=true)
+      [Video](files/webresources/code_show_difference.mp4)
 
-      [![Showing Difference Local File and WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference.gif?raw=true)
+      [[[images/webresources/code_show_difference.gif|Showing Difference Local File and WebResource]]](images/webresources/code_show_difference.gif)
     </details>
 
   - Showing Difference Local File and WebResource with Select
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_show_difference_with_select.mp4?raw=true)
+      [Video](files/webresources/code_show_difference_with_select.mp4)
 
-      [![Showing Difference Local File and WebResource with Select](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_with_select.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_with_select.gif?raw=true)
+      [[[images/webresources/code_show_difference_with_select.gif|Showing Difference Local File and WebResource with Select]]](images/webresources/code_show_difference_with_select.gif)
     </details>
 
   - Showing Difference Local File and WebResource in Other Connection
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_show_difference_other_connection.mp4?raw=true)
+      [Video](files/webresources/code_show_difference_other_connection.mp4)
 
-      [![Showing Difference Local File and WebResource in Other Connection](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_other_connection.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_other_connection.gif?raw=true)
+      [[[images/webresources/code_show_difference_other_connection.gif|Showing Difference Local File and WebResource in Other Connection]]](images/webresources/code_show_difference_other_connection.gif)
     </details>
 
   - Showing Difference WebResources in Two Connections
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_show_difference_two_connections.mp4?raw=true)
+      [Video](files/webresources/code_show_difference_two_connections.mp4)
 
-      [![Showing Difference WebResources in Two Connections](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_two_connections.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_two_connections.gif?raw=true)
+      [[[images/webresources/code_show_difference_two_connections.gif|Showing Difference WebResources in Two Connections]]](images/webresources/code_show_difference_two_connections.gif)
     </details>
 
   - Showing Difference Local File and WebResources in Two Connections
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_show_difference_local_two_connections.mp4?raw=true)
+      [Video](files/webresources/code_show_difference_local_two_connections.mp4)
 
-      [![Showing Difference Local File and WebResources in Two Connections](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_local_two_connections.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_local_two_connections.gif?raw=true)
+      [[[images/webresources/code_show_difference_local_two_connections.gif|Showing Difference Local File and WebResources in Two Connections]]](images/webresources/code_show_difference_local_two_connections.gif)
     </details>
 
   - Showing Difference Three Way
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_show_difference_three_way.mp4?raw=true)
+      [Video](files/webresources/code_show_difference_three_way.mp4)
 
-      [![Showing Difference Three Way](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_three_way.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_show_difference_three_way.gif?raw=true)
+      [[[images/webresources/code_show_difference_three_way.gif|Showing Difference Three Way]]](images/webresources/code_show_difference_three_way.gif)
     </details>
 
 
@@ -80,9 +80,9 @@
   - Open [[WebResource Explorer]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_webresource_explorer.mp4?raw=true)
+      [Video](files/webresources/code_webresource_explorer.mp4)
 
-      [![Open WebResource Explorer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_webresource_explorer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_webresource_explorer.gif?raw=true)
+      [[[images/webresources/code_webresource_explorer.gif|Open WebResource Explorer]]](images/webresources/code_webresource_explorer.gif)
     </details>
 
   
@@ -90,33 +90,33 @@
   - Open WebResource in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_open_in_web.mp4?raw=true)
+      [Video](files/webresources/code_open_in_web.mp4)
 
-      [![Open WebResource in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_open_in_web.gif?raw=true)
+      [[[images/webresources/code_open_in_web.gif|Open WebResource in Web]]](images/webresources/code_open_in_web.gif)
     </details>
 
   - Open Dependent Components in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_open_dependent_in_web.mp4?raw=true)
+      [Video](files/webresources/code_open_dependent_in_web.mp4)
 
-      [![Open Dependent Components in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_open_dependent_in_web.gif?raw=true)
+      [[[images/webresources/code_open_dependent_in_web.gif|Open Dependent Components in Web]]](images/webresources/code_open_dependent_in_web.gif)
     </details>
 
   - Open Dependent Components in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_open_dependent_in_window.mp4?raw=true)
+      [Video](files/webresources/code_open_dependent_in_window.mp4)
 
-      [![Open Dependent Components in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_open_dependent_in_window.gif?raw=true)
+      [[[images/webresources/code_open_dependent_in_window.gif|Open Dependent Components in Window]]](images/webresources/code_open_dependent_in_window.gif)
     </details>
 
   - Open solutions containing WebResource
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_solution_containing.mp4?raw=true)
+      [Video](files/webresources/code_solution_containing.mp4)
 
-      [![Open solutions containing WebResource](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_solution_containing.gif?raw=true)
+      [[[images/webresources/code_solution_containing.gif|Open solutions containing WebResource]]](images/webresources/code_solution_containing.gif)
     </details>
 
 
@@ -124,16 +124,17 @@
   - Add WebResource in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_add_into_solution.mp4?raw=true)
+      [Video](files/webresources/code_add_into_solution.mp4)
 
-      [![Add Webresource in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_add_into_solution.gif?raw=true)
+      [[[images/webresources/code_add_into_solution.gif|Add Webresource in Solution]]](images/webresources/code_add_into_solution.gif)
     </details>
 
   - Add WebResource in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/video/code_add_into_solution_last.mp4?raw=true)
+      [Video](files/webresources/code_add_into_solution_last.mp4)
 
-      [![Add Webresource in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/webresources/code_add_into_solution_last.gif?raw=true)
+      [[[images/webresources/code_add_into_solution_last.gif|Add Webresource in last selected Solution]]](images/webresources/code_add_into_solution_last.gif)
     </details>
+
 

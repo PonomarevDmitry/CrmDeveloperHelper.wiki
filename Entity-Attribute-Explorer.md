@@ -1,9 +1,9 @@
   - Open Attribute Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/common.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/common.mp4)
 
-      [![Open Attribute Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/common.gif?raw=true)
+      [[[images/attributemetadata_explorer/common.gif|Open Attribute Explorer from Common]]](images/attributemetadata_explorer/common.gif)
     </details>
 
 # Attribute Operations
@@ -11,17 +11,17 @@
   - Changing AttributeMetadata
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_changing.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_changing.mp4)
 
-      [![Changing AttributeMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_changing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_changing.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_changing.gif|Changing AttributeMetadata]]](images/attributemetadata_explorer/attribute_changing.gif)
     </details>
 
   - Selecting Attributes
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_sel.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_sel.mp4)
 
-      [![Selecting Attributes](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_sel.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_sel.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_sel.gif|Selecting Attributes]]](images/attributemetadata_explorer/attribute_sel.gif)
     </details>
 
 
@@ -29,9 +29,9 @@
   - Open Attribute Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_open_in_web.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_open_in_web.mp4)
 
-      [![Open Attribute Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_open_in_web.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_open_in_web.gif|Open Attribute Customization in Web]]](images/attributemetadata_explorer/attribute_open_in_web.gif)
     </details>
 
 
@@ -39,17 +39,17 @@
   - Add Attribute in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_add_into_solution.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_add_into_solution.mp4)
 
-      [![Add Attribute in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_add_into_solution.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_add_into_solution.gif|Add Attribute in Solution]]](images/attributemetadata_explorer/attribute_add_into_solution.gif)
     </details>
 
   - Add Attribute in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_add_into_solution_last.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_add_into_solution_last.mp4)
 
-      [![Add Attribute in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_add_into_solution_last.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_add_into_solution_last.gif|Add Attribute in last selected Solution]]](images/attributemetadata_explorer/attribute_add_into_solution_last.gif)
     </details>
 
 
@@ -57,25 +57,25 @@
   - Open Solutions with Attribute
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_solution_containing.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_solution_containing.mp4)
 
-      [![Open Solutions with Attribute](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_solution_containing.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_solution_containing.gif|Open Solutions with Attribute]]](images/attributemetadata_explorer/attribute_solution_containing.gif)
     </details>
 
   - Open Attribute Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_open_dependent_in_web.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_open_dependent_in_web.mp4)
 
-      [![Open Attribute Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_open_dependent_in_web.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_open_dependent_in_web.gif|Open Attribute Dependencies in Web]]](images/attributemetadata_explorer/attribute_open_dependent_in_web.gif)
     </details>
 
   - Open Attribute Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/attribute_open_dependent_in_window.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/attribute_open_dependent_in_window.mp4)
 
-      [![Open Attribute Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/attribute_open_dependent_in_window.gif?raw=true)
+      [[[images/attributemetadata_explorer/attribute_open_dependent_in_window.gif|Open Attribute Dependencies in Window]]](images/attributemetadata_explorer/attribute_open_dependent_in_window.gif)
     </details>
 
 
@@ -84,33 +84,33 @@
   - Changing EntityMetadata
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_changing.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_changing.mp4)
 
-      [![Changing EntityMetadata](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_changing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_changing.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_changing.gif|Changing EntityMetadata]]](images/attributemetadata_explorer/entity_changing.gif)
     </details>
 
   - Selecting Entities
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_sel.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_sel.mp4)
 
-      [![Selecting Entities](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_sel.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_sel.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_sel.gif|Selecting Entities]]](images/attributemetadata_explorer/entity_sel.gif)
     </details>
 
   - Open Entity Customization in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_open_in_web.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_open_in_web.mp4)
 
-      [![Open Entity Customization in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_in_web.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_open_in_web.gif|Open Entity Customization in Web]]](images/attributemetadata_explorer/entity_open_in_web.gif)
     </details>
 
   - Open Entity List in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_open_list_in_web.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_open_list_in_web.mp4)
 
-      [![Open Entity List in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_list_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_list_in_web.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_open_list_in_web.gif|Open Entity List in Web]]](images/attributemetadata_explorer/entity_open_list_in_web.gif)
     </details>
 
 
@@ -118,17 +118,17 @@
   - Add Entity in Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_add_into_solution.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_add_into_solution.mp4)
 
-      [![Add Entity in Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_add_into_solution.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/attributemetadata_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity in last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_add_into_solution_last.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_add_into_solution_last.mp4)
 
-      [![Add Entity in last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_add_into_solution_last.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/attributemetadata_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
@@ -136,9 +136,9 @@
   - Publish Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_publish.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_publish.mp4)
 
-      [![Publish Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_publish.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_publish.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_publish.gif|Publish Entity]]](images/attributemetadata_explorer/entity_publish.gif)
     </details>
 
 
@@ -146,25 +146,25 @@
   - Open Solutions with Entity
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_solution_containing.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_solution_containing.mp4)
 
-      [![Open Solutions with Entity](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_solution_containing.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_solution_containing.gif|Open Solutions with Entity]]](images/attributemetadata_explorer/entity_solution_containing.gif)
     </details>
 
   - Open Entity Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_open_dependent_in_web.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_open_dependent_in_web.mp4)
 
-      [![Open Entity Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_dependent_in_web.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/attributemetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
   - Open Entity Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/entity_open_dependent_in_window.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/entity_open_dependent_in_window.mp4)
 
-      [![Open Entity Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/entity_open_dependent_in_window.gif?raw=true)
+      [[[images/attributemetadata_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/attributemetadata_explorer/entity_open_dependent_in_window.gif)
     </details>
 
 
@@ -187,9 +187,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/other_explorers.mp4)
 
-      [![Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/other_explorers.gif?raw=true)
+      [[[images/attributemetadata_explorer/other_explorers.gif|Other Explorers]]](images/attributemetadata_explorer/other_explorers.gif)
     </details>
 
 
@@ -204,8 +204,9 @@
   - Open [[Organization Comparer ApplicationRibbons]] 
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/attributemetadata_explorer/organization_comparer.mp4)
 
-      [![Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/attributemetadata_explorer/organization_comparer.gif?raw=true)
+      [[[images/attributemetadata_explorer/organization_comparer.gif|Organization Comparer]]](images/attributemetadata_explorer/organization_comparer.gif)
     </details>
+
 

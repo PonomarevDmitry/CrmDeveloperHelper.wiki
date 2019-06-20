@@ -1,18 +1,18 @@
   - Open Custom Controls Explorer from Common
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/common.mp4?raw=true)
+      [Video](files/customcontrols_explorer/common.mp4)
 
-      [![Open Custom Controls Explorer from Common](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/common.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/common.gif?raw=true)
+      [[[images/customcontrols_explorer/common.gif|Open Custom Controls Explorer from Common]]](images/customcontrols_explorer/common.gif)
     </details>
 
 
   - Custom Control Explorer Options
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/options.mp4?raw=true)
+      [Video](files/customcontrols_explorer/options.mp4)
 
-      [![Custom Control Explorer Options](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/options.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/options.gif?raw=true)
+      [[[images/customcontrols_explorer/options.gif|Custom Control Explorer Options]]](images/customcontrols_explorer/options.gif)
     </details>
 
 
@@ -22,25 +22,25 @@
   - Create Custom Control Entity Description
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_create_entity_description.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_create_entity_description.mp4)
 
-      [![Create Custom Control Entity Description](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_create_entity_description.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_create_entity_description.gif?raw=true)
+      [[[images/customcontrols_explorer/control_create_entity_description.gif|Create Custom Control Entity Description]]](images/customcontrols_explorer/control_create_entity_description.gif)
     </details>
 
   - Export Custom Control Manifest
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_export_manifest.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_export_manifest.mp4)
 
-      [![Export Custom Control Manifest](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_export_manifest.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_export_manifest.gif?raw=true)
+      [[[images/customcontrols_explorer/control_export_manifest.gif|Export Custom Control Manifest]]](images/customcontrols_explorer/control_export_manifest.gif)
     </details>
 
   - Export Custom Control Client JSON
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_export_client_json.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_export_client_json.mp4)
 
-      [![Export Custom Control Client JSON](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_export_client_json.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_export_client_json.gif?raw=true)
+      [[[images/customcontrols_explorer/control_export_client_json.gif|Export Custom Control Client JSON]]](images/customcontrols_explorer/control_export_client_json.gif)
     </details>
 
   - Change Custom Control in Editor
@@ -51,17 +51,17 @@
   - Add Custom Control to Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_add_into_solution.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_add_into_solution.mp4)
 
-      [![Add Custom Control to Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_add_into_solution.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_add_into_solution.gif?raw=true)
+      [[[images/customcontrols_explorer/control_add_into_solution.gif|Add Custom Control to Solution]]](images/customcontrols_explorer/control_add_into_solution.gif)
     </details>
 
   - Add Custom Control to last selected Solution
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_add_into_solution_last.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_add_into_solution_last.mp4)
 
-      [![Add Custom Control to last selected Solution](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_add_into_solution_last.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_add_into_solution_last.gif?raw=true)
+      [[[images/customcontrols_explorer/control_add_into_solution_last.gif|Add Custom Control to last selected Solution]]](images/customcontrols_explorer/control_add_into_solution_last.gif)
     </details>
 
 
@@ -69,25 +69,25 @@
   - Open Solutions with Custom Control
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_solution_containing.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_solution_containing.mp4)
 
-      [![Open Solutions with Custom Control](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_solution_containing.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_solution_containing.gif?raw=true)
+      [[[images/customcontrols_explorer/control_solution_containing.gif|Open Solutions with Custom Control]]](images/customcontrols_explorer/control_solution_containing.gif)
     </details>
 
   - Open Custom Control Dependencies in Web
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_open_dependent_in_web.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_open_dependent_in_web.mp4)
 
-      [![Open Custom Control Dependencies in Web](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_open_dependent_in_web.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_open_dependent_in_web.gif?raw=true)
+      [[[images/customcontrols_explorer/control_open_dependent_in_web.gif|Open Custom Control Dependencies in Web]]](images/customcontrols_explorer/control_open_dependent_in_web.gif)
     </details>
 
   - Open Custom Control Dependencies in Window
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/control_open_dependent_in_window.mp4?raw=true)
+      [Video](files/customcontrols_explorer/control_open_dependent_in_window.mp4)
 
-      [![Open Custom Control Dependencies in Window](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_open_dependent_in_window.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/control_open_dependent_in_window.gif?raw=true)
+      [[[images/customcontrols_explorer/control_open_dependent_in_window.gif|Open Custom Control Dependencies in Window]]](images/customcontrols_explorer/control_open_dependent_in_window.gif)
     </details>
 
 
@@ -111,9 +111,9 @@
   - Open [[Message Request Tree]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/other_explorers.mp4?raw=true)
+      [Video](files/customcontrols_explorer/other_explorers.mp4)
 
-      [![Open Other Explorers](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/other_explorers.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/views_explorer/other_explorers.gif?raw=true)
+      [[[images/views_explorer/other_explorers.gif|Open Other Explorers]]](images/views_explorer/other_explorers.gif)
     </details>
 
 
@@ -128,7 +128,8 @@
   - Open [[Organization Comparer ApplicationRibbons]]
     <details>
 
-      [Video](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/video/organization_comparer.mp4?raw=true)
+      [Video](files/customcontrols_explorer/organization_comparer.mp4)
 
-      [![Open Organization Comparer](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/organization_comparer.gif)](https://github.com/PonomarevDmitry/CrmDeveloperHelper/blob/master/_readme/customcontrols_explorer/organization_comparer.gif?raw=true)
+      [[[images/customcontrols_explorer/organization_comparer.gif|Open Organization Comparer]]](images/customcontrols_explorer/organization_comparer.gif)
     </details>
+
