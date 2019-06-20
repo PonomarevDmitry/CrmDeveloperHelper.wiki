@@ -18,20 +18,20 @@
 
 
 
-  - Add EntityKey in Solution
+  - Add EntityKey to Solution
     <details>
 
       [Video](files/entitykey_explorer/key_add_into_solution.mp4)
 
-      [[[images/entitykey_explorer/key_add_into_solution.gif|Add EntityKey in Solution]]](images/entitykey_explorer/key_add_into_solution.gif)
+      [[[images/entitykey_explorer/key_add_into_solution.gif|Add EntityKey to Solution]]](images/entitykey_explorer/key_add_into_solution.gif)
     </details>
 
-  - Add EntityKey in last selected Solution
+  - Add EntityKey to last selected Solution
     <details>
 
       [Video](files/entitykey_explorer/key_add_into_solution_last.mp4)
 
-      [[[images/entitykey_explorer/key_add_into_solution_last.gif|Add EntityKey in last selected Solution]]](images/entitykey_explorer/key_add_into_solution_last.gif)
+      [[[images/entitykey_explorer/key_add_into_solution_last.gif|Add EntityKey to last selected Solution]]](images/entitykey_explorer/key_add_into_solution_last.gif)
     </details>
 
 
@@ -81,20 +81,20 @@
 
 
 
-  - Add Entity in Solution
+  - Add Entity to Solution
     <details>
 
       [Video](files/entitykey_explorer/entity_add_into_solution.mp4)
 
-      [[[images/entitykey_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/entitykey_explorer/entity_add_into_solution.gif)
+      [[[images/entitykey_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/entitykey_explorer/entity_add_into_solution.gif)
     </details>
 
-  - Add Entity in last selected Solution
+  - Add Entity to last selected Solution
     <details>
 
       [Video](files/entitykey_explorer/entity_add_into_solution_last.mp4)
 
-      [[[images/entitykey_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/entitykey_explorer/entity_add_into_solution_last.gif)
+      [[[images/entitykey_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/entitykey_explorer/entity_add_into_solution_last.gif)
     </details>
 
 

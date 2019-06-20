@@ -156,20 +156,20 @@
       [[[images/teams_explorer/role_clipboard.gif|Copy Role Information to Clipboard]]](images/teams_explorer/role_clipboard.gif)
     </details>
 
-  - Add Role in Solution
+  - Add Role to Solution
     <details>
 
       [Video](files/teams_explorer/role_add_into_solution.mp4)
 
-      [[[images/teams_explorer/role_add_into_solution.gif|Add Role in Solution]]](images/teams_explorer/role_add_into_solution.gif)
+      [[[images/teams_explorer/role_add_into_solution.gif|Add Role to Solution]]](images/teams_explorer/role_add_into_solution.gif)
     </details>
 
-  - Add Role in last selected Solution
+  - Add Role to last selected Solution
     <details>
 
       [Video](files/teams_explorer/role_add_into_solution_last.mp4)
 
-      [[[images/teams_explorer/role_add_into_solution_last.gif|Add Role in last selected Solution]]](images/teams_explorer/role_add_into_solution_last.gif)
+      [[[images/teams_explorer/role_add_into_solution_last.gif|Add Role to last selected Solution]]](images/teams_explorer/role_add_into_solution_last.gif)
     </details>
 
 
@@ -239,20 +239,20 @@
 
 
 
-  - Add Entity in Solution
+  - Add Entity to Solution
     <details>
 
       [Video](files/teams_explorer/entity_add_into_solution.mp4)
 
-      [[[images/teams_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/teams_explorer/entity_add_into_solution.gif)
+      [[[images/teams_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/teams_explorer/entity_add_into_solution.gif)
     </details>
 
-  - Add Entity in last selected Solution
+  - Add Entity to last selected Solution
     <details>
 
       [Video](files/teams_explorer/entity_add_into_solution_last.mp4)
 
-      [[[images/teams_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/teams_explorer/entity_add_into_solution_last.gif)
+      [[[images/teams_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/teams_explorer/entity_add_into_solution_last.gif)
     </details>
 
 

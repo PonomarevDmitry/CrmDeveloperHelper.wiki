@@ -26,20 +26,20 @@
 
 
 
-  - Add Entity in Solution
+  - Add Entity to Solution
     <details>
 
       [Video](files/entitymetadata_explorer/add_into_solution.mp4)
 
-      [[[images/entitymetadata_explorer/add_into_solution.gif|Add Entity in Solution]]](images/entitymetadata_explorer/add_into_solution.gif)
+      [[[images/entitymetadata_explorer/add_into_solution.gif|Add Entity to Solution]]](images/entitymetadata_explorer/add_into_solution.gif)
     </details>
 
-  - Add Entity in last selected Solution
+  - Add Entity to last selected Solution
     <details>
 
       [Video](files/entitymetadata_explorer/add_into_solution_last.mp4)
 
-      [[[images/entitymetadata_explorer/add_into_solution_last.gif|Add Entity in last selected Solution]]](images/entitymetadata_explorer/add_into_solution_last.gif)
+      [[[images/entitymetadata_explorer/add_into_solution_last.gif|Add Entity to last selected Solution]]](images/entitymetadata_explorer/add_into_solution_last.gif)
     </details>
 
 

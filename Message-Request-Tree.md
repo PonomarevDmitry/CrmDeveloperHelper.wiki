@@ -87,36 +87,36 @@
     </details>
 
   - Message Request Pair
-    - Add Message Request Pair in Solution
-    - Add Message Request Pair in last selected Solution
+    - Add Message Request Pair to Solution
+    - Add Message Request Pair to last selected Solution
     - Open Solutions with Message Request Pair
     - Open Message Request Pair Dependencies in Web
     - Open Message Request Pair Dependencies in Window
 
   - Message Request
-    - Add Message Request in Solution
-    - Add Message Request in last selected Solution
+    - Add Message Request to Solution
+    - Add Message Request to last selected Solution
     - Open Solutions with Message Request
     - Open Message Request Dependencies in Web
     - Open Message Request Dependencies in Window
 
   - Message Request Field
-    - Add Message Request Field in Solution
-    - Add Message Request Field in last selected Solution
+    - Add Message Request Field to Solution
+    - Add Message Request Field to last selected Solution
     - Open Solutions with Message Request Field
     - Open Message Request Field Dependencies in Web
     - Open Message Request Field Dependencies in Window
 
   - Message Response
-    - Add Message Response in Solution
-    - Add Message Response in last selected Solution
+    - Add Message Response to Solution
+    - Add Message Response to last selected Solution
     - Open Solutions with Message Response
     - Open Message Response Dependencies in Web
     - Open Message Response Dependencies in Window
 
   - Message Response Field
-    - Add Message Response Field in Solution
-    - Add Message Response Field in last selected Solution
+    - Add Message Response Field to Solution
+    - Add Message Response Field to last selected Solution
     - Open Solutions with Message Response Field
     - Open Message Response Field Dependencies in Web
     - Open Message Response Field Dependencies in Window
@@ -145,20 +145,20 @@
 
 
 
-  - Add Message in Solution
+  - Add Message to Solution
     <details>
 
       [Video](files/messagerequest_tree/message_add_into_solution.mp4)
 
-      [[[images/messagerequest_tree/message_add_into_solution.gif|Add Message in Solution]]](images/messagerequest_tree/message_add_into_solution.gif)
+      [[[images/messagerequest_tree/message_add_into_solution.gif|Add Message to Solution]]](images/messagerequest_tree/message_add_into_solution.gif)
     </details>
 
-  - Add Message in last selected Solution
+  - Add Message to last selected Solution
     <details>
 
       [Video](files/messagerequest_tree/message_add_into_solution_last.mp4)
 
-      [[[images/messagerequest_tree/message_add_into_solution_last.gif|Add Message in last selected Solution]]](images/messagerequest_tree/message_add_into_solution_last.gif)
+      [[[images/messagerequest_tree/message_add_into_solution_last.gif|Add Message to last selected Solution]]](images/messagerequest_tree/message_add_into_solution_last.gif)
     </details>
 
 
@@ -227,20 +227,20 @@
 
 
 
-  - Add Entity in Solution
+  - Add Entity to Solution
     <details>
 
       [Video](files/messagerequest_tree/entity_add_into_solution.mp4)
 
-      [[[images/messagerequest_tree/entity_add_into_solution.gif|Add Entity in Solution]]](images/messagerequest_tree/entity_add_into_solution.gif)
+      [[[images/messagerequest_tree/entity_add_into_solution.gif|Add Entity to Solution]]](images/messagerequest_tree/entity_add_into_solution.gif)
     </details>
 
-  - Add Entity in last selected Solution
+  - Add Entity to last selected Solution
     <details>
 
       [Video](files/messagerequest_tree/entity_add_into_solution_last.mp4)
 
-      [[[images/messagerequest_tree/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/messagerequest_tree/entity_add_into_solution_last.gif)
+      [[[images/messagerequest_tree/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/messagerequest_tree/entity_add_into_solution_last.gif)
     </details>
 
 

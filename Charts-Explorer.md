@@ -100,7 +100,7 @@
 
       [Video](files/charts_explorer/chart_add_into_solution.mp4)
 
-      [[[images/charts_explorer/chart_add_into_solution.gif|Add Chart in Solution]]](images/charts_explorer/chart_add_into_solution.gif)
+      [[[images/charts_explorer/chart_add_into_solution.gif|Add Chart to Solution]]](images/charts_explorer/chart_add_into_solution.gif)
     </details>
 
   - Add Chart to last selected Solution
@@ -108,7 +108,7 @@
 
       [Video](files/charts_explorer/chart_add_into_solution_last.mp4)
 
-      [[[images/charts_explorer/chart_add_into_solution_last.gif|Add Chart in last selected Solution]]](images/charts_explorer/chart_add_into_solution_last.gif)
+      [[[images/charts_explorer/chart_add_into_solution_last.gif|Add Chart to last selected Solution]]](images/charts_explorer/chart_add_into_solution_last.gif)
     </details>
 
 
@@ -166,7 +166,7 @@
 
       [Video](files/charts_explorer/entity_add_into_solution.mp4)
 
-      [[[images/charts_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/charts_explorer/entity_add_into_solution.gif)
+      [[[images/charts_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/charts_explorer/entity_add_into_solution.gif)
     </details>
 
   - Add Entity to last selected Solution
@@ -174,7 +174,7 @@
 
       [Video](files/charts_explorer/entity_add_into_solution_last.mp4)
 
-      [[[images/charts_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/charts_explorer/entity_add_into_solution_last.gif)
+      [[[images/charts_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/charts_explorer/entity_add_into_solution_last.gif)
     </details>
 
 

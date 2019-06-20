@@ -57,20 +57,20 @@
       [[[images/project/pluginassembly_plugintree.gif|Open Plugin Tree]]](images/project/pluginassembly_plugintree.gif)
     </details>
 
-  - Add Plugin Assembly in Solution
+  - Add Plugin Assembly to Solution
     <details>
 
       [Video](files/project/pluginassembly_add_into_solution.mp4)
 
-      [[[images/project/pluginassembly_add_into_solution.gif|Add Plugin Assembly in Solution]]](images/project/pluginassembly_add_into_solution.gif)
+      [[[images/project/pluginassembly_add_into_solution.gif|Add Plugin Assembly to Solution]]](images/project/pluginassembly_add_into_solution.gif)
     </details>
 
-  - Add Plugin Assembly in last selected Solution
+  - Add Plugin Assembly to last selected Solution
     <details>
 
       [Video](files/project/pluginassembly_add_into_solution_last.mp4)
 
-      [[[images/project/pluginassembly_add_into_solution_last.gif|Add Plugin Assembly in last selected Solution]]](images/project/pluginassembly_add_into_solution_last.gif)
+      [[[images/project/pluginassembly_add_into_solution_last.gif|Add Plugin Assembly to last selected Solution]]](images/project/pluginassembly_add_into_solution_last.gif)
     </details>
 
 

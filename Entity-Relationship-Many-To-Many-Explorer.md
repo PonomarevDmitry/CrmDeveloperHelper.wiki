@@ -18,20 +18,20 @@
 
 
 
-  - Add Relationship in Solution
+  - Add Relationship to Solution
     <details>
 
       [Video](files/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.mp4)
 
-      [[[images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif|Add Relationship in Solution]]](images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif|Add Relationship to Solution]]](images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution.gif)
     </details>
 
-  - Add Relationship in last selected Solution
+  - Add Relationship to last selected Solution
     <details>
 
       [Video](files/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.mp4)
 
-      [[[images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif|Add Relationship in last selected Solution]]](images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif|Add Relationship to last selected Solution]]](images/manytomanyrelationshipmetadata_explorer/relationship_add_into_solution_last.gif)
     </details>
 
 
@@ -81,20 +81,20 @@
 
 
 
-  - Add Entity in Solution
+  - Add Entity to Solution
     <details>
 
       [Video](files/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.mp4)
 
-      [[[images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif|Add Entity in Solution]]](images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif|Add Entity to Solution]]](images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution.gif)
     </details>
 
-  - Add Entity in last selected Solution
+  - Add Entity to last selected Solution
     <details>
 
       [Video](files/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.mp4)
 
-      [[[images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif|Add Entity in last selected Solution]]](images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif|Add Entity to last selected Solution]]](images/manytomanyrelationshipmetadata_explorer/entity_add_into_solution_last.gif)
     </details>
 
 
