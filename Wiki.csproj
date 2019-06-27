@@ -84,6 +84,7 @@
     <None Include="SecurityRoles-Explorer.md" />
     <None Include="SiteMap-Explorer.md" />
     <None Include="SiteMap-XML-files-in-Visual-Studio.md" />
+    <None Include="Solution-Component-Dependencies-Explorer.md" />
     <None Include="SystemForm-XML-files-in-Visual-Studio.md" />
     <None Include="SystemForms-Explorer.md" />
     <None Include="Teams-Explorer.md" />
@@ -93,7 +94,7 @@
     <None Include="WebResource-Explorer.md" />
     <None Include="WebResources-in-Visual-Studio.md" />
     <None Include="Workflows-Explorer.md" />
-  </ItemGroup>  
+  </ItemGroup>
   <ItemGroup>
     <Content Include="images\applicationribbon_explorer\add_to_solution.gif" />
     <Content Include="images\applicationribbon_explorer\add_to_solution_last.gif" />
@@ -1168,7 +1169,6 @@
     <Content Include="images\workflows_explorer\workflow_open_list_in_web.gif" />
     <Content Include="images\workflows_explorer\workflow_show_difference_xaml_and_corrected_xaml.gif" />
     <Content Include="images\workflows_explorer\workflow_solution_containing.gif" />
-	
     <Content Include="files\applicationribbon_explorer\add_to_solution.mp4" />
     <Content Include="files\applicationribbon_explorer\add_to_solution_last.mp4" />
     <Content Include="files\applicationribbon_explorer\common.mp4" />
