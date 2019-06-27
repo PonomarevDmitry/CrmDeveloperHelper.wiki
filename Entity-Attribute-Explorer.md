@@ -6,7 +6,7 @@
       [[[images/attributemetadata_explorer/common.gif|Open Attribute Explorer from Common]]](images/attributemetadata_explorer/common.gif)
     </details>
 
-# Attribute Operations
+## Attribute Operations
 
   - Changing AttributeMetadata
     <details>
@@ -79,7 +79,7 @@
     </details>
 
 
-# Entity Operations
+## Entity Operations
 
   - Changing EntityMetadata
     <details>
@@ -208,5 +208,3 @@
 
       [[[images/attributemetadata_explorer/organization_comparer.gif|Organization Comparer]]](images/attributemetadata_explorer/organization_comparer.gif)
     </details>
-
-
