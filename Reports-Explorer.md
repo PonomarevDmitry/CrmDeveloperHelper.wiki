@@ -159,12 +159,12 @@
       [[[images/reports_explorer/open_dependent_in_web.gif|open_dependent_in_web]]](images/reports_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open Report Dependencies in Window
+  - Open Report Dependencies in Explorer
     <details>
 
-      [Video](files/reports_explorer/open_dependent_in_window.mp4)
+      [Video](files/reports_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/reports_explorer/open_dependent_in_window.gif|open_dependent_in_window]]](images/reports_explorer/open_dependent_in_window.gif)
+      [[[images/reports_explorer/open_dependent_in_explorer.gif|open_dependent_in_explorer]]](images/reports_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

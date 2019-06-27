@@ -130,12 +130,12 @@
       [[[images/charts_explorer/chart_open_dependent_in_web.gif|Open Chart Dependencies in Web]]](images/charts_explorer/chart_open_dependent_in_web.gif)
     </details>
 
-  - Open Chart Dependencies in Window
+  - Open Chart Dependencies in Explorer
     <details>
 
-      [Video](files/charts_explorer/chart_open_dependent_in_window.mp4)
+      [Video](files/charts_explorer/chart_open_dependent_in_explorer.mp4)
 
-      [[[images/charts_explorer/chart_open_dependent_in_window.gif|Open Chart Dependencies in Window]]](images/charts_explorer/chart_open_dependent_in_window.gif)
+      [[[images/charts_explorer/chart_open_dependent_in_explorer.gif|Open Chart Dependencies in Explorer]]](images/charts_explorer/chart_open_dependent_in_explorer.gif)
     </details>
 
 

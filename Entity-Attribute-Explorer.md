@@ -70,12 +70,12 @@
       [[[images/attributemetadata_explorer/attribute_open_dependent_in_web.gif|Open Attribute Dependencies in Web]]](images/attributemetadata_explorer/attribute_open_dependent_in_web.gif)
     </details>
 
-  - Open Attribute Dependencies in Window
+  - Open Attribute Dependencies in Explorer
     <details>
 
-      [Video](files/attributemetadata_explorer/attribute_open_dependent_in_window.mp4)
+      [Video](files/attributemetadata_explorer/attribute_open_dependent_in_explorer.mp4)
 
-      [[[images/attributemetadata_explorer/attribute_open_dependent_in_window.gif|Open Attribute Dependencies in Window]]](images/attributemetadata_explorer/attribute_open_dependent_in_window.gif)
+      [[[images/attributemetadata_explorer/attribute_open_dependent_in_explorer.gif|Open Attribute Dependencies in Explorer]]](images/attributemetadata_explorer/attribute_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -159,12 +159,12 @@
       [[[images/attributemetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/attributemetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/attributemetadata_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/attributemetadata_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/attributemetadata_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/attributemetadata_explorer/entity_open_dependent_in_window.gif)
+      [[[images/attributemetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/attributemetadata_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

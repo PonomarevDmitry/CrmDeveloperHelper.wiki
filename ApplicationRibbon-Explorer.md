@@ -90,12 +90,12 @@
       [[[images/applicationribbon_explorer/open_dependent_in_web.gif|Open Application Ribbon Dependencies in Web]]](images/applicationribbon_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open Application Ribbon Dependencies in Window
+  - Open Application Ribbon Dependencies in Explorer
     <details>
 
-      [Video](files/applicationribbon_explorer/open_dependent_in_window.mp4)
+      [Video](files/applicationribbon_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/applicationribbon_explorer/open_dependent_in_window.gif|Open Application Ribbon Dependencies in Window]]](images/applicationribbon_explorer/open_dependent_in_window.gif)
+      [[[images/applicationribbon_explorer/open_dependent_in_explorer.gif|Open Application Ribbon Dependencies in Explorer]]](images/applicationribbon_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

@@ -103,12 +103,12 @@
       [[[images/webresources/code_open_dependent_in_web.gif|Open Dependent Components in Web]]](images/webresources/code_open_dependent_in_web.gif)
     </details>
 
-  - Open Dependent Components in Window
+  - Open Dependent Components in Explorer
     <details>
 
-      [Video](files/webresources/code_open_dependent_in_window.mp4)
+      [Video](files/webresources/code_open_dependent_in_explorer.mp4)
 
-      [[[images/webresources/code_open_dependent_in_window.gif|Open Dependent Components in Window]]](images/webresources/code_open_dependent_in_window.gif)
+      [[[images/webresources/code_open_dependent_in_explorer.gif|Open Dependent Components in Explorer]]](images/webresources/code_open_dependent_in_explorer.gif)
     </details>
 
   - Open solutions containing WebResource

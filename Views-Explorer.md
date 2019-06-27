@@ -198,12 +198,12 @@
       [[[images/views_explorer/view_open_dependent_in_web.gif|Open View Dependencies in Web]]](images/views_explorer/view_open_dependent_in_web.gif)
     </details>
 
-  - Open View Dependencies in Window
+  - Open View Dependencies in Explorer
     <details>
 
-      [Video](files/views_explorer/view_open_dependent_in_window.mp4)
+      [Video](files/views_explorer/view_open_dependent_in_explorer.mp4)
 
-      [[[images/views_explorer/view_open_dependent_in_window.gif|Open View Dependencies in Window]]](images/views_explorer/view_open_dependent_in_window.gif)
+      [[[images/views_explorer/view_open_dependent_in_explorer.gif|Open View Dependencies in Explorer]]](images/views_explorer/view_open_dependent_in_explorer.gif)
     </details>
 
 

@@ -91,35 +91,35 @@
     - Add Message Request Pair to last selected Solution
     - Open Solutions with Message Request Pair
     - Open Message Request Pair Dependencies in Web
-    - Open Message Request Pair Dependencies in Window
+    - Open Message Request Pair Dependencies in Explorer
 
   - Message Request
     - Add Message Request to Solution
     - Add Message Request to last selected Solution
     - Open Solutions with Message Request
     - Open Message Request Dependencies in Web
-    - Open Message Request Dependencies in Window
+    - Open Message Request Dependencies in Explorer
 
   - Message Request Field
     - Add Message Request Field to Solution
     - Add Message Request Field to last selected Solution
     - Open Solutions with Message Request Field
     - Open Message Request Field Dependencies in Web
-    - Open Message Request Field Dependencies in Window
+    - Open Message Request Field Dependencies in Explorer
 
   - Message Response
     - Add Message Response to Solution
     - Add Message Response to last selected Solution
     - Open Solutions with Message Response
     - Open Message Response Dependencies in Web
-    - Open Message Response Dependencies in Window
+    - Open Message Response Dependencies in Explorer
 
   - Message Response Field
     - Add Message Response Field to Solution
     - Add Message Response Field to last selected Solution
     - Open Solutions with Message Response Field
     - Open Message Response Field Dependencies in Web
-    - Open Message Response Field Dependencies in Window
+    - Open Message Response Field Dependencies in Explorer
 
 
 
@@ -179,12 +179,12 @@
       [[[images/messagerequest_tree/message_open_dependent_in_web.gif|Open Message Dependencies in Web]]](images/messagerequest_tree/message_open_dependent_in_web.gif)
     </details>
 
-  - Open Message Dependencies in Window
+  - Open Message Dependencies in Explorer
     <details>
 
-      [Video](files/messagerequest_tree/message_open_dependent_in_window.mp4)
+      [Video](files/messagerequest_tree/message_open_dependent_in_explorer.mp4)
 
-      [[[images/messagerequest_tree/message_open_dependent_in_window.gif|Open Message Dependencies in Window]]](images/messagerequest_tree/message_open_dependent_in_window.gif)
+      [[[images/messagerequest_tree/message_open_dependent_in_explorer.gif|Open Message Dependencies in Explorer]]](images/messagerequest_tree/message_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -271,11 +271,11 @@
       [[[images/messagerequest_tree/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/messagerequest_tree/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/messagerequest_tree/entity_open_dependent_in_window.mp4)
+      [Video](files/messagerequest_tree/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/messagerequest_tree/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/messagerequest_tree/entity_open_dependent_in_window.gif)
+      [[[images/messagerequest_tree/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/messagerequest_tree/entity_open_dependent_in_explorer.gif)
     </details>
 

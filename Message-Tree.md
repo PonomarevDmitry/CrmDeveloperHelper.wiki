@@ -96,12 +96,12 @@
       [[[images/message_tree/message_open_dependent_in_web.gif|Open Message Dependencies in Web]]](images/message_tree/message_open_dependent_in_web.gif)
     </details>
 
-  - Open Message Dependencies in Window
+  - Open Message Dependencies in Explorer
     <details>
 
-      [Video](files/message_tree/message_open_dependent_in_window.mp4)
+      [Video](files/message_tree/message_open_dependent_in_explorer.mp4)
 
-      [[[images/message_tree/message_open_dependent_in_window.gif|Open Message Dependencies in Window]]](images/message_tree/message_open_dependent_in_window.gif)
+      [[[images/message_tree/message_open_dependent_in_explorer.gif|Open Message Dependencies in Explorer]]](images/message_tree/message_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -237,12 +237,12 @@
       [[[images/message_tree/messagefilter_open_dependent_in_web.gif|Open Message Filter Dependencies in Web]]](images/message_tree/messagefilter_open_dependent_in_web.gif)
     </details>
 
-  - Open Message Filter Dependencies in Window
+  - Open Message Filter Dependencies in Explorer
     <details>
 
-      [Video](files/message_tree/messagefilter_open_dependent_in_window.mp4)
+      [Video](files/message_tree/messagefilter_open_dependent_in_explorer.mp4)
 
-      [[[images/message_tree/messagefilter_open_dependent_in_window.gif|Open Message Filter Dependencies in Window]]](images/message_tree/messagefilter_open_dependent_in_window.gif)
+      [[[images/message_tree/messagefilter_open_dependent_in_explorer.gif|Open Message Filter Dependencies in Explorer]]](images/message_tree/messagefilter_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -328,11 +328,11 @@
       [[[images/message_tree/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/message_tree/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/message_tree/entity_open_dependent_in_window.mp4)
+      [Video](files/message_tree/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/message_tree/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/message_tree/entity_open_dependent_in_window.gif)
+      [[[images/message_tree/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/message_tree/entity_open_dependent_in_explorer.gif)
     </details>
 

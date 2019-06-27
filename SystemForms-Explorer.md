@@ -190,12 +190,12 @@
       [[[images/systemforms_explorer/form_open_dependent_in_web.gif|Open SystemForm Dependencies in Web]]](images/systemforms_explorer/form_open_dependent_in_web.gif)
     </details>
 
-  - Open SystemForm Dependencies in Window
+  - Open SystemForm Dependencies in Explorer
     <details>
 
-      [Video](files/systemforms_explorer/form_open_dependent_in_window.mp4)
+      [Video](files/systemforms_explorer/form_open_dependent_in_explorer.mp4)
 
-      [[[images/systemforms_explorer/form_open_dependent_in_window.gif|Open SystemForm Dependencies in Window]]](images/systemforms_explorer/form_open_dependent_in_window.gif)
+      [[[images/systemforms_explorer/form_open_dependent_in_explorer.gif|Open SystemForm Dependencies in Explorer]]](images/systemforms_explorer/form_open_dependent_in_explorer.gif)
     </details>
 
 

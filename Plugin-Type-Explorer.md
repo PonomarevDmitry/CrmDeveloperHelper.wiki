@@ -152,12 +152,12 @@
       [[[images/plugintype_explorer/open_dependent_in_web.gif|Open PluginType Dependencies in Web]]](images/plugintype_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open PluginType Dependencies in Window
+  - Open PluginType Dependencies in Explorer
     <details>
 
-      [Video](files/plugintype_explorer/open_dependent_in_window.mp4)
+      [Video](files/plugintype_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/plugintype_explorer/open_dependent_in_window.gif|Open PluginType Dependencies in Window]]](images/plugintype_explorer/open_dependent_in_window.gif)
+      [[[images/plugintype_explorer/open_dependent_in_explorer.gif|Open PluginType Dependencies in Explorer]]](images/plugintype_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

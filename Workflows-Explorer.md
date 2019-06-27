@@ -173,12 +173,12 @@
       [[[images/workflows_explorer/workflow_open_dependent_in_web.gif|Open Workflow Dependencies in Web]]](images/workflows_explorer/workflow_open_dependent_in_web.gif)
     </details>
 
-  - Open Workflow Dependencies in Window
+  - Open Workflow Dependencies in Explorer
     <details>
 
-      [Video](files/workflows_explorer/workflow_open_dependent_in_window.mp4)
+      [Video](files/workflows_explorer/workflow_open_dependent_in_explorer.mp4)
 
-      [[[images/workflows_explorer/workflow_open_dependent_in_window.gif|Open Workflow Dependencies in Window]]](images/workflows_explorer/workflow_open_dependent_in_window.gif)
+      [[[images/workflows_explorer/workflow_open_dependent_in_explorer.gif|Open Workflow Dependencies in Explorer]]](images/workflows_explorer/workflow_open_dependent_in_explorer.gif)
     </details>
 
 

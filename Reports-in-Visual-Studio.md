@@ -148,12 +148,12 @@
       [[[images/reports/code_open_dependent_in_web.gif|Open Dependent Components in Web]]](images/reports/code_open_dependent_in_web.gif)
     </details>
 
-  - Open Dependent Components in Window
+  - Open Dependent Components in Explorer
     <details>
 
-      [Video](files/reports/code_open_dependent_in_window.mp4)
+      [Video](files/reports/code_open_dependent_in_explorer.mp4)
 
-      [[[images/reports/code_open_dependent_in_window.gif|Open Dependent Components in Window]]](images/reports/code_open_dependent_in_window.gif)
+      [[[images/reports/code_open_dependent_in_explorer.gif|Open Dependent Components in Explorer]]](images/reports/code_open_dependent_in_explorer.gif)
     </details>
 
   - Open solutions containing Report
@@ -240,12 +240,12 @@
       [[[images/reports/file_open_dependent_in_web.gif|Open Dependent Components in Web]]](images/reports/file_open_dependent_in_web.gif)
     </details>
 
-  - Open Dependent Components in Window
+  - Open Dependent Components in Explorer
     <details>
 
-      [Video](files/reports/file_open_dependent_in_window.mp4)
+      [Video](files/reports/file_open_dependent_in_explorer.mp4)
 
-      [[[images/reports/file_open_dependent_in_window.gif|Open Dependent Components in Window]]](images/reports/file_open_dependent_in_window.gif)
+      [[[images/reports/file_open_dependent_in_explorer.gif|Open Dependent Components in Explorer]]](images/reports/file_open_dependent_in_explorer.gif)
     </details>
 
   - Open solutions containing Report

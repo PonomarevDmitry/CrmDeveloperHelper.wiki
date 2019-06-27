@@ -186,12 +186,12 @@
       [[[images/securityroles_explorer/role_open_dependent_in_web.gif|role_open_dependent_in_web]]](images/securityroles_explorer/role_open_dependent_in_web.gif)
     </details>
 
-  - Open Role Dependencies in Window
+  - Open Role Dependencies in Explorer
     <details>
 
-      [Video](files/securityroles_explorer/role_open_dependent_in_window.mp4)
+      [Video](files/securityroles_explorer/role_open_dependent_in_explorer.mp4)
 
-      [[[images/securityroles_explorer/role_open_dependent_in_window.gif|role_open_dependent_in_window]]](images/securityroles_explorer/role_open_dependent_in_window.gif)
+      [[[images/securityroles_explorer/role_open_dependent_in_explorer.gif|role_open_dependent_in_explorer]]](images/securityroles_explorer/role_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -347,12 +347,12 @@
       [[[images/securityroles_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/securityroles_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/securityroles_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/securityroles_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/securityroles_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/securityroles_explorer/entity_open_dependent_in_window.gif)
+      [[[images/securityroles_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/securityroles_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

@@ -52,12 +52,12 @@
       [[[images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif|Open Relationship Dependencies in Web]]](images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif)
     </details>
 
-  - Open Relationship Dependencies in Window
+  - Open Relationship Dependencies in Explorer
     <details>
 
-      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.mp4)
+      [Video](files/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.mp4)
 
-      [[[images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif|Open Relationship Dependencies in Window]]](images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif)
+      [[[images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif|Open Relationship Dependencies in Explorer]]](images/manytomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -125,12 +125,12 @@
       [[[images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif)
+      [[[images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/manytomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

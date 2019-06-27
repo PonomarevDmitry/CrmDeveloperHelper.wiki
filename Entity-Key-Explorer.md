@@ -52,12 +52,12 @@
       [[[images/entitykey_explorer/key_open_dependent_in_web.gif|Open EntityKey Dependencies in Web]]](images/entitykey_explorer/key_open_dependent_in_web.gif)
     </details>
 
-  - Open EntityKey Dependencies in Window
+  - Open EntityKey Dependencies in Explorer
     <details>
 
-      [Video](files/entitykey_explorer/key_open_dependent_in_window.mp4)
+      [Video](files/entitykey_explorer/key_open_dependent_in_explorer.mp4)
 
-      [[[images/entitykey_explorer/key_open_dependent_in_window.gif|Open EntityKey Dependencies in Window]]](images/entitykey_explorer/key_open_dependent_in_window.gif)
+      [[[images/entitykey_explorer/key_open_dependent_in_explorer.gif|Open EntityKey Dependencies in Explorer]]](images/entitykey_explorer/key_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -125,12 +125,12 @@
       [[[images/entitykey_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/entitykey_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/entitykey_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/entitykey_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/entitykey_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/entitykey_explorer/entity_open_dependent_in_window.gif)
+      [[[images/entitykey_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/entitykey_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

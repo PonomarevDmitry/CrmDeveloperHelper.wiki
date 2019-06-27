@@ -93,12 +93,12 @@
       [[[images/entityprivileges_explorer/role_open_dependent_in_web.gif|Open Role Dependencies in Web]]](images/entityprivileges_explorer/role_open_dependent_in_web.gif)
     </details>
 
-  - Open Role Dependencies in Window
+  - Open Role Dependencies in Explorer
     <details>
 
-      [Video](files/entityprivileges_explorer/role_open_dependent_in_window.mp4)
+      [Video](files/entityprivileges_explorer/role_open_dependent_in_explorer.mp4)
 
-      [[[images/entityprivileges_explorer/role_open_dependent_in_window.gif|Open Role Dependencies in Window]]](images/entityprivileges_explorer/role_open_dependent_in_window.gif)
+      [[[images/entityprivileges_explorer/role_open_dependent_in_explorer.gif|Open Role Dependencies in Explorer]]](images/entityprivileges_explorer/role_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -166,12 +166,12 @@
       [[[images/entityprivileges_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/entityprivileges_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/entityprivileges_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/entityprivileges_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/entityprivileges_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/entityprivileges_explorer/entity_open_dependent_in_window.gif)
+      [[[images/entityprivileges_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/entityprivileges_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

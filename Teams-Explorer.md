@@ -283,12 +283,12 @@
       [[[images/teams_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/teams_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/teams_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/teams_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/teams_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/teams_explorer/entity_open_dependent_in_window.gif)
+      [[[images/teams_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/teams_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

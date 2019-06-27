@@ -167,12 +167,12 @@
       [[[images/entitymetadata_explorer/open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/entitymetadata_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/entitymetadata_explorer/open_dependent_in_window.mp4)
+      [Video](files/entitymetadata_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/entitymetadata_explorer/open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/entitymetadata_explorer/open_dependent_in_window.gif)
+      [[[images/entitymetadata_explorer/open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/entitymetadata_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

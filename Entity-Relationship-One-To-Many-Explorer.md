@@ -52,12 +52,12 @@
       [[[images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif|Open Relationship Dependencies in Web]]](images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif)
     </details>
 
-  - Open Relationship Dependencies in Window
+  - Open Relationship Dependencies in Explorer
     <details>
 
-      [Video](files/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.mp4)
+      [Video](files/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif|Open Relationship Dependencies in Window]]](images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_window.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif|Open Relationship Dependencies in Explorer]]](images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -125,12 +125,12 @@
       [[[images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Window
+  - Open Entity Dependencies in Explorer
     <details>
 
-      [Video](files/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.mp4)
+      [Video](files/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif|Open Entity Dependencies in Window]]](images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_window.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 
