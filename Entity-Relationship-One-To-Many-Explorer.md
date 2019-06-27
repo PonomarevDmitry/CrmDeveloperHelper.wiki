@@ -52,12 +52,12 @@
       [[[images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif|Open Relationship Dependencies in Web]]](images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_web.gif)
     </details>
 
-  - Open Relationship Dependencies in Explorer
+  - Open Relationship Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif|Open Relationship Dependencies in Explorer]]](images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif|Open Relationship Dependencies in Solution Component Dependencies Explorer]]](images/onetomanyrelationshipmetadata_explorer/relationship_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -125,12 +125,12 @@
       [[[images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Explorer
+  - Open Entity Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif)
+      [[[images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Solution Component Dependencies Explorer]]](images/onetomanyrelationshipmetadata_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

@@ -82,12 +82,12 @@
       [[[images/customcontrols_explorer/control_open_dependent_in_web.gif|Open Custom Control Dependencies in Web]]](images/customcontrols_explorer/control_open_dependent_in_web.gif)
     </details>
 
-  - Open Custom Control Dependencies in Explorer
+  - Open Custom Control Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/customcontrols_explorer/control_open_dependent_in_explorer.mp4)
 
-      [[[images/customcontrols_explorer/control_open_dependent_in_explorer.gif|Open Custom Control Dependencies in Explorer]]](images/customcontrols_explorer/control_open_dependent_in_explorer.gif)
+      [[[images/customcontrols_explorer/control_open_dependent_in_explorer.gif|Open Custom Control Dependencies in Solution Component Dependencies Explorer]]](images/customcontrols_explorer/control_open_dependent_in_explorer.gif)
     </details>
 
 

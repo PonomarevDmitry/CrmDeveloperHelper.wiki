@@ -152,12 +152,12 @@
       [[[images/webresource_explorer/open_dependent_in_web.gif|Open WebResource Dependencies in Web]]](images/webresource_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open WebResource Dependencies in Explorer
+  - Open WebResource Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/webresource_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/webresource_explorer/open_dependent_in_explorer.gif|Open WebResource Dependencies in Explorer]]](images/webresource_explorer/open_dependent_in_explorer.gif)
+      [[[images/webresource_explorer/open_dependent_in_explorer.gif|Open WebResource Dependencies in Solution Component Dependencies Explorer]]](images/webresource_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

@@ -91,35 +91,35 @@
     - Add Message Request Pair to last selected Solution
     - Open Solutions with Message Request Pair
     - Open Message Request Pair Dependencies in Web
-    - Open Message Request Pair Dependencies in Explorer
+    - Open Message Request Pair Dependencies in [[Solution Component Dependencies Explorer]]
 
   - Message Request
     - Add Message Request to Solution
     - Add Message Request to last selected Solution
     - Open Solutions with Message Request
     - Open Message Request Dependencies in Web
-    - Open Message Request Dependencies in Explorer
+    - Open Message Request Dependencies in [[Solution Component Dependencies Explorer]]
 
   - Message Request Field
     - Add Message Request Field to Solution
     - Add Message Request Field to last selected Solution
     - Open Solutions with Message Request Field
     - Open Message Request Field Dependencies in Web
-    - Open Message Request Field Dependencies in Explorer
+    - Open Message Request Field Dependencies in [[Solution Component Dependencies Explorer]]
 
   - Message Response
     - Add Message Response to Solution
     - Add Message Response to last selected Solution
     - Open Solutions with Message Response
     - Open Message Response Dependencies in Web
-    - Open Message Response Dependencies in Explorer
+    - Open Message Response Dependencies in [[Solution Component Dependencies Explorer]]
 
   - Message Response Field
     - Add Message Response Field to Solution
     - Add Message Response Field to last selected Solution
     - Open Solutions with Message Response Field
     - Open Message Response Field Dependencies in Web
-    - Open Message Response Field Dependencies in Explorer
+    - Open Message Response Field Dependencies in [[Solution Component Dependencies Explorer]]
 
 
 
@@ -179,12 +179,12 @@
       [[[images/messagerequest_tree/message_open_dependent_in_web.gif|Open Message Dependencies in Web]]](images/messagerequest_tree/message_open_dependent_in_web.gif)
     </details>
 
-  - Open Message Dependencies in Explorer
+  - Open Message Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/messagerequest_tree/message_open_dependent_in_explorer.mp4)
 
-      [[[images/messagerequest_tree/message_open_dependent_in_explorer.gif|Open Message Dependencies in Explorer]]](images/messagerequest_tree/message_open_dependent_in_explorer.gif)
+      [[[images/messagerequest_tree/message_open_dependent_in_explorer.gif|Open Message Dependencies in Solution Component Dependencies Explorer]]](images/messagerequest_tree/message_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -271,11 +271,11 @@
       [[[images/messagerequest_tree/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/messagerequest_tree/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Explorer
+  - Open Entity Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/messagerequest_tree/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/messagerequest_tree/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/messagerequest_tree/entity_open_dependent_in_explorer.gif)
+      [[[images/messagerequest_tree/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Solution Component Dependencies Explorer]]](images/messagerequest_tree/entity_open_dependent_in_explorer.gif)
     </details>
 

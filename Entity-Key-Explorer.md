@@ -52,12 +52,12 @@
       [[[images/entitykey_explorer/key_open_dependent_in_web.gif|Open EntityKey Dependencies in Web]]](images/entitykey_explorer/key_open_dependent_in_web.gif)
     </details>
 
-  - Open EntityKey Dependencies in Explorer
+  - Open EntityKey Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/entitykey_explorer/key_open_dependent_in_explorer.mp4)
 
-      [[[images/entitykey_explorer/key_open_dependent_in_explorer.gif|Open EntityKey Dependencies in Explorer]]](images/entitykey_explorer/key_open_dependent_in_explorer.gif)
+      [[[images/entitykey_explorer/key_open_dependent_in_explorer.gif|Open EntityKey Dependencies in Solution Component Dependencies Explorer]]](images/entitykey_explorer/key_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -125,12 +125,12 @@
       [[[images/entitykey_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/entitykey_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Explorer
+  - Open Entity Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/entitykey_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/entitykey_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/entitykey_explorer/entity_open_dependent_in_explorer.gif)
+      [[[images/entitykey_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Solution Component Dependencies Explorer]]](images/entitykey_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

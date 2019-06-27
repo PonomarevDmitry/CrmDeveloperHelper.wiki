@@ -139,12 +139,12 @@
       [[[images/globaloptionsets_explorer/open_dependent_in_web.gif|Open Global OptionSet Dependencies in Web]]](images/globaloptionsets_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open Global OptionSet Dependencies in Explorer
+  - Open Global OptionSet Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/globaloptionsets_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/globaloptionsets_explorer/open_dependent_in_explorer.gif|Open Global OptionSet Dependencies in Explorer]]](images/globaloptionsets_explorer/open_dependent_in_explorer.gif)
+      [[[images/globaloptionsets_explorer/open_dependent_in_explorer.gif|Open Global OptionSet Dependencies in Solution Component Dependencies Explorer]]](images/globaloptionsets_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

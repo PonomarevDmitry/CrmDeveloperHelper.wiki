@@ -70,12 +70,12 @@
       [[[images/attributemetadata_explorer/attribute_open_dependent_in_web.gif|Open Attribute Dependencies in Web]]](images/attributemetadata_explorer/attribute_open_dependent_in_web.gif)
     </details>
 
-  - Open Attribute Dependencies in Explorer
+  - Open Attribute Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/attributemetadata_explorer/attribute_open_dependent_in_explorer.mp4)
 
-      [[[images/attributemetadata_explorer/attribute_open_dependent_in_explorer.gif|Open Attribute Dependencies in Explorer]]](images/attributemetadata_explorer/attribute_open_dependent_in_explorer.gif)
+      [[[images/attributemetadata_explorer/attribute_open_dependent_in_explorer.gif|Open Attribute Dependencies in Solution Component Dependencies Explorer]]](images/attributemetadata_explorer/attribute_open_dependent_in_explorer.gif)
     </details>
 
 
@@ -159,12 +159,12 @@
       [[[images/attributemetadata_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/attributemetadata_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Explorer
+  - Open Entity Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/attributemetadata_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/attributemetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/attributemetadata_explorer/entity_open_dependent_in_explorer.gif)
+      [[[images/attributemetadata_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Solution Component Dependencies Explorer]]](images/attributemetadata_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

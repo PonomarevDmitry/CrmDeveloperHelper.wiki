@@ -186,7 +186,7 @@
       [[[images/securityroles_explorer/role_open_dependent_in_web.gif|role_open_dependent_in_web]]](images/securityroles_explorer/role_open_dependent_in_web.gif)
     </details>
 
-  - Open Role Dependencies in Explorer
+  - Open Role Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/securityroles_explorer/role_open_dependent_in_explorer.mp4)
@@ -347,12 +347,12 @@
       [[[images/securityroles_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/securityroles_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Explorer
+  - Open Entity Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/securityroles_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/securityroles_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/securityroles_explorer/entity_open_dependent_in_explorer.gif)
+      [[[images/securityroles_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Solution Component Dependencies Explorer]]](images/securityroles_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 

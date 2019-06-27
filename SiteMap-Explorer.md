@@ -102,12 +102,12 @@
       [[[images/sitemap_explorer/open_dependent_in_web.gif|Open SiteMap Dependencies in Web]]](images/sitemap_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open SiteMap Dependencies in Explorer
+  - Open SiteMap Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/sitemap_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/sitemap_explorer/open_dependent_in_explorer.gif|Open SiteMap Dependencies in Explorer]]](images/sitemap_explorer/open_dependent_in_explorer.gif)
+      [[[images/sitemap_explorer/open_dependent_in_explorer.gif|Open SiteMap Dependencies in Solution Component Dependencies Explorer]]](images/sitemap_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

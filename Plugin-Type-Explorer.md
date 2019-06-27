@@ -152,12 +152,12 @@
       [[[images/plugintype_explorer/open_dependent_in_web.gif|Open PluginType Dependencies in Web]]](images/plugintype_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open PluginType Dependencies in Explorer
+  - Open PluginType Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/plugintype_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/plugintype_explorer/open_dependent_in_explorer.gif|Open PluginType Dependencies in Explorer]]](images/plugintype_explorer/open_dependent_in_explorer.gif)
+      [[[images/plugintype_explorer/open_dependent_in_explorer.gif|Open PluginType Dependencies in Solution Component Dependencies Explorer]]](images/plugintype_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

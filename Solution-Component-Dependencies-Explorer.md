@@ -107,12 +107,12 @@
       [[[images/solutioncomponent_dependencies/component_open_dependent_in_web.gif|Open Solution Component Dependencies in Web]]](images/solutioncomponent_dependencies/component_open_dependent_in_web.gif)
     </details>
 
-  - Open Solution Component Dependencies in Explorer
+  - Open Solution Component Dependencies in Solution Component Dependencies Explorer
     <details>
 
       [Video](files/solutioncomponent_dependencies/component_open_dependent_in_explorer.mp4)
 
-      [[[images/solutioncomponent_dependencies/component_open_dependent_in_explorer.gif|Open Solution Component Dependencies in Explorer]]](images/solutioncomponent_dependencies/component_open_dependent_in_explorer.gif)
+      [[[images/solutioncomponent_dependencies/component_open_dependent_in_explorer.gif|Open Solution Component Dependencies in Solution Component Dependencies Explorer]]](images/solutioncomponent_dependencies/component_open_dependent_in_explorer.gif)
     </details>
 
 

@@ -158,12 +158,12 @@
       [[[images/pluginassembly_explorer/open_dependent_in_web.gif|Open PluginAssembly Dependencies in Web]]](images/pluginassembly_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open PluginAssembly Dependencies in Explorer
+  - Open PluginAssembly Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/pluginassembly_explorer/open_dependent_in_explorer.mp4)
 
-      [[[images/pluginassembly_explorer/open_dependent_in_explorer.gif|Open PluginAssembly Dependencies in Explorer]]](images/pluginassembly_explorer/open_dependent_in_explorer.gif)
+      [[[images/pluginassembly_explorer/open_dependent_in_explorer.gif|Open PluginAssembly Dependencies in Solution Component Dependencies Explorer]]](images/pluginassembly_explorer/open_dependent_in_explorer.gif)
     </details>
 
 

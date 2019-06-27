@@ -159,7 +159,7 @@
       [[[images/reports_explorer/open_dependent_in_web.gif|open_dependent_in_web]]](images/reports_explorer/open_dependent_in_web.gif)
     </details>
 
-  - Open Report Dependencies in Explorer
+  - Open Report Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/reports_explorer/open_dependent_in_explorer.mp4)

@@ -291,12 +291,12 @@
       [[[images/users_explorer/entity_open_dependent_in_web.gif|Open Entity Dependencies in Web]]](images/users_explorer/entity_open_dependent_in_web.gif)
     </details>
 
-  - Open Entity Dependencies in Explorer
+  - Open Entity Dependencies in [[Solution Component Dependencies Explorer]]
     <details>
 
       [Video](files/users_explorer/entity_open_dependent_in_explorer.mp4)
 
-      [[[images/users_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Explorer]]](images/users_explorer/entity_open_dependent_in_explorer.gif)
+      [[[images/users_explorer/entity_open_dependent_in_explorer.gif|Open Entity Dependencies in Solution Component Dependencies Explorer]]](images/users_explorer/entity_open_dependent_in_explorer.gif)
     </details>
 
 
